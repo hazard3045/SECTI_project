@@ -1,0 +1,20 @@
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_frame_composition_behav xil_defaultlib.tb_frame_composition xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture rtl of entity xil_defaultlib.SinglePortROMFileInitGeneric [\SinglePortROMFileInitGeneric(g_...]
+Compiling architecture behavioral of entity xil_defaultlib.frame_composition [\frame_composition(1,63)\]
+Compiling architecture sim of entity xil_defaultlib.tb_frame_composition
+Built simulation snapshot tb_frame_composition_behav

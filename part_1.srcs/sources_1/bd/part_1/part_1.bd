@@ -1,0 +1,337 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x3C4395A4B54AF45E",
+      "device": "xc7z020clg484-1",
+      "gen_directory": "../../../../part_1.gen/sources_1/bd/part_1",
+      "name": "part_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2020.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "clk_wiz_0": "",
+      "proc_sys_reset_0": "",
+      "vga_timing_0": "",
+      "frame_composition_0": ""
+    },
+    "ports": {
+      "sys_clock": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "part_1_sys_clock",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000"
+          }
+        }
+      },
+      "reset_rtl": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_HIGH"
+          }
+        }
+      },
+      "VGA_R": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "VGA_G": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "VGA_B": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "hsync": {
+        "direction": "O"
+      },
+      "vsync": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "clk_wiz_0": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "xci_name": "part_1_clk_wiz_0_0",
+        "xci_path": "ip/part_1_clk_wiz_0_0/part_1_clk_wiz_0_0.xci",
+        "inst_hier_path": "clk_wiz_0",
+        "parameters": {
+          "CLKOUT1_JITTER": {
+            "value": "181.828"
+          },
+          "CLKOUT1_PHASE_ERROR": {
+            "value": "104.359"
+          },
+          "CLKOUT1_REQUESTED_OUT_FREQ": {
+            "value": "25.000"
+          },
+          "CLK_IN1_BOARD_INTERFACE": {
+            "value": "sys_clock"
+          },
+          "MMCM_CLKFBOUT_MULT_F": {
+            "value": "9.125"
+          },
+          "MMCM_CLKOUT0_DIVIDE_F": {
+            "value": "36.500"
+          },
+          "MMCM_DIVCLK_DIVIDE": {
+            "value": "1"
+          },
+          "USE_BOARD_FLOW": {
+            "value": "true"
+          },
+          "USE_LOCKED": {
+            "value": "false"
+          },
+          "USE_RESET": {
+            "value": "false"
+          }
+        }
+      },
+      "proc_sys_reset_0": {
+        "vlnv": "xilinx.com:ip:proc_sys_reset:5.0",
+        "xci_name": "part_1_proc_sys_reset_0_0",
+        "xci_path": "ip/part_1_proc_sys_reset_0_0/part_1_proc_sys_reset_0_0.xci",
+        "inst_hier_path": "proc_sys_reset_0"
+      },
+      "vga_timing_0": {
+        "vlnv": "xilinx.com:module_ref:vga_timing:1.0",
+        "xci_name": "part_1_vga_timing_0_0",
+        "xci_path": "ip/part_1_vga_timing_0_0/part_1_vga_timing_0_0.xci",
+        "inst_hier_path": "vga_timing_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "vga_timing",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "25000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "hsync": {
+            "direction": "O"
+          },
+          "vsync": {
+            "direction": "O"
+          },
+          "pixel_x": {
+            "direction": "O",
+            "left": "9",
+            "right": "0"
+          },
+          "pixel_y": {
+            "direction": "O",
+            "left": "9",
+            "right": "0"
+          },
+          "ven": {
+            "direction": "O"
+          }
+        }
+      },
+      "frame_composition_0": {
+        "vlnv": "xilinx.com:module_ref:frame_composition:1.0",
+        "xci_name": "part_1_frame_composition_0_0",
+        "xci_path": "ip/part_1_frame_composition_0_0/part_1_frame_composition_0_0.xci",
+        "inst_hier_path": "frame_composition_0",
+        "parameters": {
+          "G_HEADER_FILE": {
+            "value": "/users/local/SECTI/part_1_student_2026/src/SEH_QR_Code_Demo.txt"
+          }
+        },
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "frame_composition",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "25000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "pixel_x": {
+            "direction": "I",
+            "left": "9",
+            "right": "0"
+          },
+          "pixel_y": {
+            "direction": "I",
+            "left": "9",
+            "right": "0"
+          },
+          "ven": {
+            "direction": "I"
+          },
+          "VGA_R": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "VGA_G": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "VGA_B": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          }
+        }
+      }
+    },
+    "nets": {
+      "sys_clock_1": {
+        "ports": [
+          "sys_clock",
+          "clk_wiz_0/clk_in1"
+        ]
+      },
+      "clk_wiz_0_clk_out1": {
+        "ports": [
+          "clk_wiz_0/clk_out1",
+          "proc_sys_reset_0/slowest_sync_clk",
+          "vga_timing_0/clk",
+          "frame_composition_0/clk"
+        ]
+      },
+      "reset_rtl_1": {
+        "ports": [
+          "reset_rtl",
+          "proc_sys_reset_0/ext_reset_in"
+        ]
+      },
+      "frame_composition_0_VGA_R": {
+        "ports": [
+          "frame_composition_0/VGA_R",
+          "VGA_R"
+        ]
+      },
+      "frame_composition_0_VGA_G": {
+        "ports": [
+          "frame_composition_0/VGA_G",
+          "VGA_G"
+        ]
+      },
+      "frame_composition_0_VGA_B": {
+        "ports": [
+          "frame_composition_0/VGA_B",
+          "VGA_B"
+        ]
+      },
+      "vga_timing_0_hsync": {
+        "ports": [
+          "vga_timing_0/hsync",
+          "hsync"
+        ]
+      },
+      "vga_timing_0_vsync": {
+        "ports": [
+          "vga_timing_0/vsync",
+          "vsync"
+        ]
+      },
+      "vga_timing_0_pixel_x": {
+        "ports": [
+          "vga_timing_0/pixel_x",
+          "frame_composition_0/pixel_x"
+        ]
+      },
+      "vga_timing_0_pixel_y": {
+        "ports": [
+          "vga_timing_0/pixel_y",
+          "frame_composition_0/pixel_y"
+        ]
+      },
+      "vga_timing_0_ven": {
+        "ports": [
+          "vga_timing_0/ven",
+          "frame_composition_0/ven"
+        ]
+      },
+      "proc_sys_reset_0_peripheral_aresetn": {
+        "ports": [
+          "proc_sys_reset_0/peripheral_aresetn",
+          "vga_timing_0/rst_n",
+          "frame_composition_0/rst_n"
+        ]
+      }
+    }
+  }
+}

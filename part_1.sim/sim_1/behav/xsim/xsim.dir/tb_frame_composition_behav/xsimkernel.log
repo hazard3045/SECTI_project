@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_frame_composition_behav/xsimk -simmode gui -wdb tb_frame_composition_behav.wdb -simrunnum 0 -socket 53011
+Design successfully loaded
+Design Loading Memory Usage: 35544 KB (Peak: 35552 KB)
+Design Loading CPU Usage: 40 ms
