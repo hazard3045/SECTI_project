@@ -1,0 +1,1943 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Dec  2 08:15:23 2026
+# Process ID: 7947
+# Current directory: /users/local/SECTI/part_1_student_2026
+# Command line: vivado
+# Log file: /users/local/SECTI/part_1_student_2026/vivado.log
+# Journal file: /users/local/SECTI/part_1_student_2026/vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project /users/local/SECTI/part_1_student_2026/part_1.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'.
+INFO: [IP_Flow 19-3899] Cannot get the environment domain name variable for the component vendor name. Setting the vendor name to 'user.org'.
+open_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:23 . Memory (MB): peak = 7232.637 ; gain = 67.262 ; free physical = 8659 ; free virtual = 16495
+update_compile_order -fileset sources_1
+update_module_reference part_1_frame_composition_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+Reading block design file </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd>...
+Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - proc_sys_reset_0
+Adding component instance block -- xilinx.com:module_ref:vga_timing:1.0 - vga_timing_0
+Adding component instance block -- xilinx.com:module_ref:frame_composition:1.0 - frame_composition_0
+Successfully read diagram <part_1> from block design file </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd>
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+INFO: [IP_Flow 19-1972] Upgraded part_1_frame_composition_0_0 from frame_composition_v1_0 1.0 to frame_composition_v1_0 1.0
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+upgrade_ip: Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 7400.992 ; gain = 12.285 ; free physical = 7882 ; free virtual = 15818
+update_module_reference: Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 7400.992 ; gain = 12.285 ; free physical = 7882 ; free virtual = 15818
+set_property top tb_vga_timing [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+ERROR: [VRFC 10-724] found '0' definitions of operator "=", cannot determine exact overloaded matching definition for "=" [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:64]
+ERROR: [VRFC 10-2989] 'count' is not declared [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:65]
+ERROR: [VRFC 10-3782] unit 'sim' ignored due to previous errors [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:15]
+INFO: [VRFC 10-3070] VHDL file '/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd' ignored due to errors
+run_program: Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 7470.543 ; gain = 0.000 ; free physical = 7834 ; free virtual = 15813
+INFO: [USF-XSim-69] 'compile' step finished in '10' seconds
+INFO: [USF-XSim-99] Step results log file:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:12 . Memory (MB): peak = 7470.543 ; gain = 0.000 ; free physical = 7834 ; free virtual = 15813
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:08 . Memory (MB): peak = 7470.543 ; gain = 0.000 ; free physical = 7733 ; free virtual = 15777
+INFO: [USF-XSim-69] 'elaborate' step finished in '8' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_vga_timing_behav -key {Behavioral:sim_1:Functional:tb_vga_timing} -tclbatch {tb_vga_timing.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_vga_timing.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_vga_timing_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 7536.348 ; gain = 65.805 ; free physical = 7698 ; free virtual = 15776
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+ERROR: [VRFC 10-724] found '0' definitions of operator "=", cannot determine exact overloaded matching definition for "=" [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:64]
+ERROR: [VRFC 10-2989] 'count' is not declared [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:65]
+ERROR: [VRFC 10-3782] unit 'sim' ignored due to previous errors [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:15]
+INFO: [VRFC 10-3070] VHDL file '/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd' ignored due to errors
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+ERROR: [VRFC 10-724] found '0' definitions of operator "=", cannot determine exact overloaded matching definition for "=" [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:66]
+ERROR: [VRFC 10-2989] 'count' is not declared [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:67]
+ERROR: [VRFC 10-3782] unit 'sim' ignored due to previous errors [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:15]
+INFO: [VRFC 10-3070] VHDL file '/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd' ignored due to errors
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+ERROR: [VRFC 10-724] found '0' definitions of operator "=", cannot determine exact overloaded matching definition for "=" [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:61]
+ERROR: [VRFC 10-2989] 'count' is not declared [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:62]
+ERROR: [VRFC 10-3782] unit 'sim' ignored due to previous errors [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:15]
+INFO: [VRFC 10-3070] VHDL file '/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd' ignored due to errors
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_vga_timing_behav -key {Behavioral:sim_1:Functional:tb_vga_timing} -tclbatch {tb_vga_timing.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_vga_timing.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_vga_timing_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_vga_timing_behav -key {Behavioral:sim_1:Functional:tb_vga_timing} -tclbatch {tb_vga_timing.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_vga_timing.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_vga_timing_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 7569.359 ; gain = 9.000 ; free physical = 7262 ; free virtual = 15416
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+ERROR: [VRFC 10-724] found '0' definitions of operator "=", cannot determine exact overloaded matching definition for "=" [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:61]
+ERROR: [VRFC 10-3782] unit 'sim' ignored due to previous errors [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:15]
+INFO: [VRFC 10-3070] VHDL file '/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd' ignored due to errors
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_vga_timing_behav -key {Behavioral:sim_1:Functional:tb_vga_timing} -tclbatch {tb_vga_timing.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_vga_timing.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Error: error 
+Time: 0 ps  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: error 
+Time: 826666 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: error 
+Time: 826666 ps  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_vga_timing_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 7585.371 ; gain = 16.012 ; free physical = 7351 ; free virtual = 15507
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_vga_timing_behav -key {Behavioral:sim_1:Functional:tb_vga_timing} -tclbatch {tb_vga_timing.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_vga_timing.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Error: error 
+Time: 0 ps  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: error 
+Time: 0 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: error 
+Time: 826666 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: error 
+Time: 826666 ps  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: error 
+Time: 860 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_vga_timing_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_vga_timing_behav -key {Behavioral:sim_1:Functional:tb_vga_timing} -tclbatch {tb_vga_timing.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_vga_timing.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 0 ps  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 0 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 826666 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 826666 ps  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 860 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_vga_timing_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 7606.379 ; gain = 11.008 ; free physical = 6875 ; free virtual = 15158
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 7617.395 ; gain = 0.000 ; free physical = 7108 ; free virtual = 15412
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 0 ps  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but pixel_y != 0
+Time: 0 ps  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but ven != 0
+Time: 0 ps  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 826666 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but ven != 0
+Time: 826666 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 826666 ps  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+relaunch_sim: Time (s): cpu = 00:00:14 ; elapsed = 00:00:10 . Memory (MB): peak = 7633.395 ; gain = 27.016 ; free physical = 7098 ; free virtual = 15415
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+ERROR: [VRFC 10-1281] process cannot have both a wait statement and a sensitivity list [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:60]
+ERROR: [VRFC 10-3782] unit 'sim' ignored due to previous errors [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd:15]
+INFO: [VRFC 10-3070] VHDL file '/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd' ignored due to errors
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xvhdl.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:10 . Memory (MB): peak = 7633.395 ; gain = 0.000 ; free physical = 7062 ; free virtual = 15365
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+ERROR: [Common 17-69] Command failed: ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:10 . Memory (MB): peak = 7633.395 ; gain = 0.000 ; free physical = 7025 ; free virtual = 15330
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 0 ps  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but pixel_y != 0
+Time: 0 ps  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but ven != 0
+Time: 0 ps  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 826666 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but ven != 0
+Time: 826666 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 826666 ps  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+relaunch_sim: Time (s): cpu = 00:00:13 ; elapsed = 00:00:12 . Memory (MB): peak = 7654.406 ; gain = 21.012 ; free physical = 7048 ; free virtual = 15366
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:08 ; elapsed = 00:00:07 . Memory (MB): peak = 7654.406 ; gain = 0.000 ; free physical = 6974 ; free virtual = 15277
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 860 ns  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+relaunch_sim: Time (s): cpu = 00:00:14 ; elapsed = 00:00:10 . Memory (MB): peak = 7662.410 ; gain = 8.004 ; free physical = 6924 ; free virtual = 15245
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 7662.410 ; gain = 0.000 ; free physical = 6996 ; free virtual = 15277
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:14 ; elapsed = 00:00:12 . Memory (MB): peak = 7681.422 ; gain = 19.012 ; free physical = 7004 ; free virtual = 15303
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:16 ; elapsed = 00:00:15 . Memory (MB): peak = 7681.422 ; gain = 0.000 ; free physical = 6975 ; free virtual = 15249
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:20 ; elapsed = 00:00:18 . Memory (MB): peak = 7686.422 ; gain = 5.000 ; free physical = 7044 ; free virtual = 15354
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:08 ; elapsed = 00:00:07 . Memory (MB): peak = 7691.422 ; gain = 0.000 ; free physical = 7141 ; free virtual = 15384
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:14 ; elapsed = 00:00:10 . Memory (MB): peak = 7702.430 ; gain = 16.008 ; free physical = 7126 ; free virtual = 15385
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 7702.430 ; gain = 0.000 ; free physical = 7155 ; free virtual = 15397
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:14 ; elapsed = 00:00:13 . Memory (MB): peak = 7710.434 ; gain = 8.004 ; free physical = 7164 ; free virtual = 15419
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 7710.434 ; gain = 0.000 ; free physical = 7225 ; free virtual = 15480
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:10 . Memory (MB): peak = 7710.434 ; gain = 0.000 ; free physical = 7105 ; free virtual = 15348
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 413333 ps  Iteration: 0  Process: /tb_vga_timing/reset_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+relaunch_sim: Time (s): cpu = 00:00:14 ; elapsed = 00:00:13 . Memory (MB): peak = 7718.438 ; gain = 8.004 ; free physical = 7117 ; free virtual = 15372
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:07 . Memory (MB): peak = 7718.438 ; gain = 0.000 ; free physical = 6956 ; free virtual = 15177
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 413333 ps  Iteration: 0  Process: /tb_vga_timing/reset_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+relaunch_sim: Time (s): cpu = 00:00:14 ; elapsed = 00:00:10 . Memory (MB): peak = 7726.441 ; gain = 8.004 ; free physical = 6935 ; free virtual = 15169
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 7726.441 ; gain = 0.000 ; free physical = 6994 ; free virtual = 15212
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 413333 ps  Iteration: 0  Process: /tb_vga_timing/reset_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 413333 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Error: Error : pixel_y change but pixel_x isn't 0
+Time: 413333 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+relaunch_sim: Time (s): cpu = 00:00:15 ; elapsed = 00:00:12 . Memory (MB): peak = 7734.445 ; gain = 8.004 ; free physical = 6987 ; free virtual = 15218
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:11 . Memory (MB): peak = 7734.445 ; gain = 0.000 ; free physical = 6942 ; free virtual = 15164
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 413333 ps  Iteration: 0  Process: /tb_vga_timing/reset_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+relaunch_sim: Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 7745.453 ; gain = 11.008 ; free physical = 6994 ; free virtual = 15224
+run 10000 us
+run 10000 us
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_vga_timing' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_vga_timing_vlog.prj
+xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 7745.453 ; gain = 0.000 ; free physical = 6938 ; free virtual = 15166
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
+Compiling architecture sim of entity xil_defaultlib.tb_vga_timing
+Built simulation snapshot tb_vga_timing_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Error: Error : Reset_n = 0 but pixel_x != 0
+Time: 413333 ps  Iteration: 0  Process: /tb_vga_timing/reset_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 413333 ps  Iteration: 1  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+relaunch_sim: Time (s): cpu = 00:00:15 ; elapsed = 00:00:13 . Memory (MB): peak = 7753.457 ; gain = 8.004 ; free physical = 6960 ; free virtual = 15199
+run 10000 us
+Note: On entre
+Time: 33220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 65220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 97220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 129220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 161220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 193220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 225220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 257220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 289220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 321220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 353220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 385220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 417220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 449220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 481220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 513220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 545220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 577220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 609220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 641220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 673220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 705220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 737220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 769220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 801220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 833220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 865220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 897220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 929220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 961220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 993220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1025220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1057220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1089220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1121220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1153220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1185220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1217220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1249220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1281220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1313220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1345220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1377220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1409220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1441220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1473220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1505220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1537220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1569220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1601220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1633220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1665220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1697220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1729220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1761220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1793220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1825220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1857220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1889220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1921220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1953220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 1985220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2017220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2049220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2081220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2113220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2145220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2177220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2209220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2241220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2273220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2305220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2337220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2369220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2401220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2433220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2465220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2497220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2529220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2561220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2593220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2625220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2657220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2689220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2721220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2753220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2785220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2817220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2849220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2881220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2913220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2945220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 2977220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3009220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3041220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3073220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3105220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3137220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3169220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3201220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3233220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3265220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3297220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3329220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3361220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3393220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3425220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3457220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3489220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3521220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3553220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3585220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3617220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3649220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3681220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3713220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3745220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3777220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3809220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3841220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3873220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3905220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3937220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 3969220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4001220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4033220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4065220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4097220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4129220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4161220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4193220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4225220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4257220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4289220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4321220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4353220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4385220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4417220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4449220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4481220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4513220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4545220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4577220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4609220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4641220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4673220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4705220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4737220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4769220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4801220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4833220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4865220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4897220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4929220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4961220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 4993220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5025220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5057220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5089220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5121220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5153220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5185220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5217220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5249220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5281220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5313220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5345220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5377220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5409220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5441220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5473220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5505220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5537220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5569220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5601220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5633220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5665220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5697220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5729220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5761220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5793220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5825220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5857220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5889220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5921220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5953220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 5985220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6017220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6049220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6081220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6113220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6145220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6177220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6209220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6241220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6273220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6305220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6337220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6369220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6401220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6433220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6465220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6497220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6529220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6561220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6593220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6625220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6657220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6689220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6721220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6753220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6785220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6817220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6849220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6881220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6913220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6945220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 6977220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7009220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7041220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7073220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7105220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7137220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7169220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7201220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7233220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7265220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7297220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7329220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7361220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7393220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7425220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7457220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7489220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7521220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7553220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7585220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7617220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7649220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7681220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7713220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7745220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7777220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7809220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7841220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7873220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7905220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7937220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 7969220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8001220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8033220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8065220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8097220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8129220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8161220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8193220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8225220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8257220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8289220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8321220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8353220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8385220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8417220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8449220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8481220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8513220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8545220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8577220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8609220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8641220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8673220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8705220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8737220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8769220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8801220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8833220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8865220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8897220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8929220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8961220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 8993220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9025220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9057220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9089220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9121220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9153220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9185220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9217220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9249220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9281220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9313220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9345220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9377220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9409220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9441220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9473220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9505220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9537220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9569220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9601220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9633220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9665220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9697220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9729220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9761220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9793220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9825220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9857220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9889220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9921220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9953220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+Note: On entre
+Time: 9985220 ns  Iteration: 2  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd
+open_bd_design {/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd}
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+CRITICAL WARNING: [HDL 9-806] Syntax error near "then". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/imports/src/frame_composition.vhd:87]
+update_module_reference part_1_frame_composition_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+INFO: [IP_Flow 19-1972] Upgraded part_1_frame_composition_0_0 from frame_composition_v1_0 1.0 to frame_composition_v1_0 1.0
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+set_property top tb_frame_composition [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+close_bd_design [get_bd_designs part_1]
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  2 09:34:29 2026...
