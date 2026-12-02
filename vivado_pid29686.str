@@ -1,0 +1,3562 @@
+/*
+
+Xilinx Vivado v2020.2 (64-bit) [Major: 2020, Minor: 2]
+SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+
+Process ID (PID): 29686
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Wed Dec 02 09:34:59 CET 2026
+Time zone: 	Central European Standard Time (Europe/Paris)
+
+OS: Ubuntu
+OS Version: 7.0.0-44-generic
+OS Architecture: amd64
+Available processors (cores): 12
+
+Display: 0
+Screen size: 1680x1050
+Screen resolution (DPI): 100
+Available screens: 1
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+Scale size: 12
+
+Java version: 	11.0.2 64-bit
+Java home: 	/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/tps/lnx64/jre11.0.2
+Java executable location: 	/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/tps/lnx64/jre11.0.2/bin/java
+Java initial memory (-Xms): 	128 MB
+Java maximum memory (-Xmx):	 3 GB
+
+
+User name: 	t24bruye
+User home directory: /homes/t24bruye
+User working directory: /users/local/SECTI/part_1_student_2026
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado
+HDI_APPROOT: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2
+RDI_DATADIR: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data
+RDI_BINDIR: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin
+
+Vivado preferences file location: /homes/t24bruye/.Xilinx/Vivado/2020.2/vivado.xml
+Vivado preferences directory: /homes/t24bruye/.Xilinx/Vivado/2020.2/
+Vivado layouts directory: /homes/t24bruye/.Xilinx/Vivado/2020.2/data/layouts
+PlanAhead jar file location: 	/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/lib/classes/planAhead.jar
+Vivado log file location: 	/users/local/SECTI/part_1_student_2026/vivado.log
+Vivado journal file location: 	/users/local/SECTI/part_1_student_2026/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-29686-fl-tp-br-521
+
+Xilinx Environment Variables
+----------------------------
+XILINX: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/ids_lite/ISE
+XILINXD_LICENSE_FILE: 27007@licence-01.imta.fr
+XILINX_DSP: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/ids_lite/ISE
+XILINX_HLS: /usr/home/enstb1/Xilinx/Vitis2020.2/Vitis_HLS/2020.2
+XILINX_PLANAHEAD: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2
+XILINX_SDK: /usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2
+XILINX_VITIS: /usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2
+XILINX_VIVADO: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2
+XILINX_VIVADO_HLS: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2
+
+
+GUI allocated memory:	185 MB
+GUI max memory:		3,072 MB
+Engine allocated memory: 1,505 MB
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+selectList(PAResourceQtoS.SyntheticaGettingStartedView_RECENT_PROJECTS, "/users/local/SECTI/part_1_student_2026/part_1.xpr", 0); // r
+// [GUI Memory]: 90 MB (+91455kb) [00:00:05]
+// [Engine Memory]: 1,494 MB (+1414752kb) [00:00:05]
+// bz (cr):  Open Project : addNotify
+// Opening Vivado Project: /users/local/SECTI/part_1_student_2026/part_1.xpr. Version: Vivado v2020.2 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// Tcl Message: open_project /users/local/SECTI/part_1_student_2026/part_1.xpr 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,510 MB. GUI used memory: 70 MB. Current time: 12/2/26, 9:35:00 AM CET
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 129 MB (+36900kb) [00:00:11]
+// [Engine Memory]: 1,569 MB (+510kb) [00:00:12]
+// WARNING: HEventQueue.dispatchEvent() is taking  2099 ms.
+// Tcl Message: open_project /users/local/SECTI/part_1_student_2026/part_1.xpr 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'. 
+// Tcl Message: INFO: [IP_Flow 19-3899] Cannot get the environment domain name variable for the component vendor name. Setting the vendor name to 'user.org'. 
+// Tcl Message: open_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:08 . Memory (MB): peak = 7330.016 ; gain = 69.844 ; free physical = 7028 ; free virtual = 15535 
+// Project name: part_1; location: /users/local/SECTI/part_1_student_2026; part: xc7z020clg484-1
+dismissDialog("Open Project"); // bz
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// [Engine Memory]: 1,693 MB (+48103kb) [00:00:22]
+// HMemoryUtils.trashcanNow. Engine heap size: 1,707 MB. GUI used memory: 84 MB. Current time: 12/2/26, 9:35:15 AM CET
+// [GUI Memory]: 142 MB (+6383kb) [00:00:28]
+// Tcl Message: update_compile_order -fileset sources_1 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: update_compile_order -fileset sim_1 
+// Elapsed time: 18 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 6); // D
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1]", 7); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 10, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_frame_composition(sim) (tb_frame_composition.vhd)]", 8, true); // D - Node
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Simulation, Run Simulation]", 10, false); // u
+selectMenuItem(PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL, "Run Behavioral Simulation"); // ak
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL
+// e (cr):  Run Simulation : addNotify
+// TclEventType: LAUNCH_SIM
+// TclEventType: LOAD_FEATURE
+// Tcl Message: launch_simulation 
+// Tcl Message: Command: launch_simulation  
+// Tcl Message: INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator... 
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: LOAD_FEATURE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_LOCK_CHANGE
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: RSB_CLOSE_DIAGRAM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim' INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [USF-XSim-7] Finding pre-compiled libraries... INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim' INFO: [SIM-utils-54] Inspecting design source files for 'tb_frame_composition' in fileset 'sim_1'... INFO: [USF-XSim-97] Finding global include files... INFO: [USF-XSim-98] Fetching design files from 'sim_1'... 
+// Tcl Message: INFO: [USF-XSim-2] XSim::Compile design INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim' 
+// Tcl Message: xvlog --incr --relax -prj tb_frame_composition_vlog.prj xvhdl --incr --relax -prj tb_frame_composition_vhdl.prj 
+// TclEventType: LAUNCH_SIM_LOG
+// Tcl Message: INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/imports/src/frame_composition.vhd" into library xil_defaultlib INFO: [VRFC 10-3107] analyzing entity 'frame_composition' INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_frame_composition.vhd" into library xil_defaultlib INFO: [VRFC 10-3107] analyzing entity 'tb_frame_composition' Waiting for jobs to finish... No pending jobs, compilation finished. 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '3' seconds INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim' 
+// TclEventType: LAUNCH_SIM
+// Tcl Message: Completed static elaboration Starting simulation data flow analysis Completed simulation data flow analysis Time Resolution for simulation is 1ps Compiling package std.standard Compiling package std.textio Compiling package ieee.std_logic_1164 Compiling package ieee.numeric_std Compiling module xil_defaultlib.glbl Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default] Compiling architecture rtl of entity xil_defaultlib.SinglePortROMFileInitGeneric [\SinglePortROMFileInitGeneric(g_...] Compiling architecture behavioral of entity xil_defaultlib.frame_composition [\frame_composition(1,63)\] Compiling architecture sim of entity xil_defaultlib.tb_frame_composition 
+// TclEventType: LOAD_FEATURE
+// Tcl Message: Built simulation snapshot tb_frame_composition_behav 
+// Tcl Message: run_program: Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 7488.234 ; gain = 0.000 ; free physical = 6298 ; free virtual = 14863 
+// Tcl Message: INFO: [USF-XSim-69] 'elaborate' step finished in '5' seconds INFO: [USF-XSim-4] XSim::Simulate design INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim' INFO: [USF-XSim-98] *** Running xsim 
+// Tcl Message:    with args "tb_frame_composition_behav -key {Behavioral:sim_1:Functional:tb_frame_composition} -tclbatch {tb_frame_composition.tcl} -log {simulate.log}" 
+// Tcl Message: INFO: [USF-XSim-8] Loading simulator feature 
+// Tcl Message: Vivado Simulator 2020.2 
+// TclEventType: SIMULATION_CREATE_SIMULATION_OBJECT
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// WARNING: HEventQueue.dispatchEvent() is taking  1583 ms.
+// Tcl Message: Time resolution is 1 ps 
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// Elapsed time: 16 seconds
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // v
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_OPEN_WCFG
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: WAVEFORM_OPEN_WCFG
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// Waveform: addNotify
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// Tcl Message: source tb_frame_composition.tcl 
+// Tcl Message: # set curr_wave [current_wave_config] # if { [string length $curr_wave] == 0 } { #   if { [llength [get_objects]] > 0} { #     add_wave / #     set_property needs_save false [current_wave_config] #   } else { #      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console." #   } # } 
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,689 MB. GUI used memory: 100 MB. Current time: 12/2/26, 9:35:54 AM CET
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: SIMULATION_OBJECT_TREE_RESTORED
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: # run 1000ns 
+// Tcl Message: INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_frame_composition_behav' loaded. INFO: [USF-XSim-97] XSim simulation ran for 1000ns 
+// Tcl Message: launch_simulation: Time (s): cpu = 00:00:20 ; elapsed = 00:00:17 . Memory (MB): peak = 7555.164 ; gain = 66.930 ; free physical = 5959 ; free virtual = 14595 
+// 'd' command handler elapsed time: 17 seconds
+dismissDialog("Run Simulation"); // e
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+selectButton(RDIResource.GraphicalView_ZOOM_FIT, "Waveform Viewer_zoom_fit"); // E
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,704 MB. GUI used memory: 98 MB. Current time: 12/2/26, 9:35:59 AM CET
+selectButton(RDIResource.GraphicalView_ZOOM_IN, "Waveform Viewer_zoom_in"); // E
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+selectButton(RDIResource.GraphicalView_ZOOM_IN, "Waveform Viewer_zoom_in"); // E
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,704 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,704 MB. GUI used memory: 97 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,704 MB. GUI used memory: 101 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,704 MB. GUI used memory: 101 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,704 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,704 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,704 MB. GUI used memory: 93 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,704 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,704 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 2,088 MB. GUI used memory: 94 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// [Engine Memory]: 2,088 MB (+324921kb) [00:01:17]
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 2,088 MB. GUI used memory: 97 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 2,088 MB. GUI used memory: 101 MB. Current time: 12/2/26, 9:36:08 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,841 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:09 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,841 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:09 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:09 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:09 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 93 MB. Current time: 12/2/26, 9:36:09 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,834 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:10 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,834 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:10 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,834 MB. GUI used memory: 99 MB. Current time: 12/2/26, 9:36:10 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,834 MB. GUI used memory: 103 MB. Current time: 12/2/26, 9:36:10 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,834 MB. GUI used memory: 103 MB. Current time: 12/2/26, 9:36:10 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,834 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:10 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,834 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:10 AM CET
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+selectTreeTable(PAResourceQtoS.SimulationScopesPanel_SIMULATE_SCOPE_TABLE, "dut2 ; frame_composition(Behavioral) ; VHDL Entity", 2, "dut2", 0, true); // c - Node
+// TclEventType: SIMULATION_REQUEST_SELECT_SCOPES
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// [GUI Memory]: 149 MB (+27kb) [00:01:21]
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+selectTreeTable(PAResourceQtoS.SimulationObjectsPanel_SIMULATION_OBJECTS_TREE_TABLE, "header_addr[15:0] ; 0000 ; Array", 10, "header_addr[15:0]", 0, true); // c - Node
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+selectTreeTable(PAResourceQtoS.SimulationObjectsPanel_SIMULATION_OBJECTS_TREE_TABLE, "header_dout[23:0] ; ffffff ; Array", 11, "header_dout[23:0]", 0, true); // c - Node
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+selectButton(PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH, "simulation_relaunch"); // E
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RELAUNCH
+// b (cr):  Relaunch Simulation : addNotify
+// TclEventType: SIMULATION_MODEL_ABOUT_TO_CLOSE
+// Tcl Message: relaunch_sim 
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_MODEL_RELOADED
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: LAUNCH_SIM
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_LOCK_CHANGE
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: RSB_CLOSE_DIAGRAM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// Tcl Message: Command: launch_simulation -simset sim_1 -mode behavioral 
+// Tcl Message: xvlog --incr --relax -prj tb_frame_composition_vlog.prj xvhdl --incr --relax -prj tb_frame_composition_vhdl.prj 
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: LAUNCH_SIM
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_LOCK_CHANGE
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: RSB_CLOSE_DIAGRAM
+// Tcl Message: Waiting for jobs to finish... No pending jobs, compilation finished. 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '1' seconds 
+// Tcl Message: Command: launch_simulation -simset sim_1 -mode behavioral 
+// Tcl Message: INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator... INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim' INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim' 
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: Completed static elaboration INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel 
+// Tcl Message: INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds 
+// Tcl Message: Vivado Simulator 2020.2 
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_MODEL_ABOUT_TO_CLOSE
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_MODEL_RELOADED
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_DELETE_ALL_BREAKPOINTS
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// HMemoryUtils.trashcanNow. Engine heap size: 1,837 MB. GUI used memory: 115 MB. Current time: 12/2/26, 9:36:28 AM CET
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: SIMULATION_OBJECT_TREE_RESTORED
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: Time resolution is 1 ps relaunch_sim: Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 7555.164 ; gain = 0.000 ; free physical = 6512 ; free virtual = 15025 
+// 'a' command handler elapsed time: 8 seconds
+dismissDialog("Relaunch Simulation"); // b
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 92 MB. Current time: 12/2/26, 9:36:31 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 99 MB. Current time: 12/2/26, 9:36:31 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:31 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:31 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 96 MB. Current time: 12/2/26, 9:36:34 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:34 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 97 MB. Current time: 12/2/26, 9:36:34 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:34 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 95 MB. Current time: 12/2/26, 9:36:34 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:34 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 95 MB. Current time: 12/2/26, 9:36:34 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 97 MB. Current time: 12/2/26, 9:36:34 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 97 MB. Current time: 12/2/26, 9:36:35 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 97 MB. Current time: 12/2/26, 9:36:35 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:35 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 95 MB. Current time: 12/2/26, 9:36:35 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 95 MB. Current time: 12/2/26, 9:36:35 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 101 MB. Current time: 12/2/26, 9:36:35 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:35 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:35 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 99 MB. Current time: 12/2/26, 9:36:36 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 91 MB. Current time: 12/2/26, 9:36:36 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 93 MB. Current time: 12/2/26, 9:36:36 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 93 MB. Current time: 12/2/26, 9:36:36 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 1,838 MB. GUI used memory: 97 MB. Current time: 12/2/26, 9:36:36 AM CET
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// Elapsed time: 197 seconds
+selectTab((HResource) null, (HResource) null, "Sources", 1); // aK
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_frame_composition(sim) (tb_frame_composition.vhd)]", 8); // D
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_frame_composition(sim) (tb_frame_composition.vhd), dut2 : frame_composition(Behavioral) (frame_composition.vhd)]", 10); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 13, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 13, true, false, false, false, false, true); // D - Double Click - Node
+selectCodeEditor("tb_vga_timing.vhd", 256, 443); // bP
+selectCodeEditor("tb_vga_timing.vhd", 288, 428); // bP
+selectCodeEditor("tb_vga_timing.vhd", 143, 369); // bP
+typeControlKey((HResource) null, "tb_vga_timing.vhd", 'c'); // bP
+selectCodeEditor("tb_vga_timing.vhd", 122, 459); // bP
+selectCodeEditor("tb_vga_timing.vhd", 122, 458, false, false, false, false, true); // bP - Double Click
+selectCodeEditor("tb_vga_timing.vhd", 124, 450); // bP
+selectCodeEditor("tb_vga_timing.vhd", 124, 452, false, false, false, false, true); // bP - Double Click
+selectCodeEditor("tb_vga_timing.vhd", 118, 454); // bP
+selectCodeEditor("tb_vga_timing.vhd", 121, 457); // bP
+selectCodeEditor("tb_vga_timing.vhd", 125, 447); // bP
+typeControlKey((HResource) null, "tb_vga_timing.vhd", 'v'); // bP
+selectCodeEditor("tb_vga_timing.vhd", 145, 485); // bP
+selectCodeEditor("tb_vga_timing.vhd", 143, 485, false, false, false, false, true); // bP - Double Click
+selectCodeEditor("tb_vga_timing.vhd", 136, 486); // bP
+selectCodeEditor("tb_vga_timing.vhd", 145, 486); // bP
+selectCodeEditor("tb_vga_timing.vhd", 144, 486); // bP
+selectCodeEditor("tb_vga_timing.vhd", 131, 487); // bP
+selectCodeEditor("tb_vga_timing.vhd", 138, 492); // bP
+selectCodeEditor("tb_vga_timing.vhd", 169, 472); // bP
+selectCodeEditor("tb_vga_timing.vhd", 333, 469); // bP
+selectCodeEditor("tb_vga_timing.vhd", 58, 475); // bP
+typeControlKey((HResource) null, "tb_vga_timing.vhd", 'c'); // bP
+selectCodeEditor("tb_vga_timing.vhd", 445, 488); // bP
+typeControlKey((HResource) null, "tb_vga_timing.vhd", 'v'); // bP
+selectCodeEditor("tb_vga_timing.vhd", 219, 505); // bP
+selectCodeEditor("tb_vga_timing.vhd", 230, 505); // bP
+selectCodeEditor("tb_vga_timing.vhd", 257, 506); // bP
+selectCodeEditor("tb_vga_timing.vhd", 257, 506, false, false, false, false, true); // bP - Double Click
+selectCodeEditor("tb_vga_timing.vhd", 224, 476); // bP
+// Elapsed time: 19 seconds
+selectCodeEditor("tb_vga_timing.vhd", 211, 401); // bP
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd)]", 1, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd)]", 1, true, false, false, false, false, true); // D - Double Click - Node
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // F
+// HMemoryUtils.trashcanNow. Engine heap size: 1,855 MB. GUI used memory: 93 MB. Current time: 12/2/26, 9:41:15 AM CET
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd), part_1_i : part_1 (part_1.bd)]", 2, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd), part_1_i : part_1 (part_1.bd)]", 2, true, false, false, false, false, true); // D - Double Click - Node
+// bz (cr):  Open Block Design : addNotify
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_LOCK_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_OPEN_DIAGRAM
+// Tcl Message: open_bd_design {/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd} 
+// Tcl Message: Reading block design file </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd>... Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0 Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - proc_sys_reset_0 Adding component instance block -- xilinx.com:module_ref:vga_timing:1.0 - vga_timing_0 Adding component instance block -- xilinx.com:module_ref:frame_composition:1.0 - frame_composition_0 Successfully read diagram <part_1> from block design file </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+// TclEventType: RSB_OPEN_DIAGRAM
+// WARNING: HEventQueue.dispatchEvent() is taking  1013 ms.
+dismissDialog("Open Block Design"); // bz
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// r (cr): Re-customize Module Reference: addNotify
+dismissDialog("Re-customize Module Reference"); // r
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "tb_vga_timing.vhd", 1); // m
+selectCodeEditor("tb_vga_timing.vhd", 249, 287); // bP
+selectCodeEditor("tb_vga_timing.vhd", 230, 308); // bP
+selectCodeEditor("tb_vga_timing.vhd", 227, 308); // bP
+typeControlKey((HResource) null, "tb_vga_timing.vhd", 'c'); // bP
+selectCodeEditor("tb_vga_timing.vhd", 229, 355); // bP
+selectCodeEditor("tb_vga_timing.vhd", 223, 356); // bP
+typeControlKey((HResource) null, "tb_vga_timing.vhd", 'v'); // bP
+selectCodeEditor("tb_vga_timing.vhd", 260, 338); // bP
+selectCodeEditor("tb_vga_timing.vhd", 105, 335); // bP
+selectCodeEditor("tb_vga_timing.vhd", 348, 341); // bP
+selectCodeEditor("tb_vga_timing.vhd", 142, 331); // bP
+selectCodeEditor("tb_vga_timing.vhd", 142, 331, false, false, false, false, true); // bP - Double Click
+typeControlKey((HResource) null, "tb_vga_timing.vhd", 'c'); // bP
+selectCodeEditor("tb_vga_timing.vhd", 298, 339); // bP
+typeControlKey((HResource) null, "tb_vga_timing.vhd", 'v'); // bP
+selectCodeEditor("tb_vga_timing.vhd", 522, 333); // bP
+selectCodeEditor("tb_vga_timing.vhd", 458, 339); // bP
+typeControlKey((HResource) null, "tb_vga_timing.vhd", 'c'); // bP
+selectCodeEditor("tb_vga_timing.vhd", 299, 279); // bP
+selectCodeEditor("tb_vga_timing.vhd", 293, 293); // bP
+typeControlKey((HResource) null, "tb_vga_timing.vhd", 'v'); // bP
+selectCodeEditor("tb_vga_timing.vhd", 411, 298); // bP
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectCodeEditor("tb_vga_timing.vhd", 621, 219); // bP
+selectTab((HResource) null, (HResource) null, "Sources", 0); // aK
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 18, true, false, false, false, true, false); // D - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // ah
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // ah
+selectMenuItem(PAResourceCommand.PACommandNames_SET_AS_TOP, "Set as Top"); // ak
+// Run Command: PAResourceCommand.PACommandNames_SET_AS_TOP
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: set_property top tb_vga_timing [get_filesets sim_1] 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: set_property top_lib xil_defaultlib [get_filesets sim_1] 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,932 MB. GUI used memory: 99 MB. Current time: 12/2/26, 9:42:20 AM CET
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Simulation, Run Simulation]", 10, false); // u
+// Waveform: addNotify
+// Waveform: addNotify
+// Waveform: addNotify
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+selectMenuItem(PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL, "Run Behavioral Simulation"); // ak
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL
+// e (cr):  Run Simulation : addNotify
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// Tcl Message: launch_simulation 
+// Tcl Message: Command: launch_simulation  
+// Tcl Message: xvlog --incr --relax -prj tb_vga_timing_vlog.prj xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj 
+// TclEventType: LAUNCH_SIM_LOG
+selectButton(RDIResource.ProgressDialog_CANCEL, "Cancel"); // a
+// Tcl Message: Waiting for jobs to finish... No pending jobs, compilation finished. 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '1' seconds INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim' INFO: [Common 17-41] Interrupt caught. Command should exit soon. 
+// Tcl Message: xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vga_timing_behav xil_defaultlib.tb_vga_timing xil_defaultlib.glbl -log elaborate.log 
+// CommandFailedException: ERROR: [Common 17-69] Command failed:  
+// Tcl Message: INFO: [Common 17-344] 'run_program' was cancelled INFO: [Vivado 12-5357] 'elaborate' step aborted INFO: [Common 17-344] 'launch_simulation' was cancelled 
+// 'd' command handler elapsed time: 4 seconds
+dismissDialog("Run Simulation"); // e
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd)]", 17, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 18, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 18, true, false, false, false, true, false); // D - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // ah
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // ah
+selectMenuItem(PAResourceCommand.PACommandNames_SET_AS_TOP, "Set as Top"); // ak
+// Run Command: PAResourceCommand.PACommandNames_SET_AS_TOP
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 18, true, false, false, false, true, false); // D - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // ah
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // ah
+selectMenuItem(PAResourceCommand.PACommandNames_SET_AS_TOP, "Set as Top"); // ak
+// Run Command: PAResourceCommand.PACommandNames_SET_AS_TOP
+selectButton(PAResourceTtoZ.TaskBanner_CLOSE, (String) null); // k
+closeTask("Simulation", "Behavioral Simulation - Functional - sim_1 - tb_frame_composition", "DesignTask.SIMULATION");
+// A (cr): Confirm Close: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Confirm Close"); // A
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_CLOSE_WCFG
+// bz (cr):  Close : addNotify
+selectButton("OptionPane.button", "Discard"); // JButton
+// TclEventType: SIMULATION_CLOSE_SIMULATION
+// Tcl Message: close_sim 
+// Tcl Message: INFO: [Simtcl 6-16] Simulation closed 
+dismissDialog("Close"); // bz
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 18, true, false, false, false, true, false); // D - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // ah
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // ah
+selectMenuItem(PAResourceCommand.PACommandNames_SET_AS_TOP, "Set as Top"); // ak
+// Run Command: PAResourceCommand.PACommandNames_SET_AS_TOP
+selectButton(PAResourceTtoZ.TaskBanner_CLOSE, (String) null); // k
+closeTask("IP Integrator", "Block Design", "DesignTask.IP_INTEGRATOR");
+// A (cr): Confirm Close: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+// bz (cr):  Close Block Designs : addNotify
+// TclEventType: RSB_CLOSE_DIAGRAM
+dismissDialog("Confirm Close"); // A
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_ADDRNETWORK
+// TclEventType: RSB_SCRIPT_TASK
+// Tcl Message: close_bd_design [get_bd_designs part_1] 
+// Tcl Message: Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui>  
+dismissDialog("Close Block Designs"); // bz
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 18, true, false, false, false, true, false); // D - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // ah
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // ah
+selectMenuItem(PAResourceCommand.PACommandNames_SET_AS_TOP, "Set as Top"); // ak
+// Run Command: PAResourceCommand.PACommandNames_SET_AS_TOP
+// Elapsed time: 12 seconds
+selectButton(PAResourceTtoZ.TaskBanner_CLOSE, (String) null); // k
+closeTask("Project Manager", "Project Manager", "DesignTask.PROJECT_MANAGER");
+// Run Command: PAResourceCommand.PACommandNames_CLOSE_PROJECT
+// A (cr): Close Project: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+// bz (cr):  Close Project : addNotify
+// TclEventType: PROJECT_CLOSE
+dismissDialog("Close Project"); // A
+// HMemoryUtils.trashcanNow. Engine heap size: 1,828 MB. GUI used memory: 92 MB. Current time: 12/2/26, 9:43:18 AM CET
+// Tcl Message: close_project 
+dismissDialog("Close Project"); // bz
+selectList(PAResourceQtoS.SyntheticaGettingStartedView_RECENT_PROJECTS, "/users/local/SECTI/part_1_student_2026/part_1.xpr", 0); // r
+// bz (cr):  Open Project : addNotify
+// Opening Vivado Project: /users/local/SECTI/part_1_student_2026/part_1.xpr. Version: Vivado v2020.2 
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_NEW
+// Tcl Message: open_project /users/local/SECTI/part_1_student_2026/part_1.xpr 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'. 
+// Project name: part_1; location: /users/local/SECTI/part_1_student_2026; part: xc7z020clg484-1
+dismissDialog("Open Project"); // bz
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Utility Sources]", 1); // D
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 0); // D
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: update_compile_order -fileset sim_1 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed time: 29 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 6); // D
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Simulation, Run Simulation]", 10, false); // u
+selectMenuItem(PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL, "Run Behavioral Simulation"); // ak
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL
+// e (cr):  Run Simulation : addNotify
+// TclEventType: LAUNCH_SIM
+// Tcl Message: launch_simulation 
+// Tcl Message: Command: launch_simulation  
+// Tcl Message: INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator... 
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_LOCK_CHANGE
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: RSB_CLOSE_DIAGRAM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// Tcl Message: xvlog --incr --relax -prj tb_vga_timing_vlog.prj xvhdl --incr --relax -prj tb_vga_timing_vhdl.prj 
+// TclEventType: LAUNCH_SIM_LOG
+// Tcl Message: INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd" into library xil_defaultlib INFO: [VRFC 10-3107] analyzing entity 'tb_vga_timing' Waiting for jobs to finish... No pending jobs, compilation finished. 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '2' seconds INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim' 
+// TclEventType: LAUNCH_SIM
+// Tcl Message: INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds INFO: [USF-XSim-4] XSim::Simulate design INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim' INFO: [USF-XSim-98] *** Running xsim 
+// Tcl Message:    with args "tb_vga_timing_behav -key {Behavioral:sim_1:Functional:tb_vga_timing} -tclbatch {tb_vga_timing.tcl} -log {simulate.log}" 
+// Tcl Message: INFO: [USF-XSim-8] Loading simulator feature 
+// Tcl Message: Vivado Simulator 2020.2 
+// TclEventType: SIMULATION_CREATE_SIMULATION_OBJECT
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// [GUI Memory]: 158 MB (+1782kb) [00:09:16]
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// Tcl Message: Time resolution is 1 ps 
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // v
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_OPEN_WCFG
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: WAVEFORM_OPEN_WCFG
+// Waveform: addNotify
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,984 MB. GUI used memory: 124 MB. Current time: 12/2/26, 9:44:08 AM CET
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_DELAYED_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: SIMULATION_OBJECT_TREE_RESTORED
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: source tb_vga_timing.tcl 
+// Tcl Message: # set curr_wave [current_wave_config] # if { [string length $curr_wave] == 0 } { #   if { [llength [get_objects]] > 0} { #     add_wave / #     set_property needs_save false [current_wave_config] #   } else { #      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console." #   } # } # run 1000ns 
+// Tcl Message: Error: Error : pixel_x is out of bound Time: 0 ps  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd Error: Error : pixel_y is out of bound Time: 0 ps  Iteration: 0  Process: /tb_vga_timing/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/imports/sim/tb_vga_timing.vhd 
+// Tcl Message: INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_vga_timing_behav' loaded. INFO: [USF-XSim-97] XSim simulation ran for 1000ns 
+// Tcl Message: launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 7611.707 ; gain = 47.008 ; free physical = 6712 ; free virtual = 15289 
+// 'd' command handler elapsed time: 7 seconds
+dismissDialog("Run Simulation"); // e
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,899 MB. GUI used memory: 101 MB. Current time: 12/2/26, 9:44:15 AM CET
+// TclEventType: SIMULATION_UPDATE_SCOPE_TREE
+// TclEventType: SIMULATION_UPDATE_STACKS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_PROTOCOL_INSTANCE_TREE
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// Elapsed time: 209 seconds
+selectTab((HResource) null, (HResource) null, "Sources", 1); // aK
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 6, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, tb_vga_timing(sim) (tb_vga_timing.vhd)]", 6, true, false, false, false, false, true); // D - Double Click - Node
+// Elapsed time: 24 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0); // D
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd)]", 1); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd), part_1_i : part_1 (part_1.bd)]", 2, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd), part_1_i : part_1 (part_1.bd)]", 2, true, false, false, false, false, true); // D - Double Click - Node
+// bz (cr):  Open Block Design : addNotify
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_LOCK_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_OPEN_DIAGRAM
+// Tcl Message: open_bd_design {/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd} 
+// Tcl Message: Reading block design file </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd>... Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0 Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - proc_sys_reset_0 Adding component instance block -- xilinx.com:module_ref:vga_timing:1.0 - vga_timing_0 Adding component instance block -- xilinx.com:module_ref:frame_composition:1.0 - frame_composition_0 Successfully read diagram <part_1> from block design file </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+// TclEventType: RSB_OPEN_DIAGRAM
+dismissDialog("Open Block Design"); // bz
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// r (cr): Re-customize Module Reference: addNotify
+dismissDialog("Re-customize Module Reference"); // r
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// r (cr): Re-customize Module Reference: addNotify
+// Elapsed time: 17 seconds
+dismissDialog("Re-customize Module Reference"); // r
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// r (cr): Re-customize Module Reference: addNotify
+// [GUI Memory]: 171 MB (+5345kb) [00:14:12]
+// Elapsed time: 21 seconds
+dismissDialog("Re-customize Module Reference"); // r
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// r (cr): Re-customize Module Reference: addNotify
+dismissDialog("Re-customize Module Reference"); // r
+// Elapsed time: 66 seconds
+selectTab((HResource) null, (HResource) null, "Sources", 0); // aK
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd)]", 1, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd)]", 1, true, false, false, false, false, true); // D - Double Click - Node
+// Elapsed time: 15 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd)]", 1); // D
+// Elapsed time: 17 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd), part_1_i : part_1 (part_1.bd)]", 2, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, part_1_wrapper(STRUCTURE) (part_1_wrapper.vhd), part_1_i : part_1 (part_1.bd)]", 2, true, false, false, false, false, true); // D - Double Click - Node
+// bz (cr):  Open Block Design : addNotify
+// TclEventType: RSB_OPEN_DIAGRAM
+// Tcl Message: open_bd_design {/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd} 
+dismissDialog("Open Block Design"); // bz
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// r (cr): Re-customize Module Reference: addNotify
+// Elapsed time: 24 seconds
+dismissDialog("Re-customize Module Reference"); // r
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// r (cr): Re-customize Module Reference: addNotify
+dismissDialog("Re-customize Module Reference"); // r
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, frame_composition(Behavioral) (frame_composition.vhd)]", 3, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, frame_composition(Behavioral) (frame_composition.vhd)]", 3, true, false, false, false, false, true); // D - Double Click - Node
+// Elapsed time: 22 seconds
+selectCodeEditor("frame_composition.vhd", 297, 235); // bP
+selectCodeEditor("frame_composition.vhd", 297, 235, false, false, false, false, true); // bP - Double Click
+// Elapsed time: 70 seconds
+selectCodeEditor("frame_composition.vhd", 488, 229); // bP
+selectCodeEditor("frame_composition.vhd", 165, 220); // bP
+selectCodeEditor("frame_composition.vhd", 390, 276); // bP
+// Elapsed time: 36 seconds
+selectCodeEditor("frame_composition.vhd", 74, 379); // bP
+selectCodeEditor("frame_composition.vhd", 172, 381); // bP
+selectCodeEditor("frame_composition.vhd", 347, 405); // bP
+selectCodeEditor("frame_composition.vhd", 393, 204); // bP
+selectCodeEditor("frame_composition.vhd", 393, 204, false, false, false, false, true); // bP - Double Click
+selectCodeEditor("frame_composition.vhd", 393, 204); // bP
+selectCodeEditor("frame_composition.vhd", 393, 204, false, false, false, false, true); // bP - Double Click
+selectCodeEditor("frame_composition.vhd", 369, 201); // bP
+selectCodeEditor("frame_composition.vhd", 369, 201, false, false, false, false, true); // bP - Double Click
+selectCodeEditor("frame_composition.vhd", 334, 285); // bP
+selectCodeEditor("frame_composition.vhd", 316, 162); // bP
+selectCodeEditor("frame_composition.vhd", 316, 162, false, false, false, false, true); // bP - Double Click
+selectCodeEditor("frame_composition.vhd", 326, 177); // bP
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 1,989 MB. GUI used memory: 107 MB. Current time: 12/2/26, 9:54:25 AM CET
+// Elapsed time: 17 seconds
+selectButton(PAResourceOtoP.PlanAheadTab_REFRESH_CHANGED_MODULES, "Refresh Changed Modules"); // h
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_MESSAGE_UPDATE
+// TclEventType: RSB_BITABEN_IPREPODATA_REFRESH
+// TclEventType: BDCELL_LOCK_CHANGE
+// TclEventType: RSB_OPEN_DIAGRAM
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// TclEventType: FILESET_UPDATE_IP
+// TclEventType: IP_UPGRADE_COMPLETE
+// Tcl Message: update_module_reference part_1_frame_composition_0_0 
+// Tcl Message: INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository). INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository). INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'. 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified 
+// Tcl Message: Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd' 
+// Tcl Message: INFO: [IP_Flow 19-1972] Upgraded part_1_frame_composition_0_0 from frame_composition_v1_0 1.0 to frame_composition_v1_0 1.0 
+// Tcl Message: Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd>  Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui>  
+// HMemoryUtils.trashcanNow. Engine heap size: 2,026 MB. GUI used memory: 107 MB. Current time: 12/2/26, 9:54:40 AM CET
+// Elapsed time: 24 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Generate Bitstream]", 20, false); // u
+// Run Command: PAResourceCommand.PACommandNames_RUN_BITGEN
+// A (cr): Synthesis is Out-of-date: addNotify
+selectButton(RDIResource.BaseDialog_YES, "Yes"); // a
+// bz (cr):  Resetting Runs : addNotify
+dismissDialog("Synthesis is Out-of-date"); // A
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// cD (cr): Launch Runs: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+// 'cA' command handler elapsed time: 3 seconds
+dismissDialog("Launch Runs"); // cD
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: launch_runs impl_1 -to_step write_bitstream -jobs 12 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_SAVE_DIAGRAM
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// bz (cr):  Generate Bitstream : addNotify
+// Tcl Message: INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate 
+// Tcl Message: Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd>  
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd 
+// Tcl Message: INFO: [BD 41-1029] Generation completed for the IP Integrator block frame_composition_0 . 
+// Tcl Message: Exporting to file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1.hwh Generated Block Design Tcl file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1_bd.tcl 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// Tcl Message: Generated Hardware Definition File /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.hwdef 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 2,063 MB. GUI used memory: 108 MB. Current time: 12/2/26, 9:55:20 AM CET
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_MODIFY
+// Tcl Message: [Wed Dec  2 09:55:24 2026] Launched part_1_frame_composition_0_0_synth_1, synth_1... Run output will be captured here: part_1_frame_composition_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_frame_composition_0_0_synth_1/runme.log synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/runme.log [Wed Dec  2 09:55:24 2026] Launched impl_1... Run output will be captured here: /users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/runme.log 
+// Tcl Message: launch_runs: Time (s): cpu = 00:00:17 ; elapsed = 00:00:22 . Memory (MB): peak = 7704.750 ; gain = 0.000 ; free physical = 6559 ; free virtual = 15119 
+// Elapsed time: 21 seconds
+dismissDialog("Generate Bitstream"); // bz
+// TclEventType: RUN_STATUS_CHANGE
+// Elapsed time: 44 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "tb_vga_timing.vhd", 1); // m
+// Elapsed time: 66 seconds
+selectCodeEditor("tb_vga_timing.vhd", 360, 269); // bP
+selectCodeEditor("tb_vga_timing.vhd", 360, 269, false, false, false, false, true); // bP - Double Click
+selectCodeEditor("tb_vga_timing.vhd", 372, 263); // bP
+selectCodeEditor("tb_vga_timing.vhd", 372, 263, false, false, false, false, true); // bP - Double Click
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// ag (cr): Bitstream Generation Completed: addNotify
+// Elapsed time: 380 seconds
+selectRadioButton(PAResourceCommand.PACommandNames_OPEN_HARDWARE_MANAGER, "Open Hardware Manager"); // a
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+// Run Command: PAResourceCommand.PACommandNames_OPEN_HARDWARE_MANAGER
+// Tcl Command: 'rdi::info_commands get_hw_probes'
+// Tcl Command: 'load_features labtools'
+// TclEventType: LOAD_FEATURE
+// bz (cr):  Open Hardware Manager : addNotify
+// TclEventType: HW_SESSION_OPEN
+// Tcl Message: open_hw_manager 
+dismissDialog("Open Hardware Manager"); // bz
+selectButton(PAResourceOtoP.ProgramDebugTab_OPEN_TARGET, "Open target"); // h
+selectMenuItem(PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET, "Auto Connect"); // ak
+// Run Command: PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET
+// bz (cr):  Auto Connect : addNotify
+// Tcl Message: connect_hw_server -allow_non_jtag 
+// Tcl Message: INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121 INFO: [Labtools 27-2222] Launching hw_server... 
+// TclEventType: HW_SERVER_UPDATE
+// Tcl Message: INFO: [Labtools 27-2221] Launch Output:  ****** Xilinx hw_server v2020.2   **** Build date : Nov 18 2020 at 09:50:49     ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.   INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042 INFO: [Labtools 27-3417] Launching cs_server... 
+// TclEventType: HW_SERVER_UPDATE
+// Tcl Message: INFO: [Labtools 27-2221] Launch Output:   ******** Xilinx cs_server v2020.2   ****** Build date   : Nov 03 2020-22:02:56     **** Build number : 2020.2.1604437376       ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.    
+// Tcl Message: connect_hw_server: Time (s): cpu = 00:00:00.99 ; elapsed = 00:00:07 . Memory (MB): peak = 7735.141 ; gain = 0.000 ; free physical = 6448 ; free virtual = 15160 
+// TclEventType: HW_TARGET_CHANGE
+// TclEventType: HW_TARGET_CLOSE
+// Tcl Message: open_hw_target 
+// Tcl Message: INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210248B189E1 
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_ADD
+// TclEventType: HW_TARGET_UPDATE
+// WARNING: HEventQueue.dispatchEvent() is taking  1998 ms.
+// Tcl Message: open_hw_target: Time (s): cpu = 00:00:02 ; elapsed = 00:00:07 . Memory (MB): peak = 8903.598 ; gain = 1168.457 ; free physical = 4954 ; free virtual = 13673 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1] 
+// Tcl Message: current_hw_device [get_hw_devices xc7z020_1] 
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// [Engine Memory]: 3,264 MB (+1123459kb) [00:29:13]
+// TclEventType: HW_DEVICE_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 3,288 MB. GUI used memory: 118 MB. Current time: 12/2/26, 10:04:05 AM CET
+// Tcl Message: refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z020_1] 0] 
+// Tcl Message: INFO: [Labtools 27-1435] Device xc7z020 (JTAG device index = 1) is not programmed (DONE status = 0). 
+// Elapsed time: 15 seconds
+dismissDialog("Auto Connect"); // bz
+selectButton(PAResourceOtoP.ProgramDebugTab_PROGRAM_DEVICE, "Program device"); // h
+// Run Command: PAResourceCommand.PACommandNames_PROGRAM_FPGA
+// bC (cr): Program Device: addNotify
+selectButton(PAResourceOtoP.ProgramFpgaDialog_PROGRAM, "Program"); // a
+// bz (cr):  Program Device : addNotify
+dismissDialog("Program Device"); // bC
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROBES.FILE {} [get_hw_devices xc7z020_1] 
+// Tcl Message: set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1] 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1] 
+// Tcl Message: program_hw_devices [get_hw_devices xc7z020_1] 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: INFO: [Labtools 27-3164] End of startup status: HIGH 
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_DEVICE_PROBES_CHANGE
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: HW_DEVICE_PROBES_CHANGE
+// Tcl Message: refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0] 
+// Tcl Message: INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it. 
+// 'I' command handler elapsed time: 4 seconds
+dismissDialog("Program Device"); // bz
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_TARGET_CLOSE
+// TclEventType: HW_SYSMON_DELETE
+// TclEventType: HW_TARGET_UPDATE
+// TclEventType: DEBUG_PROBE_DELETE
+// Tcl Message: ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210248B189E1 
+// o (cr): Close Hardware Target: addNotify
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_SERVER_UPDATE
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_SERVER_UPDATE
+// TclEventType: HW_TARGET_CHANGE
+// TclEventType: HW_TARGET_CLOSE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_ADD
+// TclEventType: HW_TARGET_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// Elapsed time: 48 seconds
+selectButton(PAResourceAtoD.CmdMsgDialog_OK, "OK"); // f
+dismissDialog("Close Hardware Target"); // o
+selectButton(PAResourceOtoP.ProgramDebugTab_PROGRAM_DEVICE, "Program device"); // h
+// Run Command: PAResourceCommand.PACommandNames_PROGRAM_FPGA
+// bC (cr): Program Device: addNotify
+selectButton(PAResourceOtoP.ProgramFpgaDialog_PROGRAM, "Program"); // a
+// bz (cr):  Program Device : addNotify
+// TclEventType: HW_DEVICE_CHANGE
+dismissDialog("Program Device"); // bC
+// Tcl Message: set_property PROBES.FILE {} [get_hw_devices xc7z020_1] 
+// Tcl Message: set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1] 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1] 
+// Tcl Message: program_hw_devices [get_hw_devices xc7z020_1] 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: INFO: [Labtools 27-3164] End of startup status: HIGH 
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// [GUI Memory]: 180 MB (+73kb) [00:30:14]
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_DEVICE_PROBES_CHANGE
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: HW_DEVICE_PROBES_CHANGE
+// Tcl Message: refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0] 
+// Tcl Message: INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it. 
+// 'I' command handler elapsed time: 4 seconds
+dismissDialog("Program Device"); // bz
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:20 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:20 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:20 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:20 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:20 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:20 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:20 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:20 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:20 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:20 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:21 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:22 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:23 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:24 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2020.2 (64-bit)
+# SW Build: 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Current time: Wed Dec 02 10:05:25 CET 2026
+# Process ID (PID): 29686
+# OS: Ubuntu
+# User: t24bruye
+# Project: part_1
+# Part: ZedBoard Zynq Evaluation and Development Kit (xc7z020clg484-1)
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid29686.debug)
+*/
+// HMemoryUtils.trashcanNow. Engine heap size: 3,329 MB. GUI used memory: 120 MB. Current time: 12/2/26, 10:05:55 AM CET
+// Elapsed time: 48 seconds
+selectButton(RDIResource.HExceptionDialog_EXIT, "Exit"); // a
+// A (cr): Exit Vivado: addNotify
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a
+dismissDialog("Exit Vivado"); // A
+// Elapsed time: 270 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // ac
+dismissMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // ac
+selectMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // ac
+dismissMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // ac
+selectMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // ac
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // ah
+selectMenu(PAResourceItoN.MainMenuMgr_CHECKPOINT, "Checkpoint"); // ah
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // ah
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // ah
+selectMenu(PAResourceItoN.MainMenuMgr_IMPORT, "Import"); // ah
+selectMenu(PAResourceItoN.MainMenuMgr_EXPORT, "Export"); // ah
+selectMenuItem(PAResourceCommand.PACommandNames_EXPORT_HARDWARE, "Export Hardware..."); // ak
+dismissMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // ac
+// Run Command: PAResourceCommand.PACommandNames_EXPORT_HARDWARE
+// Tcl Command: 'get_property pfm_name [get_files -all {/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd}]'
+// Tcl Command: 'get_property pfm_name [get_files -all {/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd}]'
+// g (cr): Export Hardware Platform: addNotify
+selectButton("NEXT", "Next >"); // JButton
+selectRadioButton(PAResourceEtoH.ExportPlatformWizard_FIXED_POST_IMPL, "Include bitstream. This platform includes the complete hardware implementation and bitstream, in addition to the hardware specification for software tools."); // b
+selectButton("NEXT", "Next >"); // JButton
+// 'n' command handler elapsed time: 9 seconds
+dismissDialog("Export Hardware Platform"); // g
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_TARGET_CLOSE
+// TclEventType: HW_SYSMON_DELETE
+// TclEventType: HW_TARGET_UPDATE
+// TclEventType: DEBUG_PROBE_DELETE
+// Tcl Message: ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210248B189E1 
+// o (cr): Close Hardware Target: addNotify
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_SERVER_UPDATE
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// Elapsed time: 85 seconds
+selectButton(PAResourceAtoD.CmdMsgDialog_OK, "OK"); // f
+dismissDialog("Close Hardware Target"); // o

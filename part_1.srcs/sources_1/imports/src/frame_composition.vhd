@@ -50,6 +50,7 @@ architecture Behavioral of frame_composition is
     
     -- temp signal to detect changes in pixel displayed
     signal pixel_temp : std_logic_vector(9 downto 0);
+    constant size_header : integer := nb_col*nb_col;
 
     -- Header memory interface
     signal header_en   : std_logic := '1';
@@ -70,7 +71,7 @@ begin
     
     
     process(clk)
-        variable addr_count : integer range 0 to nb_lines*nb_col := 0;
+        variable addr_count : integer range 0 to size_header := 0;
     begin
             if (rising_edge(clk)) then
                 if rst_n = '0' then
@@ -82,9 +83,9 @@ begin
                         addr_count := 1;
                         pixel_temp <= pixel_x;
                     elsif pixel_temp /= pixel_x and ven = '1' then
-                        if addr_count < 38399 then
+                        if addr_count < size_header -1 then
                             addr_count := addr_count + 1;
-                        elsif addr_count = 38399 then
+                        else
                             addr_count := 0;
                         end if;
                         pixel_temp <= pixel_x;
@@ -95,20 +96,16 @@ begin
             end if;
     end process;
     
-
-    --pixel_y < "0000111100" 
     
    
-    process(ven, pixel_x, pixel_y, header_dout) -- ou process(all) en VHDL-2008
+    process(ven,pixel_x,pixel_y,header_dout)
         begin
-            -- Valeurs par défaut : indispensables pour ne pas inférer de latch
             VGA_R <= (others => '0');
             VGA_G <= (others => '0');
             VGA_B <= (others => '0');
         
             if ven = '1' then
                 if to_integer(unsigned(pixel_y)) < 60 then
-                    -- Cas 1 : bandeau header depuis la ROM
                     VGA_R <= header_dout(23 downto 20);
                     VGA_G <= header_dout(15 downto 12);
                     VGA_B <= header_dout(7 downto 4);
@@ -137,7 +134,6 @@ begin
                     VGA_G <= (others => '0');
                     VGA_B <= (others => '1');
                 else
-                    -- Fond par défaut dans la zone visible (blanc)
                     VGA_R <= (others => '1');
                     VGA_G <= (others => '1');
                     VGA_B <= (others => '1');
