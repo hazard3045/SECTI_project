@@ -1,9 +1,0 @@
-# compile vhdl design source files
-vhdl xil_defaultlib  \
-"../../../../part_1.srcs/sources_1/imports/src/SinglePortROMFileInitGeneric.vhd" \
-"../../../../part_1.srcs/sources_1/imports/src/frame_composition.vhd" \
-"../../../../part_1.srcs/sources_1/imports/src/vga_timing.vhd" \
-"../../../../part_1.srcs/sim_1/new/tb_frame_composition.vhd" \
-
-# Do not sort compile order
-nosort
