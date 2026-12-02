@@ -13,11 +13,11 @@ def create_finder(x, y):
     
 def create_timing():
     for i in range(200):
-        if 7*8<=i<200-7*8 :
+        if 8*8<=i<200-8*8 :
             for j in range(8):
                 if (i//8 %2 == 0):
-                    qr_code[i][j+5*8] = 1
-                    qr_code[j+5*8][i] = 1
+                    qr_code[i][j+6*8] = 1
+                    qr_code[j+6*8][i] = 1
 
 def create_alignement(x,y):
     for i in range(5*8):
@@ -42,7 +42,7 @@ def create_format():
     write_module(3,8)
     write_module(8,0)
     write_module(8,1)
-    write_module(8,6)
+    write_module(8,5)
     write_module(8,7)
     write_module(8,7)
     write_module(8,20)
@@ -52,7 +52,7 @@ def create_format():
 def apply_mask():
     for i in range(25):
         for j in range(25):
-            if(i<5 and 8<j<25-8) or (j<5 and 8<i<25-8) or (i>5 and 8<j<25-8)or (j>5 and 8<i<25-8)  or (i>21 and j> 16) or (j>21 and i> 16):
+            if(i<=5 and 8<j<25-8) or (j<=5 and 8<i<25-8) or (i>6 and 8<j<25-8)or (j>6 and 8<i<25-8)  or (i>21 and j> 16) or (j>21 and i> 16):
                 if (i*j) % 2 + (i*j )%3 == 0 :
                     write_module(i,j)
         
