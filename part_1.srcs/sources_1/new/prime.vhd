@@ -32,6 +32,9 @@ use IEEE.STD_LOGIC_1164.ALL;
 --use UNISIM.VComponents.all;
 
 entity prime is
+    generic (
+        delay : integer := 2;
+    );
     Port ( clk : in STD_LOGIC;
            rst_n : in STD_LOGIC;
            hsync : in STD_LOGIC;
@@ -48,7 +51,32 @@ end prime;
 
 architecture Behavioral of prime is
 
+    signal delay_hsync : STD_LOGIC_VECTOR (delay downto 0) := (others => '1') ;
+    signal delay_vsync : STD_LOGIC_VECTOR (delay downto 0) := (others => '1') ;
+
 begin
 
+    process(clk) 
+        begin
+            if (RISING_EDGE(clk)) then
+                if (rst_n = '0') then 
+                    out_hsync <= '1';
+                    out_vsync <= '1';
+                    out_VGA_R <= '0';
+                    out_VGA_R <= '0';
+                    out_VGA_R <= '0';
+                else 
+                    out_hsync <= delay_hsync(delay);
+                    out_vsync <= delay_vsync(delay);
+                    delay_hsync(delay downto 1) <= delay_hsync(delay-1 downto 0);
+                    delay_hsync(0) <= hsync;
+                    delay_vsync(delay downto 1) <= delay_vsync(delay-1 downto 0);
+                    delay_vsync(0) <= vsync;
+                    out_VGA_R <= VGA_R;
+                    out_VGA_G <= VGA_B;
+                    out_VGA_B <= VGA_B;
+                end if;
+            end if;
+        end process;
 
 end Behavioral;
