@@ -14,7 +14,9 @@
       "proc_sys_reset_0": "",
       "vga_timing_0": "",
       "frame_composition_0": "",
-      "optimus_0": ""
+      "optimus_0": "",
+      "reg0_gen_0": "",
+      "prime_0": ""
     },
     "ports": {
       "sys_clock": {
@@ -48,16 +50,16 @@
         "left": "3",
         "right": "0"
       },
-      "VGA_B": {
-        "direction": "O",
-        "left": "3",
-        "right": "0"
-      },
       "hsync": {
         "direction": "O"
       },
       "vsync": {
         "direction": "O"
+      },
+      "VGA_B": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
       }
     },
     "components": {
@@ -293,6 +295,165 @@
             "right": "0"
           }
         }
+      },
+      "reg0_gen_0": {
+        "vlnv": "xilinx.com:module_ref:reg0_gen:1.0",
+        "xci_name": "part_1_reg0_gen_0_0",
+        "xci_path": "ip/part_1_reg0_gen_0_0/part_1_reg0_gen_0_0.xci",
+        "inst_hier_path": "reg0_gen_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "reg0_gen",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I"
+          },
+          "module_x": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "module_y": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "n": {
+            "direction": "I",
+            "left": "2",
+            "right": "0"
+          },
+          "VGA_R": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "VGA_G": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "VGA_B": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "out_module_x": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "out_module_y": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "out_n": {
+            "direction": "O",
+            "left": "2",
+            "right": "0"
+          },
+          "out_VGA_R": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "out_VGA_G": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "out_VGA_B": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "reserved": {
+            "direction": "O"
+          }
+        }
+      },
+      "prime_0": {
+        "vlnv": "xilinx.com:module_ref:prime:1.0",
+        "xci_name": "part_1_prime_0_0",
+        "xci_path": "ip/part_1_prime_0_0/part_1_prime_0_0.xci",
+        "inst_hier_path": "prime_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "prime",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I"
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "hsync": {
+            "direction": "I"
+          },
+          "vsync": {
+            "direction": "I"
+          },
+          "VGA_R": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "VGA_G": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "VGA_B": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "out_hsync": {
+            "direction": "O"
+          },
+          "out_vsync": {
+            "direction": "O"
+          },
+          "out_VGA_R": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "out_VGA_G": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "out_VGA_B": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          }
+        }
       }
     },
     "nets": {
@@ -308,43 +469,15 @@
           "proc_sys_reset_0/slowest_sync_clk",
           "vga_timing_0/clk",
           "frame_composition_0/clk",
-          "optimus_0/clk"
+          "optimus_0/clk",
+          "reg0_gen_0/clk",
+          "prime_0/clk"
         ]
       },
       "reset_rtl_1": {
         "ports": [
           "reset_rtl",
           "proc_sys_reset_0/ext_reset_in"
-        ]
-      },
-      "frame_composition_0_VGA_R": {
-        "ports": [
-          "frame_composition_0/VGA_R",
-          "VGA_R"
-        ]
-      },
-      "frame_composition_0_VGA_G": {
-        "ports": [
-          "frame_composition_0/VGA_G",
-          "VGA_G"
-        ]
-      },
-      "frame_composition_0_VGA_B": {
-        "ports": [
-          "frame_composition_0/VGA_B",
-          "VGA_B"
-        ]
-      },
-      "vga_timing_0_hsync": {
-        "ports": [
-          "vga_timing_0/hsync",
-          "hsync"
-        ]
-      },
-      "vga_timing_0_vsync": {
-        "ports": [
-          "vga_timing_0/vsync",
-          "vsync"
         ]
       },
       "vga_timing_0_pixel_x": {
@@ -366,7 +499,9 @@
           "proc_sys_reset_0/peripheral_aresetn",
           "vga_timing_0/rst_n",
           "frame_composition_0/rst_n",
-          "optimus_0/rst_n"
+          "optimus_0/rst_n",
+          "reg0_gen_0/rst_n",
+          "prime_0/rst_n"
         ]
       },
       "vga_timing_0_ven": {
@@ -374,6 +509,102 @@
           "vga_timing_0/ven",
           "frame_composition_0/ven",
           "optimus_0/ven"
+        ]
+      },
+      "optimus_0_module_x": {
+        "ports": [
+          "optimus_0/module_x",
+          "reg0_gen_0/module_x"
+        ]
+      },
+      "optimus_0_module_y": {
+        "ports": [
+          "optimus_0/module_y",
+          "reg0_gen_0/module_y"
+        ]
+      },
+      "optimus_0_region": {
+        "ports": [
+          "optimus_0/region",
+          "reg0_gen_0/n"
+        ]
+      },
+      "frame_composition_0_VGA_R": {
+        "ports": [
+          "frame_composition_0/VGA_R",
+          "reg0_gen_0/VGA_R"
+        ]
+      },
+      "frame_composition_0_VGA_G": {
+        "ports": [
+          "frame_composition_0/VGA_G",
+          "reg0_gen_0/VGA_G"
+        ]
+      },
+      "frame_composition_0_VGA_B": {
+        "ports": [
+          "frame_composition_0/VGA_B",
+          "reg0_gen_0/VGA_B"
+        ]
+      },
+      "reg0_gen_0_out_VGA_R": {
+        "ports": [
+          "reg0_gen_0/out_VGA_R",
+          "prime_0/VGA_R"
+        ]
+      },
+      "reg0_gen_0_out_VGA_G": {
+        "ports": [
+          "reg0_gen_0/out_VGA_G",
+          "prime_0/VGA_G"
+        ]
+      },
+      "vga_timing_0_hsync": {
+        "ports": [
+          "vga_timing_0/hsync",
+          "prime_0/hsync"
+        ]
+      },
+      "vga_timing_0_vsync": {
+        "ports": [
+          "vga_timing_0/vsync",
+          "prime_0/vsync"
+        ]
+      },
+      "prime_0_out_hsync": {
+        "ports": [
+          "prime_0/out_hsync",
+          "hsync"
+        ]
+      },
+      "prime_0_out_vsync": {
+        "ports": [
+          "prime_0/out_vsync",
+          "vsync"
+        ]
+      },
+      "prime_0_out_VGA_R": {
+        "ports": [
+          "prime_0/out_VGA_R",
+          "VGA_B"
+        ]
+      },
+      "prime_0_out_VGA_G": {
+        "ports": [
+          "prime_0/out_VGA_G",
+          "VGA_R"
+        ]
+      },
+      "prime_0_out_VGA_B": {
+        "ports": [
+          "prime_0/out_VGA_B",
+          "VGA_G"
+        ]
+      },
+      "reg0_gen_0_out_VGA_B": {
+        "ports": [
+          "reg0_gen_0/out_VGA_B",
+          "prime_0/VGA_B"
         ]
       }
     }
