@@ -1,7 +1,7 @@
 --Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------
 --Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
---Date        : Wed Dec  2 09:55:12 2026
+--Date        : Tue Dec  8 14:30:16 2026
 --Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 --Command     : generate_target part_1_wrapper.bd
 --Design      : part_1_wrapper
@@ -30,9 +30,9 @@ architecture STRUCTURE of part_1_wrapper is
     reset_rtl : in STD_LOGIC;
     VGA_R : out STD_LOGIC_VECTOR ( 3 downto 0 );
     VGA_G : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    VGA_B : out STD_LOGIC_VECTOR ( 3 downto 0 );
     hsync : out STD_LOGIC;
-    vsync : out STD_LOGIC
+    vsync : out STD_LOGIC;
+    VGA_B : out STD_LOGIC_VECTOR ( 3 downto 0 )
   );
   end component part_1;
 begin

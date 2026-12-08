@@ -14,17 +14,30 @@ architecture sim of tb_optimus is
 
     signal clk     : std_logic := '0';
     signal rst_n   : std_logic := '0';
-    signal pixel_x : std_logic_vector(9 downto 0) := "0000000000";
-    signal pixel_y : std_logic_vector(9 downto 0) := "0000000000";
+    signal pixel_x : std_logic_vector(9 downto 0);
+    signal pixel_y : std_logic_vector(9 downto 0);
     signal module_x : std_logic_vector(4 downto 0) := "00000";
     signal module_y : std_logic_vector(4 downto 0) := "00000";
     signal region : std_logic_vector(2 downto 0) := "000";
-    signal ven     : std_logic := '1';
+    signal ven     : std_logic;
+    signal hsync : std_logic;
+    signal vsync : std_logic;
 
 begin
 
     -- Device under test
-    dut1 : entity work.optimus
+    dut1 : entity work.vga_timing
+        port map (
+            clk     => clk,
+            rst_n   => rst_n,
+            hsync   => hsync,
+            vsync   => vsync,
+            pixel_x => pixel_x,
+            pixel_y => pixel_y,
+            ven     => ven
+        );
+        
+    dut2 : entity work.optimus
         port map (
             clk     => clk,
             rst_n   => rst_n,
@@ -43,6 +56,7 @@ begin
     -- Reset
     reset_proc : process
     begin
+        
         rst_n <= '0';
         wait for 10 * C_CLK_PERIOD + C_CLK_PERIOD/3;
         rst_n <= '1';

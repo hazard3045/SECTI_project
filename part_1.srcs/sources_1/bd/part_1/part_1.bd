@@ -7,24 +7,37 @@
       "name": "part_1",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "synth_flow_mode": "Hierarchical",
-      "tool_version": "2020.2"
+      "tool_version": "2020.2",
+      "validated": "true"
     },
     "design_tree": {
       "clk_wiz_0": "",
       "proc_sys_reset_0": "",
       "vga_timing_0": "",
       "frame_composition_0": "",
-      "optimus_0": "",
       "reg0_gen_0": "",
-      "prime_0": ""
+      "Transformer": "",
+      "Sync": ""
     },
     "ports": {
       "sys_clock": {
         "type": "clk",
         "direction": "I",
         "parameters": {
+          "CLK_DOMAIN": {
+            "value": "part_1_sys_clock",
+            "value_src": "default"
+          },
           "FREQ_HZ": {
             "value": "100000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
           },
           "PHASE": {
             "value": "0.000"
@@ -35,6 +48,10 @@
         "type": "rst",
         "direction": "I",
         "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
           "POLARITY": {
             "value": "ACTIVE_HIGH"
           }
@@ -241,61 +258,6 @@
           }
         }
       },
-      "optimus_0": {
-        "vlnv": "xilinx.com:module_ref:optimus:1.0",
-        "xci_name": "part_1_optimus_0_0",
-        "xci_path": "ip/part_1_optimus_0_0/part_1_optimus_0_0.xci",
-        "inst_hier_path": "optimus_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "optimus",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I"
-          },
-          "rst_n": {
-            "type": "rst",
-            "direction": "I",
-            "parameters": {
-              "POLARITY": {
-                "value": "ACTIVE_LOW",
-                "value_src": "constant"
-              }
-            }
-          },
-          "ven": {
-            "direction": "I"
-          },
-          "pixel_x": {
-            "direction": "I",
-            "left": "9",
-            "right": "0"
-          },
-          "pixel_y": {
-            "direction": "I",
-            "left": "9",
-            "right": "0"
-          },
-          "module_x": {
-            "direction": "O",
-            "left": "4",
-            "right": "0"
-          },
-          "module_y": {
-            "direction": "O",
-            "left": "4",
-            "right": "0"
-          },
-          "region": {
-            "direction": "O",
-            "left": "2",
-            "right": "0"
-          }
-        }
-      },
       "reg0_gen_0": {
         "vlnv": "xilinx.com:module_ref:reg0_gen:1.0",
         "xci_name": "part_1_reg0_gen_0_0",
@@ -309,7 +271,21 @@
         "ports": {
           "clk": {
             "type": "clk",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "25000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
           },
           "module_x": {
             "direction": "I",
@@ -386,11 +362,85 @@
           }
         }
       },
-      "prime_0": {
+      "Transformer": {
+        "vlnv": "xilinx.com:module_ref:optimus:1.0",
+        "xci_name": "part_1_optimus_0_0",
+        "xci_path": "ip/part_1_optimus_0_0/part_1_optimus_0_0.xci",
+        "inst_hier_path": "Transformer",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "optimus",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "25000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "ven": {
+            "direction": "I"
+          },
+          "pixel_x": {
+            "direction": "I",
+            "left": "9",
+            "right": "0"
+          },
+          "pixel_y": {
+            "direction": "I",
+            "left": "9",
+            "right": "0"
+          },
+          "module_x": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "module_y": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "region": {
+            "direction": "O",
+            "left": "2",
+            "right": "0"
+          }
+        }
+      },
+      "Sync": {
         "vlnv": "xilinx.com:module_ref:prime:1.0",
         "xci_name": "part_1_prime_0_0",
         "xci_path": "ip/part_1_prime_0_0/part_1_prime_0_0.xci",
-        "inst_hier_path": "prime_0",
+        "inst_hier_path": "Sync",
+        "parameters": {
+          "delay": {
+            "value": "2"
+          }
+        },
         "reference_info": {
           "ref_type": "hdl",
           "ref_name": "prime",
@@ -399,7 +449,21 @@
         "ports": {
           "clk": {
             "type": "clk",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "25000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
           },
           "rst_n": {
             "type": "rst",
@@ -469,9 +533,9 @@
           "proc_sys_reset_0/slowest_sync_clk",
           "vga_timing_0/clk",
           "frame_composition_0/clk",
-          "optimus_0/clk",
           "reg0_gen_0/clk",
-          "prime_0/clk"
+          "Transformer/clk",
+          "Sync/clk"
         ]
       },
       "reset_rtl_1": {
@@ -484,14 +548,14 @@
         "ports": [
           "vga_timing_0/pixel_x",
           "frame_composition_0/pixel_x",
-          "optimus_0/pixel_x"
+          "Transformer/pixel_x"
         ]
       },
       "vga_timing_0_pixel_y": {
         "ports": [
           "vga_timing_0/pixel_y",
           "frame_composition_0/pixel_y",
-          "optimus_0/pixel_y"
+          "Transformer/pixel_y"
         ]
       },
       "proc_sys_reset_0_peripheral_aresetn": {
@@ -499,33 +563,33 @@
           "proc_sys_reset_0/peripheral_aresetn",
           "vga_timing_0/rst_n",
           "frame_composition_0/rst_n",
-          "optimus_0/rst_n",
           "reg0_gen_0/rst_n",
-          "prime_0/rst_n"
+          "Transformer/rst_n",
+          "Sync/rst_n"
         ]
       },
       "vga_timing_0_ven": {
         "ports": [
           "vga_timing_0/ven",
           "frame_composition_0/ven",
-          "optimus_0/ven"
+          "Transformer/ven"
         ]
       },
       "optimus_0_module_x": {
         "ports": [
-          "optimus_0/module_x",
+          "Transformer/module_x",
           "reg0_gen_0/module_x"
         ]
       },
       "optimus_0_module_y": {
         "ports": [
-          "optimus_0/module_y",
+          "Transformer/module_y",
           "reg0_gen_0/module_y"
         ]
       },
       "optimus_0_region": {
         "ports": [
-          "optimus_0/region",
+          "Transformer/region",
           "reg0_gen_0/n"
         ]
       },
@@ -547,64 +611,64 @@
           "reg0_gen_0/VGA_B"
         ]
       },
-      "reg0_gen_0_out_VGA_R": {
-        "ports": [
-          "reg0_gen_0/out_VGA_R",
-          "prime_0/VGA_R"
-        ]
-      },
-      "reg0_gen_0_out_VGA_G": {
-        "ports": [
-          "reg0_gen_0/out_VGA_G",
-          "prime_0/VGA_G"
-        ]
-      },
       "vga_timing_0_hsync": {
         "ports": [
           "vga_timing_0/hsync",
-          "prime_0/hsync"
+          "Sync/hsync"
         ]
       },
       "vga_timing_0_vsync": {
         "ports": [
           "vga_timing_0/vsync",
-          "prime_0/vsync"
+          "Sync/vsync"
         ]
       },
       "prime_0_out_hsync": {
         "ports": [
-          "prime_0/out_hsync",
+          "Sync/out_hsync",
           "hsync"
         ]
       },
       "prime_0_out_vsync": {
         "ports": [
-          "prime_0/out_vsync",
+          "Sync/out_vsync",
           "vsync"
         ]
       },
       "prime_0_out_VGA_R": {
         "ports": [
-          "prime_0/out_VGA_R",
+          "Sync/out_VGA_R",
           "VGA_B"
         ]
       },
       "prime_0_out_VGA_G": {
         "ports": [
-          "prime_0/out_VGA_G",
+          "Sync/out_VGA_G",
           "VGA_R"
         ]
       },
       "prime_0_out_VGA_B": {
         "ports": [
-          "prime_0/out_VGA_B",
+          "Sync/out_VGA_B",
           "VGA_G"
+        ]
+      },
+      "reg0_gen_0_out_VGA_R": {
+        "ports": [
+          "reg0_gen_0/out_VGA_R",
+          "Sync/VGA_R"
+        ]
+      },
+      "reg0_gen_0_out_VGA_G": {
+        "ports": [
+          "reg0_gen_0/out_VGA_G",
+          "Sync/VGA_G"
         ]
       },
       "reg0_gen_0_out_VGA_B": {
         "ports": [
           "reg0_gen_0/out_VGA_B",
-          "prime_0/VGA_B"
+          "Sync/VGA_B"
         ]
       }
     }

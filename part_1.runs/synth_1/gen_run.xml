@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7z020clg484-1" LaunchTime="1796201724">
+<GenRun Id="synth_1" LaunchPart="xc7z020clg484-1" LaunchTime="1796736625">
+  <File Type="VDS-TIMING-PB" Name="part_1_wrapper_timing_summary_synth.pb"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="part_1_wrapper_timing_summary_synth.rpt"/>
+  <File Type="RDS-DCP" Name="part_1_wrapper.dcp"/>
+  <File Type="RDS-UTIL-PB" Name="part_1_wrapper_utilization_synth.pb"/>
+  <File Type="RDS-UTIL" Name="part_1_wrapper_utilization_synth.rpt"/>
+  <File Type="RDS-PROPCONSTRS" Name="part_1_wrapper_drc_synth.rpt"/>
+  <File Type="RDS-RDS" Name="part_1_wrapper.vds"/>
   <File Type="REPORTS-TCL" Name="part_1_wrapper_reports.tcl"/>
   <File Type="PA-TCL" Name="part_1_wrapper.tcl"/>
-  <File Type="RDS-DCP" Name="part_1_wrapper.dcp"/>
-  <File Type="RDS-RDS" Name="part_1_wrapper.vds"/>
-  <File Type="RDS-UTIL" Name="part_1_wrapper_utilization_synth.rpt"/>
-  <File Type="RDS-UTIL-PB" Name="part_1_wrapper_utilization_synth.pb"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/imports/src/vga_timing.vhd">
@@ -32,6 +35,24 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
+    <File Path="$PSRCDIR/sources_1/new/reg0_gen.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/prime.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/optimus.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
     <File Path="$PSRCDIR/sources_1/bd/part_1/part_1.bd">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
@@ -46,6 +67,13 @@
       </FileInfo>
     </File>
     <File Path="$PPRDIR/src/SEH_QR_Code_Demo.txt"/>
+    <File Path="$PSRCDIR/sources_1/new/reg1_gen.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
     <Config>
       <Option Name="DesignMode" Val="RTL"/>
       <Option Name="TopModule" Val="part_1_wrapper"/>
@@ -76,8 +104,11 @@
     <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
     <Step Id="synth_design"/>
   </Strategy>
-  <BlockFileSet Type="BlockSrcs" Name="part_1_clk_wiz_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="part_1_proc_sys_reset_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="part_1_optimus_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="part_1_prime_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_frame_composition_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_vga_timing_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="part_1_proc_sys_reset_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="part_1_reg0_gen_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="part_1_clk_wiz_0_0"/>
 </GenRun>

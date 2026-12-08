@@ -18,4 +18,13 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_vga_
 # IP: bd/part_1/ip/part_1_frame_composition_0_0/part_1_frame_composition_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_frame_composition_0_0 || ORIG_REF_NAME==part_1_frame_composition_0_0} -quiet] -quiet
 
+# IP: bd/part_1/ip/part_1_reg0_gen_0_0/part_1_reg0_gen_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg0_gen_0_0 || ORIG_REF_NAME==part_1_reg0_gen_0_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_prime_0_0/part_1_prime_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_prime_0_0 || ORIG_REF_NAME==part_1_prime_0_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_optimus_0_0/part_1_optimus_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_optimus_0_0 || ORIG_REF_NAME==part_1_optimus_0_0} -quiet] -quiet
+
 # XDC: /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/part_1_ooc.xdc
