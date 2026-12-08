@@ -1,0 +1,22 @@
+srcscan starts
+=============== Using vdb files for VHDL std libs ===========
+INFO: The vhdl library search path for library "std" is now "/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/precomp_hsv/vhdl/std" (VHDL-1505)
+INFO: The vhdl library search path for library "synopsys" is now "/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/precomp_hsv/vhdl/synopsys" (VHDL-1505)
+INFO: The vhdl library search path for library "ieee" is now "/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/precomp_hsv/vhdl/ieee" (VHDL-1505)
+INFO: The vhdl library search path for library "unimacro" is now "/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/precomp_hsv/vhdl/unimacro" (VHDL-1505)
+INFO: The vhdl library search path for library "unisim" is now "/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/precomp_hsv/vhdl/unisim" (VHDL-1505)
+INFO: The vhdl library search path for library "vl" is now "/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/precomp_hsv/vhdl/vl" (VHDL-1505)
+INFO: The vhdl library search path for library "xpm" is now "/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/precomp_hsv/vhdl/xpm" (VHDL-1505)
+-- Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd" into library xil_defaultlib (VHDL-9003)
+INFO: analyzing entity 'part_1' (VHDL-1012)
+INFO: analyzing architecture 'STRUCTURE' of entity 'part_1' (VHDL-9006)
+Listing tops:
+VHDLTop: library:xil_defaultlib entity:part_1 arch:
+VHDLTop: library:xil_defaultlib entity:part_1 arch:
+END of tops
+/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd(14): INFO: executing 'part_1_default(STRUCTURE)' (VHDL-1067)
+/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd(104): WARNING: 'part_1_clk_wiz_0_0' remains a black-box since it has no binding entity (VHDL-1250)
+/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd(109): WARNING: 'part_1_frame_composition_0_0' remains a black-box since it has no binding entity (VHDL-1250)
+/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd(120): WARNING: 'part_1_proc_sys_reset_0_0' remains a black-box since it has no binding entity (VHDL-1250)
+/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd(133): WARNING: 'part_1_vga_timing_0_0' remains a black-box since it has no binding entity (VHDL-1250)
+srcscan exits with return value 0

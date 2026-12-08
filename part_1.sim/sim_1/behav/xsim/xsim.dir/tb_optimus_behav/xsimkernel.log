@@ -1,4 +1,4 @@
-Running: xsim.dir/tb_optimus_behav/xsimk -simmode gui -wdb tb_optimus_behav.wdb -simrunnum 0 -socket 42673
+Running: xsim.dir/tb_optimus_behav/xsimk -simmode gui -wdb tb_optimus_behav.wdb -simrunnum 0 -socket 58367
 Design successfully loaded
-Design Loading Memory Usage: 33548 KB (Peak: 34268 KB)
-Design Loading CPU Usage: 40 ms
+Design Loading Memory Usage: 33556 KB (Peak: 34276 KB)
+Design Loading CPU Usage: 10 ms

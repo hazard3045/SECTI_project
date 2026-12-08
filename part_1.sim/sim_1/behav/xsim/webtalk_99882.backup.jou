@@ -2,12 +2,11 @@
 # Webtalk v2020.2 (64-bit)
 # SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
 # IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
-# Start of session at: Tue Dec  1 15:03:23 2026
-# Process ID: 132879
+# Start of session at: Wed Dec  2 15:56:22 2026
+# Process ID: 99882
 # Current directory: /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim
-# Command line: wbtcv -mode batch -source /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_vga_timing_behav/webtalk/xsim_webtalk.tcl -notrace
+# Command line: wbtcv -mode batch -source /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_optimus_behav/webtalk/xsim_webtalk.tcl -notrace
 # Log file: /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/webtalk.log
 # Journal file: /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/webtalk.jou
 #-----------------------------------------------------------
-source /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_vga_timing_behav/webtalk/xsim_webtalk.tcl -notrace
-INFO: [Common 17-206] Exiting Webtalk at Tue Dec  1 15:03:23 2026...
+source /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_optimus_behav/webtalk/xsim_webtalk.tcl -notrace

@@ -16,6 +16,9 @@ architecture sim of tb_optimus is
     signal rst_n   : std_logic := '0';
     signal pixel_x : std_logic_vector(9 downto 0) := "0000000000";
     signal pixel_y : std_logic_vector(9 downto 0) := "0000000000";
+    signal module_x : std_logic_vector(4 downto 0) := "00000";
+    signal module_y : std_logic_vector(4 downto 0) := "00000";
+    signal region : std_logic_vector(2 downto 0) := "000";
     signal ven     : std_logic := '1';
 
 begin
@@ -27,6 +30,9 @@ begin
             rst_n   => rst_n,
             pixel_x => pixel_x,
             pixel_y => pixel_y,
+            module_x => module_x,
+            module_y => module_y,
+            region => region,
             ven     => ven
         );
         
