@@ -142,3 +142,40 @@ set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/im
 program_hw_devices [get_hw_devices xc7z020_1]
 refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0]
 close_hw_manager
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:processing_system7:5.5 processing_system7_0
+endgroup
+set_property location {1 259 -92} [get_bd_cells processing_system7_0]
+set_property location {1 228 86} [get_bd_cells processing_system7_0]
+connect_bd_net [get_bd_ports sys_clock] [get_bd_pins processing_system7_0/M_AXI_GP0_ACLK]
+save_bd_design
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+update_module_reference part_1_reg1_gen_0_0
+delete_bd_objs [get_bd_cells processing_system7_0]
+save_bd_design
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+close_sim
+launch_simulation
+source tb_reg_chain.tcl
+run all
+relaunch_sim
+run all
+open_hw_manager
+connect_hw_server -allow_non_jtag
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+current_hw_device [get_hw_devices xc7z020_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z020_1] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+program_hw_devices [get_hw_devices xc7z020_1]
+refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0]
+close_hw_manager
+relaunch_sim

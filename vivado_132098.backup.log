@@ -1,0 +1,49 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Dec  9 14:13:19 2026
+# Process ID: 132098
+# Current directory: /users/local/SECTI/part_1_student_2026
+# Command line: vivado
+# Log file: /users/local/SECTI/part_1_student_2026/vivado.log
+# Journal file: /users/local/SECTI/part_1_student_2026/vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project /users/local/SECTI/part_1_student_2026/part_1.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'.
+INFO: [IP_Flow 19-3899] Cannot get the environment domain name variable for the component vendor name. Setting the vendor name to 'user.org'.
+open_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 7424.719 ; gain = 107.262 ; free physical = 2492 ; free virtual = 11730
+update_compile_order -fileset sources_1
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+[Wed Dec  9 14:43:34 2026] Launched impl_1...
+Run output will be captured here: /users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/runme.log
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 14:45:23 2026...

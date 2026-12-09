@@ -1,6 +1,6 @@
 webtalk_init -webtalk_dir /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_reg_chain_behav/webtalk/
 webtalk_register_client -client project
-webtalk_add_data -client project -key date_generated -value "Wed Dec  9 12:03:49 2026" -context "software_version_and_target_device"
+webtalk_add_data -client project -key date_generated -value "Wed Dec  9 16:14:14 2026" -context "software_version_and_target_device"
 webtalk_add_data -client project -key product_version -value "XSIM v2020.2 (64-bit)" -context "software_version_and_target_device"
 webtalk_add_data -client project -key build_version -value "3064766" -context "software_version_and_target_device"
 webtalk_add_data -client project -key os_platform -value "LIN64" -context "software_version_and_target_device"
@@ -14,11 +14,11 @@ webtalk_add_data -client project -key target_package -value "not_applicable" -co
 webtalk_add_data -client project -key target_speed -value "not_applicable" -context "software_version_and_target_device"
 webtalk_add_data -client project -key random_id -value "0ce6fd27-855a-465d-8235-a1cc10431e01" -context "software_version_and_target_device"
 webtalk_add_data -client project -key project_id -value "e1b772abf19142f693ddf8aa97d8376d" -context "software_version_and_target_device"
-webtalk_add_data -client project -key project_iteration -value "81" -context "software_version_and_target_device"
+webtalk_add_data -client project -key project_iteration -value "90" -context "software_version_and_target_device"
 webtalk_add_data -client project -key os_name -value "Ubuntu" -context "user_environment"
 webtalk_add_data -client project -key os_release -value "Ubuntu 26.04.1 LTS" -context "user_environment"
 webtalk_add_data -client project -key cpu_name -value "Intel(R) Core(TM) i5-10500 CPU @ 3.10GHz" -context "user_environment"
-webtalk_add_data -client project -key cpu_speed -value "4246.242 MHz" -context "user_environment"
+webtalk_add_data -client project -key cpu_speed -value "899.986 MHz" -context "user_environment"
 webtalk_add_data -client project -key total_processors -value "1" -context "user_environment"
 webtalk_add_data -client project -key system_ram -value "15.000 GB" -context "user_environment"
 webtalk_register_client -client xsim
@@ -36,7 +36,7 @@ webtalk_add_data -client xsim -key Total_Nets -value "0" -context "xsim\\usage"
 webtalk_add_data -client xsim -key Total_Processes -value "40" -context "xsim\\usage"
 webtalk_add_data -client xsim -key Total_Instances -value "11" -context "xsim\\usage"
 webtalk_add_data -client xsim -key Xilinx_HDL_Libraries_Used -value "secureip unimacro_ver unisims_ver " -context "xsim\\usage"
-webtalk_add_data -client xsim -key Compiler_Time -value "1.11_sec" -context "xsim\\usage"
-webtalk_add_data -client xsim -key Compiler_Memory -value "292936_KB" -context "xsim\\usage"
-webtalk_transmit -clientid 3935592440 -regid "210967703_174171490_210802546_446" -xml /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_reg_chain_behav/webtalk/usage_statistics_ext_xsim.xml -html /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_reg_chain_behav/webtalk/usage_statistics_ext_xsim.html -wdm /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_reg_chain_behav/webtalk/usage_statistics_ext_xsim.wdm -intro "<H3>XSIM Usage Report</H3><BR>"
+webtalk_add_data -client xsim -key Compiler_Time -value "1.14_sec" -context "xsim\\usage"
+webtalk_add_data -client xsim -key Compiler_Memory -value "292960_KB" -context "xsim\\usage"
+webtalk_transmit -clientid 3972749695 -regid "210967703_174171490_210802546_446" -xml /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_reg_chain_behav/webtalk/usage_statistics_ext_xsim.xml -html /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_reg_chain_behav/webtalk/usage_statistics_ext_xsim.html -wdm /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_reg_chain_behav/webtalk/usage_statistics_ext_xsim.wdm -intro "<H3>XSIM Usage Report</H3><BR>"
 webtalk_terminate

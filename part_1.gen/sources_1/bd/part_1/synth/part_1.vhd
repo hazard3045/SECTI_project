@@ -1,7 +1,7 @@
 --Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------
 --Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
---Date        : Wed Dec  9 14:46:11 2026
+--Date        : Wed Dec  9 15:47:14 2026
 --Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 --Command     : generate_target part_1.bd
 --Design      : part_1
@@ -154,26 +154,6 @@ architecture STRUCTURE of part_1 is
     reserved : out STD_LOGIC
   );
   end component part_1_reg0_gen_0_0;
-  component part_1_reg1_gen_0_0 is
-  port (
-    clk : in STD_LOGIC;
-    rst_n : in STD_LOGIC;
-    module_x : in STD_LOGIC_VECTOR ( 4 downto 0 );
-    module_y : in STD_LOGIC_VECTOR ( 4 downto 0 );
-    n : in STD_LOGIC_VECTOR ( 2 downto 0 );
-    VGA_R : in STD_LOGIC_VECTOR ( 3 downto 0 );
-    VGA_G : in STD_LOGIC_VECTOR ( 3 downto 0 );
-    VGA_B : in STD_LOGIC_VECTOR ( 3 downto 0 );
-    reserved : in STD_LOGIC;
-    out_module_x : out STD_LOGIC_VECTOR ( 4 downto 0 );
-    out_module_y : out STD_LOGIC_VECTOR ( 4 downto 0 );
-    out_n : out STD_LOGIC_VECTOR ( 2 downto 0 );
-    out_VGA_R : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    out_VGA_G : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    out_VGA_B : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    out_reserved : out STD_LOGIC
-  );
-  end component part_1_reg1_gen_0_0;
   component part_1_reg2_gen_0_0 is
   port (
     clk : in STD_LOGIC;
@@ -214,6 +194,26 @@ architecture STRUCTURE of part_1 is
     out_reserved : out STD_LOGIC
   );
   end component part_1_reg3_gen_0_0;
+  component part_1_reg1_gen_0_0 is
+  port (
+    clk : in STD_LOGIC;
+    rst_n : in STD_LOGIC;
+    module_x : in STD_LOGIC_VECTOR ( 4 downto 0 );
+    module_y : in STD_LOGIC_VECTOR ( 4 downto 0 );
+    n : in STD_LOGIC_VECTOR ( 2 downto 0 );
+    VGA_R : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    VGA_G : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    VGA_B : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    reserved : in STD_LOGIC;
+    out_module_x : out STD_LOGIC_VECTOR ( 4 downto 0 );
+    out_module_y : out STD_LOGIC_VECTOR ( 4 downto 0 );
+    out_n : out STD_LOGIC_VECTOR ( 2 downto 0 );
+    out_VGA_R : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    out_VGA_G : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    out_VGA_B : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    out_reserved : out STD_LOGIC
+  );
+  end component part_1_reg1_gen_0_0;
   signal Sync_out_VGA_B : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal Sync_out_VGA_G : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal Sync_out_VGA_R : STD_LOGIC_VECTOR ( 3 downto 0 );

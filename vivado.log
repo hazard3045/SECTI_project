@@ -2,8 +2,8 @@
 # Vivado v2020.2 (64-bit)
 # SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
 # IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
-# Start of session at: Wed Dec  9 14:13:19 2026
-# Process ID: 132098
+# Start of session at: Wed Dec  9 16:01:26 2026
+# Process ID: 217071
 # Current directory: /users/local/SECTI/part_1_student_2026
 # Command line: vivado
 # Log file: /users/local/SECTI/part_1_student_2026/vivado.log
@@ -17,33 +17,331 @@ INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'.
 INFO: [IP_Flow 19-3899] Cannot get the environment domain name variable for the component vendor name. Setting the vendor name to 'user.org'.
-open_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 7424.719 ; gain = 107.262 ; free physical = 2492 ; free virtual = 11730
+open_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:10 . Memory (MB): peak = 7431.684 ; gain = 113.305 ; free physical = 6094 ; free virtual = 14224
 update_compile_order -fileset sources_1
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-launch_runs impl_1 -to_step write_bitstream -jobs 12
-[Wed Dec  9 14:43:34 2026] Launched impl_1...
-Run output will be captured here: /users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/runme.log
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid132098.debug)
-exit
-INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 14:45:23 2026...
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_reg_chain_vlog.prj
+xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_reg_chain_behav -key {Behavioral:sim_1:Functional:tb_reg_chain} -tclbatch {tb_reg_chain.tcl} -protoinst "protoinst_files/part_1.protoinst" -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/part_1.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/part_1.protoinst for the following reason(s):
+There are no instances of module "part_1" in the design.
+
+Time resolution is 1 ps
+source tb_reg_chain.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Error: ERREUR reset : sorties finales non reinitialisees.
+Time: 221 ns  Iteration: 0  Process: /tb_reg_chain/stim_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_reg_chain_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:15 ; elapsed = 00:00:13 . Memory (MB): peak = 7757.848 ; gain = 0.000 ; free physical = 5931 ; free virtual = 14079
+run all
+Error: [REG 4] ERREUR couleur pixel (144,128) / module (18,16) | ref='1'
+Time: 7430381 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (145,128) / module (18,16) | ref='1'
+Time: 7430421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (146,128) / module (18,16) | ref='1'
+Time: 7430461 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (147,128) / module (18,16) | ref='1'
+Time: 7430501 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (148,128) / module (18,16) | ref='1'
+Time: 7430541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (149,128) / module (18,16) | ref='1'
+Time: 7430581 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (150,128) / module (18,16) | ref='1'
+Time: 7430621 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (151,128) / module (18,16) | ref='1'
+Time: 7430661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (144,129) / module (18,16) | ref='1'
+Time: 7438381 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (145,129) / module (18,16) | ref='1'
+Time: 7438421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (146,129) / module (18,16) | ref='1'
+Time: 7438461 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (147,129) / module (18,16) | ref='1'
+Time: 7438501 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (148,129) / module (18,16) | ref='1'
+Time: 7438541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (149,129) / module (18,16) | ref='1'
+Time: 7438581 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (150,129) / module (18,16) | ref='1'
+Time: 7438621 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: Bilan REG 4 : ECHEC (128 erreur(s) -> couleur=128, pipeline=0).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: SIMULATION TERMINEE AVEC 129 ERREUR(S).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_reg_chain_vlog.prj
+xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/part_1.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/part_1.protoinst for the following reason(s):
+There are no instances of module "part_1" in the design.
+
+Time resolution is 1 ps
+Error: ERREUR reset : sorties finales non reinitialisees.
+Time: 221 ns  Iteration: 0  Process: /tb_reg_chain/stim_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+relaunch_sim: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 7757.848 ; gain = 0.000 ; free physical = 6006 ; free virtual = 14167
+run all
+Error: [REG 4] ERREUR couleur pixel (128,0) / module (16,0) | ref='1'
+Time: 6405741 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (129,0) / module (16,0) | ref='1'
+Time: 6405781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (130,0) / module (16,0) | ref='1'
+Time: 6405821 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (131,0) / module (16,0) | ref='1'
+Time: 6405861 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (132,0) / module (16,0) | ref='1'
+Time: 6405901 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (133,0) / module (16,0) | ref='1'
+Time: 6405941 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (134,0) / module (16,0) | ref='1'
+Time: 6405981 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (135,0) / module (16,0) | ref='1'
+Time: 6406021 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (128,1) / module (16,0) | ref='1'
+Time: 6413741 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (129,1) / module (16,0) | ref='1'
+Time: 6413781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (130,1) / module (16,0) | ref='1'
+Time: 6413821 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (131,1) / module (16,0) | ref='1'
+Time: 6413861 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (132,1) / module (16,0) | ref='1'
+Time: 6413901 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (133,1) / module (16,0) | ref='1'
+Time: 6413941 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 4] ERREUR couleur pixel (134,1) / module (16,0) | ref='1'
+Time: 6413981 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: Bilan REG 4 : ECHEC (256 erreur(s) -> couleur=256, pipeline=0).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: SIMULATION TERMINEE AVEC 257 ERREUR(S).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_reg_chain_vlog.prj
+xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/part_1.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/part_1.protoinst for the following reason(s):
+There are no instances of module "part_1" in the design.
+
+Time resolution is 1 ps
+Error: ERREUR reset : sorties finales non reinitialisees.
+Time: 221 ns  Iteration: 0  Process: /tb_reg_chain/stim_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+relaunch_sim: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 7757.848 ; gain = 0.000 ; free physical = 5973 ; free virtual = 14080
+run all
+Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 4 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: SIMULATION TERMINEE AVEC 1 ERREUR(S).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_reg_chain_vlog.prj
+xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_reg_chain'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:32 ; elapsed = 00:00:14 . Memory (MB): peak = 7757.848 ; gain = 0.000 ; free physical = 5706 ; free virtual = 13820
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.reg1_gen [reg1_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg2_gen [reg2_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg3_gen [reg3_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg4_gen [reg4_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg0_gen [reg0_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_reg_chain
+Built simulation snapshot tb_reg_chain_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/part_1.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/part_1.protoinst for the following reason(s):
+There are no instances of module "part_1" in the design.
+
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:35 ; elapsed = 00:00:18 . Memory (MB): peak = 7757.848 ; gain = 0.000 ; free physical = 5754 ; free virtual = 13868
+run all
+Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 4 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: SIMULATION REUSSIE : chaine reg0 -> reg4 validee (0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd

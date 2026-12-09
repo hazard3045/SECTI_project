@@ -20,9 +20,9 @@
       "reg5_gen_0": "",
       "reg4_gen_0": "",
       "reg0_gen_0": "",
-      "reg1_gen_0": "",
       "reg2_gen_0": "",
-      "reg3_gen_0": ""
+      "reg3_gen_0": "",
+      "reg1_gen_0": ""
     },
     "ports": {
       "sys_clock": {
@@ -720,113 +720,6 @@
           }
         }
       },
-      "reg1_gen_0": {
-        "vlnv": "xilinx.com:module_ref:reg1_gen:1.0",
-        "xci_name": "part_1_reg1_gen_0_0",
-        "xci_path": "ip/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0.xci",
-        "inst_hier_path": "reg1_gen_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "reg1_gen",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "25000000",
-                "value_src": "ip_prop"
-              },
-              "PHASE": {
-                "value": "0.0",
-                "value_src": "ip_prop"
-              },
-              "CLK_DOMAIN": {
-                "value": "/clk_wiz_0_clk_out1",
-                "value_src": "ip_prop"
-              }
-            }
-          },
-          "rst_n": {
-            "type": "rst",
-            "direction": "I",
-            "parameters": {
-              "POLARITY": {
-                "value": "ACTIVE_LOW",
-                "value_src": "constant"
-              }
-            }
-          },
-          "module_x": {
-            "direction": "I",
-            "left": "4",
-            "right": "0"
-          },
-          "module_y": {
-            "direction": "I",
-            "left": "4",
-            "right": "0"
-          },
-          "n": {
-            "direction": "I",
-            "left": "2",
-            "right": "0"
-          },
-          "VGA_R": {
-            "direction": "I",
-            "left": "3",
-            "right": "0"
-          },
-          "VGA_G": {
-            "direction": "I",
-            "left": "3",
-            "right": "0"
-          },
-          "VGA_B": {
-            "direction": "I",
-            "left": "3",
-            "right": "0"
-          },
-          "reserved": {
-            "direction": "I"
-          },
-          "out_module_x": {
-            "direction": "O",
-            "left": "4",
-            "right": "0"
-          },
-          "out_module_y": {
-            "direction": "O",
-            "left": "4",
-            "right": "0"
-          },
-          "out_n": {
-            "direction": "O",
-            "left": "2",
-            "right": "0"
-          },
-          "out_VGA_R": {
-            "direction": "O",
-            "left": "3",
-            "right": "0"
-          },
-          "out_VGA_G": {
-            "direction": "O",
-            "left": "3",
-            "right": "0"
-          },
-          "out_VGA_B": {
-            "direction": "O",
-            "left": "3",
-            "right": "0"
-          },
-          "out_reserved": {
-            "direction": "O"
-          }
-        }
-      },
       "reg2_gen_0": {
         "vlnv": "xilinx.com:module_ref:reg2_gen:1.0",
         "xci_name": "part_1_reg2_gen_0_0",
@@ -1045,6 +938,113 @@
             "direction": "O"
           }
         }
+      },
+      "reg1_gen_0": {
+        "vlnv": "xilinx.com:module_ref:reg1_gen:1.0",
+        "xci_name": "part_1_reg1_gen_0_0",
+        "xci_path": "ip/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0.xci",
+        "inst_hier_path": "reg1_gen_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "reg1_gen",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "25000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "module_x": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "module_y": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "n": {
+            "direction": "I",
+            "left": "2",
+            "right": "0"
+          },
+          "VGA_R": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "VGA_G": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "VGA_B": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "reserved": {
+            "direction": "I"
+          },
+          "out_module_x": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "out_module_y": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "out_n": {
+            "direction": "O",
+            "left": "2",
+            "right": "0"
+          },
+          "out_VGA_R": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "out_VGA_G": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "out_VGA_B": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "out_reserved": {
+            "direction": "O"
+          }
+        }
       }
     },
     "nets": {
@@ -1065,9 +1065,9 @@
           "reg5_gen_0/clk",
           "reg4_gen_0/clk",
           "reg0_gen_0/clk",
-          "reg1_gen_0/clk",
           "reg2_gen_0/clk",
-          "reg3_gen_0/clk"
+          "reg3_gen_0/clk",
+          "reg1_gen_0/clk"
         ]
       },
       "reset_rtl_1": {
@@ -1100,9 +1100,9 @@
           "reg5_gen_0/rst_n",
           "reg4_gen_0/rst_n",
           "reg0_gen_0/rst_n",
-          "reg1_gen_0/rst_n",
           "reg2_gen_0/rst_n",
-          "reg3_gen_0/rst_n"
+          "reg3_gen_0/rst_n",
+          "reg1_gen_0/rst_n"
         ]
       },
       "vga_timing_0_ven": {

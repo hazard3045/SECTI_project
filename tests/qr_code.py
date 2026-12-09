@@ -26,11 +26,11 @@ def create_timing_pattern(mod_x, mod_y):
 
 def create_alignement_pattern(mod_x, mod_y):
     if(
-        mod_x >= 17 and mod_x <= 21 and mod_y == 17 or
-        mod_x == 17 and mod_y >= 17 and mod_y <= 21 or
-        mod_x >= 17 and mod_x <= 21 and mod_y == 21 or
-        mod_x == 21 and mod_y >= 17 and mod_y <= 21 or
-        mod_x == 19 and mod_y == 19
+        mod_x >= 16 and mod_x <= 20 and mod_y == 16 or
+        mod_x == 16 and mod_y >= 16 and mod_y <= 20 or
+        mod_x >= 16 and mod_x <= 20 and mod_y == 20 or
+        mod_x == 20 and mod_y >= 16 and mod_y <= 20 or
+        mod_x == 18 and mod_y == 18
     ):
         return 0;
     return 1
@@ -72,13 +72,12 @@ def create_format_pattern(mod_x, mod_y, values):
     return 1;
 
 def apply_mask(mod_x, mod_y, data):
-    if(
-        (mod_x<=5 and 8<mod_y<25-8) or 
-        (mod_y<=5 and 8<mod_x<25-8) or
-        (mod_x>6 and 8<mod_y<25-8) or
-        (mod_y>6 and 8<mod_x<25-8)  or
-        (mod_x>21 and mod_y> 16) or
-        (mod_y>21 and mod_x> 16)
+    if(not(
+       (mod_x <= 8 and mod_y <= 8)                    # Finder HG + sép + format
+        or (mod_x >= 17 and mod_y <= 8)                # Finder HD + sép + format
+        or (mod_x <= 8 and mod_y >= 17)                # Finder BG + sép + format + dark module
+        or (mod_x == 6 or mod_y == 6)                  # Timing patterns
+        or (16 <= mod_x <= 20 and 16 <= mod_y <= 20))
     ):
         
         if data == 0b01000:
@@ -94,10 +93,7 @@ def apply_mask(mod_x, mod_y, data):
             if (mod_x + mod_y) % 3 == 0 :
                 return 1;
         elif data == 0b01100:
-            if (mod_x/2 + mod_y/3) % 2 == 0 :
-                return 1;
-        elif data == 0b01100:
-            if (mod_x/2 + mod_y/3) % 2 == 0 :
+            if ((mod_y // 2) + (mod_x // 3)) % 2 == 0:
                 return 1;
         elif data == 0b01101:
             if (mod_x*mod_y) % 2 + (mod_x*mod_y )%3 == 0 :

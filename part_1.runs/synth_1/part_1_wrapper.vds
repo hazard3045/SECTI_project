@@ -2,19 +2,18 @@
 # Vivado v2020.2 (64-bit)
 # SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
 # IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
-# Start of session at: Wed Dec  9 14:52:22 2026
-# Process ID: 162542
+# Start of session at: Wed Dec  9 15:53:07 2026
+# Process ID: 193590
 # Current directory: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1
 # Command line: vivado -log part_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source part_1_wrapper.tcl
 # Log file: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/part_1_wrapper.vds
 # Journal file: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/vivado.jou
 #-----------------------------------------------------------
 source part_1_wrapper.tcl -notrace
-create_project: Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 2372.008 ; gain = 0.000 ; free physical = 3518 ; free virtual = 12515
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'.
-add_files: Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 2514.105 ; gain = 142.098 ; free physical = 3508 ; free virtual = 12504
+add_files: Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 2514.102 ; gain = 142.098 ; free physical = 3384 ; free virtual = 11525
 Command: synth_design -top part_1_wrapper -part xc7z020clg484-1
 Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
@@ -22,52 +21,52 @@ INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020
 INFO: [Device 21-403] Loading part xc7z020clg484-1
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 162776
+INFO: [Synth 8-7075] Helper process launched with PID 193836
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2235 ; free virtual = 11231
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 1986 ; free virtual = 10141
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-638] synthesizing module 'part_1_wrapper' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd:26]
 INFO: [Synth 8-3491] module 'part_1' declared at '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:14' bound to instance 'part_1_i' of component 'part_1' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd:39]
 INFO: [Synth 8-638] synthesizing module 'part_1' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:30]
-INFO: [Synth 8-3491] module 'part_1_prime_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_prime_0_0_stub.vhdl:5' bound to instance 'Sync' of component 'part_1_prime_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:293]
-INFO: [Synth 8-638] synthesizing module 'part_1_prime_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_prime_0_0_stub.vhdl:23]
-INFO: [Synth 8-3491] module 'part_1_optimus_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_optimus_0_0_stub.vhdl:5' bound to instance 'Transformer' of component 'part_1_optimus_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:308]
-INFO: [Synth 8-638] synthesizing module 'part_1_optimus_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_optimus_0_0_stub.vhdl:19]
-INFO: [Synth 8-3491] module 'part_1_clk_wiz_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_clk_wiz_0_0_stub.vhdl:5' bound to instance 'clk_wiz_0' of component 'part_1_clk_wiz_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:319]
-INFO: [Synth 8-638] synthesizing module 'part_1_clk_wiz_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_clk_wiz_0_0_stub.vhdl:13]
-INFO: [Synth 8-3491] module 'part_1_frame_composition_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_frame_composition_0_0_stub.vhdl:5' bound to instance 'frame_composition_0' of component 'part_1_frame_composition_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:324]
-INFO: [Synth 8-638] synthesizing module 'part_1_frame_composition_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_frame_composition_0_0_stub.vhdl:19]
-INFO: [Synth 8-3491] module 'part_1_proc_sys_reset_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_proc_sys_reset_0_0_stub.vhdl:5' bound to instance 'proc_sys_reset_0' of component 'part_1_proc_sys_reset_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:335]
-INFO: [Synth 8-638] synthesizing module 'part_1_proc_sys_reset_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_proc_sys_reset_0_0_stub.vhdl:21]
-INFO: [Synth 8-3491] module 'part_1_reg0_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg0_gen_0_0_stub.vhdl:5' bound to instance 'reg0_gen_0' of component 'part_1_reg0_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:348]
-INFO: [Synth 8-638] synthesizing module 'part_1_reg0_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg0_gen_0_0_stub.vhdl:26]
-INFO: [Synth 8-3491] module 'part_1_reg1_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg1_gen_0_0_stub.vhdl:5' bound to instance 'reg1_gen_0' of component 'part_1_reg1_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:366]
-INFO: [Synth 8-638] synthesizing module 'part_1_reg1_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg1_gen_0_0_stub.vhdl:27]
-INFO: [Synth 8-3491] module 'part_1_reg2_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg2_gen_0_0_stub.vhdl:5' bound to instance 'reg2_gen_0' of component 'part_1_reg2_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:385]
-INFO: [Synth 8-638] synthesizing module 'part_1_reg2_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg2_gen_0_0_stub.vhdl:27]
-INFO: [Synth 8-3491] module 'part_1_reg3_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg3_gen_0_0_stub.vhdl:5' bound to instance 'reg3_gen_0' of component 'part_1_reg3_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:404]
-INFO: [Synth 8-638] synthesizing module 'part_1_reg3_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg3_gen_0_0_stub.vhdl:27]
-INFO: [Synth 8-3491] module 'part_1_reg4_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg4_gen_0_0_stub.vhdl:5' bound to instance 'reg4_gen_0' of component 'part_1_reg4_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:423]
-INFO: [Synth 8-638] synthesizing module 'part_1_reg4_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg4_gen_0_0_stub.vhdl:27]
-INFO: [Synth 8-3491] module 'part_1_reg5_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg5_gen_0_0_stub.vhdl:5' bound to instance 'reg5_gen_0' of component 'part_1_reg5_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:442]
-INFO: [Synth 8-638] synthesizing module 'part_1_reg5_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_reg5_gen_0_0_stub.vhdl:23]
-INFO: [Synth 8-3491] module 'part_1_vga_timing_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_vga_timing_0_0_stub.vhdl:5' bound to instance 'vga_timing_0' of component 'part_1_vga_timing_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:457]
-INFO: [Synth 8-638] synthesizing module 'part_1_vga_timing_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-162542-fl-tp-br-521/realtime/part_1_vga_timing_0_0_stub.vhdl:18]
+INFO: [Synth 8-3491] module 'part_1_prime_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_prime_0_0_stub.vhdl:5' bound to instance 'Sync' of component 'part_1_prime_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:293]
+INFO: [Synth 8-638] synthesizing module 'part_1_prime_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_prime_0_0_stub.vhdl:23]
+INFO: [Synth 8-3491] module 'part_1_optimus_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_optimus_0_0_stub.vhdl:5' bound to instance 'Transformer' of component 'part_1_optimus_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:308]
+INFO: [Synth 8-638] synthesizing module 'part_1_optimus_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_optimus_0_0_stub.vhdl:19]
+INFO: [Synth 8-3491] module 'part_1_clk_wiz_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_clk_wiz_0_0_stub.vhdl:5' bound to instance 'clk_wiz_0' of component 'part_1_clk_wiz_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:319]
+INFO: [Synth 8-638] synthesizing module 'part_1_clk_wiz_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_clk_wiz_0_0_stub.vhdl:13]
+INFO: [Synth 8-3491] module 'part_1_frame_composition_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_frame_composition_0_0_stub.vhdl:5' bound to instance 'frame_composition_0' of component 'part_1_frame_composition_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:324]
+INFO: [Synth 8-638] synthesizing module 'part_1_frame_composition_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_frame_composition_0_0_stub.vhdl:19]
+INFO: [Synth 8-3491] module 'part_1_proc_sys_reset_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_proc_sys_reset_0_0_stub.vhdl:5' bound to instance 'proc_sys_reset_0' of component 'part_1_proc_sys_reset_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:335]
+INFO: [Synth 8-638] synthesizing module 'part_1_proc_sys_reset_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_proc_sys_reset_0_0_stub.vhdl:21]
+INFO: [Synth 8-3491] module 'part_1_reg0_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg0_gen_0_0_stub.vhdl:5' bound to instance 'reg0_gen_0' of component 'part_1_reg0_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:348]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg0_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg0_gen_0_0_stub.vhdl:26]
+INFO: [Synth 8-3491] module 'part_1_reg1_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg1_gen_0_0_stub.vhdl:5' bound to instance 'reg1_gen_0' of component 'part_1_reg1_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:366]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg1_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg1_gen_0_0_stub.vhdl:27]
+INFO: [Synth 8-3491] module 'part_1_reg2_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg2_gen_0_0_stub.vhdl:5' bound to instance 'reg2_gen_0' of component 'part_1_reg2_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:385]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg2_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg2_gen_0_0_stub.vhdl:27]
+INFO: [Synth 8-3491] module 'part_1_reg3_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg3_gen_0_0_stub.vhdl:5' bound to instance 'reg3_gen_0' of component 'part_1_reg3_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:404]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg3_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg3_gen_0_0_stub.vhdl:27]
+INFO: [Synth 8-3491] module 'part_1_reg4_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg4_gen_0_0_stub.vhdl:5' bound to instance 'reg4_gen_0' of component 'part_1_reg4_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:423]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg4_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg4_gen_0_0_stub.vhdl:27]
+INFO: [Synth 8-3491] module 'part_1_reg5_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg5_gen_0_0_stub.vhdl:5' bound to instance 'reg5_gen_0' of component 'part_1_reg5_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:442]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg5_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_reg5_gen_0_0_stub.vhdl:23]
+INFO: [Synth 8-3491] module 'part_1_vga_timing_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_vga_timing_0_0_stub.vhdl:5' bound to instance 'vga_timing_0' of component 'part_1_vga_timing_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:457]
+INFO: [Synth 8-638] synthesizing module 'part_1_vga_timing_0_0' [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/.Xil/Vivado-193590-fl-tp-br-521/realtime/part_1_vga_timing_0_0_stub.vhdl:18]
 INFO: [Synth 8-256] done synthesizing module 'part_1' (1#1) [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:30]
 INFO: [Synth 8-256] done synthesizing module 'part_1_wrapper' (2#1) [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd:26]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2853 ; free virtual = 11850
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2641 ; free virtual = 10797
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2853 ; free virtual = 11849
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2638 ; free virtual = 10794
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2853 ; free virtual = 11849
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2638 ; free virtual = 10794
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2853 ; free virtual = 11849
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2630 ; free virtual = 10786
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
@@ -90,12 +89,12 @@ Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd
 Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg4_gen_0_0/part_1_reg4_gen_0_0/part_1_reg4_gen_0_0_in_context.xdc] for cell 'part_1_i/reg4_gen_0'
 Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg0_gen_0_0/part_1_reg0_gen_0_0/part_1_reg0_gen_0_0_in_context.xdc] for cell 'part_1_i/reg0_gen_0'
 Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg0_gen_0_0/part_1_reg0_gen_0_0/part_1_reg0_gen_0_0_in_context.xdc] for cell 'part_1_i/reg0_gen_0'
-Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0_in_context.xdc] for cell 'part_1_i/reg1_gen_0'
-Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0_in_context.xdc] for cell 'part_1_i/reg1_gen_0'
 Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg2_gen_0_0/part_1_reg2_gen_0_0/part_1_reg2_gen_0_0_in_context.xdc] for cell 'part_1_i/reg2_gen_0'
 Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg2_gen_0_0/part_1_reg2_gen_0_0/part_1_reg2_gen_0_0_in_context.xdc] for cell 'part_1_i/reg2_gen_0'
 Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg3_gen_0_0/part_1_reg3_gen_0_0/part_1_reg3_gen_0_0_in_context.xdc] for cell 'part_1_i/reg3_gen_0'
 Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg3_gen_0_0/part_1_reg3_gen_0_0/part_1_reg3_gen_0_0_in_context.xdc] for cell 'part_1_i/reg3_gen_0'
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0_in_context.xdc] for cell 'part_1_i/reg1_gen_0'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0_in_context.xdc] for cell 'part_1_i/reg1_gen_0'
 Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.srcs/constrs_1/imports/part_1_student_2026/secti_constraints.xdc]
 Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.srcs/constrs_1/imports/part_1_student_2026/secti_constraints.xdc]
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/users/local/SECTI/part_1_student_2026/part_1.srcs/constrs_1/imports/part_1_student_2026/secti_constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/part_1_wrapper_propImpl.xdc].
@@ -104,20 +103,20 @@ Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/don
 Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2793 ; free virtual = 11790
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2533 ; free virtual = 10689
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2793 ; free virtual = 11790
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2533 ; free virtual = 10689
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2854 ; free virtual = 11851
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2670 ; free virtual = 10826
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z020clg484-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2854 ; free virtual = 11851
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2670 ; free virtual = 10826
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -134,14 +133,14 @@ Applied set_property KEEP_HIERARCHY = SOFT for part_1_i/frame_composition_0. (co
 Applied set_property KEEP_HIERARCHY = SOFT for part_1_i/reg5_gen_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for part_1_i/reg4_gen_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for part_1_i/reg0_gen_0. (constraint file  auto generated constraint).
-Applied set_property KEEP_HIERARCHY = SOFT for part_1_i/reg1_gen_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for part_1_i/reg2_gen_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for part_1_i/reg3_gen_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for part_1_i/reg1_gen_0. (constraint file  auto generated constraint).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2856 ; free virtual = 11853
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2672 ; free virtual = 10829
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2856 ; free virtual = 11854
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2670 ; free virtual = 10827
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -163,25 +162,25 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2856 ; free virtual = 11857
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2687 ; free virtual = 10847
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2802 ; free virtual = 11803
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2598 ; free virtual = 10766
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2802 ; free virtual = 11803
+Finished Timing Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2598 ; free virtual = 10766
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2787 ; free virtual = 11787
+Finished Technology Mapping : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2596 ; free virtual = 10764
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -199,37 +198,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2795 ; free virtual = 11795
+Finished IO Insertion : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2610 ; free virtual = 10776
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2795 ; free virtual = 11795
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2610 ; free virtual = 10776
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2795 ; free virtual = 11795
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2610 ; free virtual = 10776
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2795 ; free virtual = 11795
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2610 ; free virtual = 10776
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2795 ; free virtual = 11795
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2610 ; free virtual = 10776
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2795 ; free virtual = 11795
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2610 ; free virtual = 10776
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -273,23 +272,23 @@ Report Cell Usage:
 |14    |OBUF                              |    14|
 +------+----------------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2795 ; free virtual = 11795
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2610 ; free virtual = 10776
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2795 ; free virtual = 11795
-Synthesis Optimization Complete : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2795 ; free virtual = 11796
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2664 ; free virtual = 10830
+Synthesis Optimization Complete : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2664 ; free virtual = 10830
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2893 ; free virtual = 11894
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2732 ; free virtual = 10898
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2893 ; free virtual = 11894
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2729 ; free virtual = 10895
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
 INFO: [Common 17-83] Releasing license: Synthesis
 45 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:30 . Memory (MB): peak = 2514.105 ; gain = 0.000 ; free physical = 2954 ; free virtual = 11955
+synth_design: Time (s): cpu = 00:00:19 ; elapsed = 00:00:25 . Memory (MB): peak = 2514.102 ; gain = 0.000 ; free physical = 2838 ; free virtual = 11004
 INFO: [Common 17-1381] The checkpoint '/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/part_1_wrapper.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file part_1_wrapper_utilization_synth.rpt -pb part_1_wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 14:53:22 2026...
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 15:53:57 2026...

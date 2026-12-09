@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-| Date             : Wed Dec  9 14:54:38 2026
+| Date             : Wed Dec  9 15:55:08 2026
 | Host             : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 | Command          : report_power -file part_1_wrapper_power_routed.rpt -pb part_1_wrapper_power_summary_routed.pb -rpx part_1_wrapper_power_routed.rpx
 | Design           : part_1_wrapper
@@ -53,13 +53,13 @@ Table of Contents
 | On-Chip                 | Power (W) | Used     | Available | Utilization (%) |
 +-------------------------+-----------+----------+-----------+-----------------+
 | Clocks                  |     0.001 |        5 |       --- |             --- |
-| Slice Logic             |    <0.001 |      576 |       --- |             --- |
-|   LUT as Logic          |    <0.001 |      237 |     53200 |            0.45 |
+| Slice Logic             |    <0.001 |      580 |       --- |             --- |
+|   LUT as Logic          |    <0.001 |      239 |     53200 |            0.45 |
 |   Register              |    <0.001 |      237 |    106400 |            0.22 |
 |   CARRY4                |    <0.001 |       12 |     13300 |            0.09 |
 |   LUT as Shift Register |    <0.001 |        3 |     17400 |            0.02 |
 |   Others                |     0.000 |       30 |       --- |             --- |
-| Signals                 |    <0.001 |      453 |       --- |             --- |
+| Signals                 |    <0.001 |      458 |       --- |             --- |
 | Block RAM               |     0.007 |       24 |       140 |           17.14 |
 | MMCM                    |     0.116 |        1 |         4 |           25.00 |
 | I/O                     |     0.001 |       16 |       200 |            8.00 |

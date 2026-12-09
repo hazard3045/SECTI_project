@@ -1,4 +1,4 @@
-Running: xsim.dir/tb_reg_chain_behav/xsimk -simmode gui -wdb tb_reg_chain_behav.wdb -simrunnum 0 -socket 53871
+Running: xsim.dir/tb_reg_chain_behav/xsimk -simmode gui -wdb tb_reg_chain_behav.wdb -simrunnum 0 -socket 57625
 Design successfully loaded
 Design Loading Memory Usage: 33864 KB (Peak: 34304 KB)
 Design Loading CPU Usage: 20 ms

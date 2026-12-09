@@ -78,24 +78,24 @@ architecture Behavioral of reg1_gen is
                     out_module_y <= module_y;
                     if to_integer(unsigned(n)) <6 and to_integer(unsigned(n)) > 0  then --dans une région
                         if( 
-                            (x >= 17 and x <= 21 and y = 17) or
-                            (x = 17 and y >=  17 and y <= 21) or
-                            (x >= 17 and x <=  21 and y = 21) or
-                            (x = 21 and y >=  17 and y <= 21) or
-                            (x = 19 and y = 19 )
+                            (x >= 16 and x <= 20 and y = 16) or
+                            (x = 16 and y >=  16 and y <= 20) or
+                            (x >= 16 and x <=  20 and y = 20) or
+                            (x = 20 and y >=  16 and y <= 20) or
+                            (x = 18 and y = 18 )
                         ) then
                             out_VGA_R <= "0000";
                             out_VGA_G <= "0000";
                             out_VGA_B <= "0000";
                             out_reserved <= '1';
-                        elsif( (x = 20 and y = 20) or 
-                               (x = 19 and y = 20) or 
-                               (x = 18 and y = 20) or
-                               (x = 20 and y = 18) or 
+                        elsif( (x = 19 and y = 19) or 
+                               (x = 18 and y = 19) or 
+                               (x = 17 and y = 19) or
+                               (x = 19 and y = 17) or 
+                               (x = 18 and y = 17) or 
+                               (x = 17 and y = 17) or
                                (x = 19 and y = 18) or 
-                               (x = 18 and y = 18) or
-                               (x = 20 and y = 19) or 
-                               (x = 18 and y = 19) )then
+                               (x = 17 and y = 18) )then
                             out_VGA_R <= "1111";
                             out_VGA_G <= "1111";
                             out_VGA_B <= "1111";

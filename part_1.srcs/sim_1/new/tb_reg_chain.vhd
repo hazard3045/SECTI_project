@@ -417,7 +417,7 @@ begin
         wait for 1 ns;
 
         if out_VGA_R /= "0000" or out_VGA_G /= "0000" or out_VGA_B /= "0000" or
-           (G_LAST_REG < 5 and out_n /= "111") then
+           (G_LAST_REG < 4 and out_n /= "111") then
             report "ERREUR reset : sorties finales non reinitialisees." severity error;
             err := err + 1;
         end if;

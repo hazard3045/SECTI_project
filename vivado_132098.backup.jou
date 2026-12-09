@@ -1,0 +1,16 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Dec  9 14:13:19 2026
+# Process ID: 132098
+# Current directory: /users/local/SECTI/part_1_student_2026
+# Command line: vivado
+# Log file: /users/local/SECTI/part_1_student_2026/vivado.log
+# Journal file: /users/local/SECTI/part_1_student_2026/vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project /users/local/SECTI/part_1_student_2026/part_1.xpr
+update_compile_order -fileset sources_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1

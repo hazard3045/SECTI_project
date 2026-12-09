@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-| Date         : Wed Dec  9 14:54:24 2026
+| Date         : Wed Dec  9 15:54:55 2026
 | Host         : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 | Command      : report_control_sets -verbose -file part_1_wrapper_control_sets_placed.rpt
 | Design       : part_1_wrapper
@@ -58,12 +58,12 @@ Table of Contents
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
-| No           | No                    | No                     |              26 |            8 |
+| No           | No                    | No                     |              26 |            7 |
 | No           | No                    | Yes                    |               0 |            0 |
-| No           | Yes                   | No                     |             177 |           62 |
+| No           | Yes                   | No                     |             177 |           53 |
 | Yes          | No                    | No                     |               2 |            2 |
 | Yes          | No                    | Yes                    |               0 |            0 |
-| Yes          | Yes                   | No                     |              32 |            8 |
+| Yes          | Yes                   | No                     |              32 |            9 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
 
@@ -74,23 +74,23 @@ Table of Contents
 |            Clock Signal           |                    Enable Signal                   |                    Set/Reset Signal                   | Slice Load Count | Bel Load Count | Bels / Slice |
 +-----------------------------------+----------------------------------------------------+-------------------------------------------------------+------------------+----------------+--------------+
 |  part_1_i/clk_wiz_0/inst/clk_out1 | part_1_i/proc_sys_reset_0/U0/peripheral_aresetn[0] |                                                       |                3 |              4 |         1.33 |
-|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/proc_sys_reset_0/U0/EXT_LPF/lpf_int          |                2 |              4 |         2.00 |
-|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/Transformer/U0/module_x[4]_i_1_n_0           |                2 |              5 |         2.50 |
+|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/proc_sys_reset_0/U0/EXT_LPF/lpf_int          |                1 |              4 |         4.00 |
 |  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/Transformer/U0/module_y[4]_i_1_n_0           |                2 |              5 |         2.50 |
+|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/Transformer/U0/module_x[4]_i_1_n_0           |                2 |              5 |         2.50 |
 |  part_1_i/clk_wiz_0/inst/clk_out1 | part_1_i/proc_sys_reset_0/U0/SEQ/seq_cnt_en        | part_1_i/proc_sys_reset_0/U0/SEQ/SEQ_COUNTER/clear    |                1 |              6 |         6.00 |
-|  part_1_i/clk_wiz_0/inst/clk_out1 | part_1_i/vga_timing_0/U0/vcounter                  | part_1_i/vga_timing_0/U0/p_0_in                       |                3 |             10 |         3.33 |
 |  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/vga_timing_0/U0/p_0_in                       |                4 |             10 |         2.50 |
-|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg5_gen_0/U0/p_0_in                         |                4 |             12 |         3.00 |
+|  part_1_i/clk_wiz_0/inst/clk_out1 | part_1_i/vga_timing_0/U0/vcounter                  | part_1_i/vga_timing_0/U0/p_0_in                       |                4 |             10 |         2.50 |
+|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg5_gen_0/U0/p_0_in                         |                3 |             12 |         4.00 |
+|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/frame_composition_0/U0/VGA_R[3]_i_1_n_0      |                4 |             12 |         3.00 |
+|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg4_gen_0/U0/p_0_in                         |                3 |             12 |         4.00 |
 |  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg1_gen_0/U0/out_VGA_R[3]_i_1_n_0           |                3 |             12 |         4.00 |
-|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/frame_composition_0/U0/VGA_R[3]_i_1_n_0      |                6 |             12 |         2.00 |
-|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg4_gen_0/U0/p_0_in                         |                4 |             12 |         3.00 |
-|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg1_gen_0/U0/p_0_in                         |                5 |             14 |         2.80 |
-|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/Sync/U0/p_0_in                               |                6 |             14 |         2.33 |
+|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg1_gen_0/U0/p_0_in                         |                4 |             14 |         3.50 |
+|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/Sync/U0/p_0_in                               |                5 |             14 |         2.80 |
 |  part_1_i/clk_wiz_0/inst/clk_out1 | part_1_i/vga_timing_0/U0/ven                       | part_1_i/frame_composition_0/U0/addr_count[0]_i_1_n_0 |                4 |             16 |         4.00 |
-|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg3_gen_0/U0/out_module_x[4]_i_1_n_0        |                9 |             25 |         2.78 |
-|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg2_gen_0/U0/p_0_in                         |                7 |             26 |         3.71 |
+|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg3_gen_0/U0/out_module_x[4]_i_1_n_0        |                6 |             25 |         4.17 |
+|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg2_gen_0/U0/p_0_in                         |                8 |             26 |         3.25 |
 |  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    | part_1_i/reg0_gen_0/U0/p_0_in                         |                8 |             26 |         3.25 |
-|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    |                                                       |                9 |             27 |         3.00 |
+|  part_1_i/clk_wiz_0/inst/clk_out1 |                                                    |                                                       |                8 |             27 |         3.38 |
 +-----------------------------------+----------------------------------------------------+-------------------------------------------------------+------------------+----------------+--------------+
 
 

@@ -15,8 +15,8 @@ Compiling package ieee.numeric_std
 Compiling module xil_defaultlib.glbl
 Compiling architecture behavioral of entity xil_defaultlib.reg1_gen [reg1_gen_default]
 Compiling architecture behavioral of entity xil_defaultlib.reg2_gen [reg2_gen_default]
-Compiling architecture behavioral of entity xil_defaultlib.reg3_gen [\reg3_gen(mask=1)\]
-Compiling architecture behavioral of entity xil_defaultlib.reg4_gen [\reg4_gen(mask=1)\]
+Compiling architecture behavioral of entity xil_defaultlib.reg3_gen [reg3_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg4_gen [reg4_gen_default]
 Compiling architecture behavioral of entity xil_defaultlib.reg0_gen [reg0_gen_default]
 Compiling architecture behavioral of entity xil_defaultlib.tb_reg_chain
 Built simulation snapshot tb_reg_chain_behav
