@@ -1,0 +1,218 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Dec  9 10:18:17 2026
+# Process ID: 49919
+# Current directory: /users/local/SECTI/part_1_student_2026
+# Command line: vivado
+# Log file: /users/local/SECTI/part_1_student_2026/vivado.log
+# Journal file: /users/local/SECTI/part_1_student_2026/vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project /users/local/SECTI/part_1_student_2026/part_1.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'.
+INFO: [IP_Flow 19-3899] Cannot get the environment domain name variable for the component vendor name. Setting the vendor name to 'user.org'.
+open_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:13 . Memory (MB): peak = 7426.680 ; gain = 108.305 ; free physical = 8706 ; free virtual = 15718
+update_module_reference part_1_reg1_gen_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+Reading block design file </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd>...
+Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - proc_sys_reset_0
+Adding component instance block -- xilinx.com:module_ref:vga_timing:1.0 - vga_timing_0
+Adding component instance block -- xilinx.com:module_ref:prime:1.0 - Sync
+Adding component instance block -- xilinx.com:module_ref:optimus:1.0 - Transformer
+Adding component instance block -- xilinx.com:module_ref:frame_composition:1.0 - frame_composition_0
+Adding component instance block -- xilinx.com:module_ref:reg5_gen:1.0 - reg5_gen_0
+Adding component instance block -- xilinx.com:module_ref:reg4_gen:1.0 - reg4_gen_0
+Adding component instance block -- xilinx.com:module_ref:reg0_gen:1.0 - reg0_gen_0
+Adding component instance block -- xilinx.com:module_ref:reg1_gen:1.0 - reg1_gen_0
+Adding component instance block -- xilinx.com:module_ref:reg3_gen:1.0 - reg3_gen_0
+Adding component instance block -- xilinx.com:module_ref:reg2_gen:1.0 - reg2_gen_0
+Successfully read diagram <part_1> from block design file </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd>
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+INFO: [IP_Flow 19-1972] Upgraded part_1_reg1_gen_0_0 from reg1_gen_v1_0 1.0 to reg1_gen_v1_0 1.0
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+upgrade_ip: Time (s): cpu = 00:00:11 ; elapsed = 00:00:22 . Memory (MB): peak = 7713.828 ; gain = 0.000 ; free physical = 8324 ; free virtual = 15420
+update_module_reference: Time (s): cpu = 00:00:12 ; elapsed = 00:00:23 . Memory (MB): peak = 7713.828 ; gain = 8.004 ; free physical = 8324 ; free virtual = 15420
+update_module_reference part_1_reg3_gen_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+INFO: [IP_Flow 19-1972] Upgraded part_1_reg3_gen_0_0 from reg3_gen_v1_0 1.0 to reg3_gen_v1_0 1.0
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+update_module_reference: Time (s): cpu = 00:00:23 ; elapsed = 00:00:09 . Memory (MB): peak = 7713.828 ; gain = 0.000 ; free physical = 8424 ; free virtual = 15510
+update_module_reference part_1_reg2_gen_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+INFO: [IP_Flow 19-1972] Upgraded part_1_reg2_gen_0_0 from reg2_gen_v1_0 1.0 to reg2_gen_v1_0 1.0
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+update_module_reference: Time (s): cpu = 00:00:19 ; elapsed = 00:00:06 . Memory (MB): peak = 7713.828 ; gain = 0.000 ; free physical = 8354 ; free virtual = 15440
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_reg_chain_vlog.prj
+xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_reg_chain_behav -key {Behavioral:sim_1:Functional:tb_reg_chain} -tclbatch {tb_reg_chain.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_reg_chain.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Error: ERREUR reset : sorties finales non reinitialisees.
+Time: 221 ns  Iteration: 0  Process: /tb_reg_chain/stim_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_reg_chain_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:09 ; elapsed = 00:00:08 . Memory (MB): peak = 7713.828 ; gain = 0.000 ; free physical = 8435 ; free virtual = 15557
+run all
+Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 4 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: SIMULATION TERMINEE AVEC 1 ERREUR(S).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd
+INFO: [BD 41-1029] Generation completed for the IP Integrator block reg1_gen_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block reg3_gen_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block reg2_gen_0 .
+Exporting to file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1.hwh
+Generated Block Design Tcl file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1_bd.tcl
+Generated Hardware Definition File /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.hwdef
+[Wed Dec  9 10:22:09 2026] Launched part_1_reg1_gen_0_0_synth_1, part_1_reg3_gen_0_0_synth_1, part_1_reg2_gen_0_0_synth_1, synth_1...
+Run output will be captured here:
+part_1_reg1_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg1_gen_0_0_synth_1/runme.log
+part_1_reg3_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg3_gen_0_0_synth_1/runme.log
+part_1_reg2_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg2_gen_0_0_synth_1/runme.log
+synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/runme.log
+[Wed Dec  9 10:22:10 2026] Launched impl_1...
+Run output will be captured here: /users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:29 ; elapsed = 00:00:16 . Memory (MB): peak = 7810.430 ; gain = 96.602 ; free physical = 8103 ; free virtual = 15251
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2020.2
+  **** Build date : Nov 18 2020 at 09:50:49
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 03 2020-22:02:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 7839.945 ; gain = 0.000 ; free physical = 8110 ; free virtual = 15338
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210248BEB5D1
+open_hw_target: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 8850.406 ; gain = 1010.461 ; free physical = 6694 ; free virtual = 13930
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+current_hw_device [get_hw_devices xc7z020_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1435] Device xc7z020 (JTAG device index = 1) is not programmed (DONE status = 0).
+set_property PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+program_hw_devices [get_hw_devices xc7z020_1]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it.
+close_hw_manager
+update_module_reference part_1_reg3_gen_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+INFO: [IP_Flow 19-1972] Upgraded part_1_reg3_gen_0_0 from reg3_gen_v1_0 1.0 to reg3_gen_v1_0 1.0
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 11:14:54 2026...

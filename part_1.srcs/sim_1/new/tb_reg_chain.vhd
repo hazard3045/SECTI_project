@@ -16,13 +16,15 @@ entity tb_reg_chain is
         -- true  : vérifie toutes les régions de 0 à G_LAST_REG
         -- false : vérifie uniquement la région G_LAST_REG
         G_TEST_ALL_REGS : boolean := true;
-
-        -- Préfixe des fichiers texte (complété automatiquement par "<r>.txt")
-        G_REF_PREFIX    : string  := "/users/local/SECTI/part_1_student_2026/src/qr_code_ref_reg"
+        
+        mask : integer range 0 to 7 := 5
     );
 end tb_reg_chain;
 
 architecture Behavioral of tb_reg_chain is
+
+    constant G_REF_PREFIX : string := "/users/local/SECTI/part_1_student_2026/tests/qr_code_" & integer'image(mask) & "_reg";
+
 
     component reg0_gen is
         Port (
@@ -87,6 +89,9 @@ architecture Behavioral of tb_reg_chain is
     end component;
 
     component reg3_gen is
+        Generic (
+            mask : integer range 0 to 7 := mask
+        );
         Port (
             clk          : in  STD_LOGIC;
             rst_n        : in  STD_LOGIC;
@@ -108,6 +113,9 @@ architecture Behavioral of tb_reg_chain is
     end component;
 
     component reg4_gen is
+        Generic (
+            mask : integer range 0 to 7 := mask
+        );
         Port (
             clk          : in  STD_LOGIC;
             rst_n        : in  STD_LOGIC;

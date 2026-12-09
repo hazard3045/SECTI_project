@@ -102,7 +102,7 @@ void relocate(char *dp)
 	iki_relocate(dp, "xsim.dir/tb_reg_chain_behav/xsim.reloc",  (void **)funcTab, 40);
 	iki_vhdl_file_variable_register(dp + 20128);
 	iki_vhdl_file_variable_register(dp + 20184);
-	iki_vhdl_file_variable_register(dp + 227872);
+	iki_vhdl_file_variable_register(dp + 227880);
 
 
 	/*Populate the transaction function pointer field in the whole net structure */

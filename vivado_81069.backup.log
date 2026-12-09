@@ -1,0 +1,948 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Dec  9 11:15:57 2026
+# Process ID: 81069
+# Current directory: /users/local/SECTI/part_1_student_2026
+# Command line: vivado
+# Log file: /users/local/SECTI/part_1_student_2026/vivado.log
+# Journal file: /users/local/SECTI/part_1_student_2026/vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project /users/local/SECTI/part_1_student_2026/part_1.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'.
+INFO: [IP_Flow 19-3899] Cannot get the environment domain name variable for the component vendor name. Setting the vendor name to 'user.org'.
+open_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:12 . Memory (MB): peak = 7427.688 ; gain = 108.305 ; free physical = 7720 ; free virtual = 15170
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files /users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/imports/part_1_student_2026/qr_code_ref_reg0.txt] -no_script -reset -force -quiet
+remove_files  /users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/imports/part_1_student_2026/qr_code_ref_reg0.txt
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_reg_chain_vlog.prj
+xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg3_gen'
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_reg_chain'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.reg1_gen [reg1_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg2_gen [reg2_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg3_gen [\reg3_gen(mask=5)\]
+Compiling architecture behavioral of entity xil_defaultlib.reg4_gen [reg4_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg0_gen [reg0_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_reg_chain
+Built simulation snapshot tb_reg_chain_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_reg_chain_behav -key {Behavioral:sim_1:Functional:tb_reg_chain} -tclbatch {tb_reg_chain.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_reg_chain.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Failure: Fin de fichier prematuree dans reg0 a la ligne 199
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+$finish called at time : 0 fs : File "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd" Line 531
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_reg_chain_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 7765.855 ; gain = 0.000 ; free physical = 7304 ; free virtual = 14834
+run 10000 us
+Error: File /users/local/SECTI/part_1_student_2026/tests/qr_code_5_reg0.txt is already at the end of file, nothing to read
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: TEXTIO function READ: length mismatch. Expected 200, found 199.
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Failure: Fin de fichier prematuree dans reg1 a la ligne 199
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+$finish called at time : 0 fs : File "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd" Line 531
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_reg_chain_vlog.prj
+xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_reg_chain_behav -key {Behavioral:sim_1:Functional:tb_reg_chain} -tclbatch {tb_reg_chain.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_reg_chain.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }

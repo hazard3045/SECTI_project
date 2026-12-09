@@ -1,7 +1,7 @@
 --Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------
 --Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
---Date        : Wed Dec  9 10:21:59 2026
+--Date        : Wed Dec  9 14:46:11 2026
 --Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 --Command     : generate_target part_1_wrapper.bd
 --Design      : part_1_wrapper

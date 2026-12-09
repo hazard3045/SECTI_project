@@ -34,7 +34,7 @@ use IEEE.numeric_std.all;
 
 entity reg3_gen is
     generic( 
-        mask : integer range 0 to 7 := 0
+        mask : integer range 0 to 7 := 5
     );
     Port ( clk : in STD_LOGIC;
            rst_n : in STD_LOGIC;
@@ -92,13 +92,13 @@ architecture Behavioral of reg3_gen is
                     out_module_y <= module_y;
                     if( to_integer(unsigned(n)) > 2 and to_integer(unsigned(n)) <6 ) then
                         index := 0;
-                        if(x = 8 and y /= 6 and (y <= 7 or y >= 17) ) then
+                        if(x = 8 and y /= 6 and (y <= 8 or y >= 17) ) then
                             out_reserved <= '1';
                             
                             if( y <= 5) then
                                 index := y;
-                            elsif( y = 7) then
-                                index := 6;
+                            elsif( y >= 7 and y <= 8) then
+                                index := y-1;
                             elsif(y = 17) then
                                 index := 15;
                             elsif(y >= 17) then
@@ -123,13 +123,13 @@ architecture Behavioral of reg3_gen is
                             
 
 
-                        elsif(y = 8 and x /= 6 and (x <=8 or x >= 18) ) then 
+                        elsif(y = 8 and x /= 6 and (x <=7 or x >= 17) ) then 
                             out_reserved <= '1';
                             if ( x <= 5) then
                                 index := x;
-                            elsif( x > 6 and x <= 8) then
+                            elsif( x = 7) then
                                 index := x - 1;
-                            elsif(x >= 18) then
+                            elsif(x >= 17) then
                                 index := x - 10;
                             else
                                 index := -1;

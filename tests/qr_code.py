@@ -43,6 +43,7 @@ def create_format_pattern(mod_x, mod_y, values):
         return 1-values[14-index]
 
     if(mod_x == 8 and mod_y >= 7 and mod_y <= 8):
+        index = mod_y-1
         return 1- values[14-index]
 
     if(mod_x == 8 and mod_y == 17):
@@ -111,11 +112,11 @@ def apply_mask(mod_x, mod_y, data):
     return 0;
 
 def create_qr_code(data):
-    pixel = np.full((199, 199), 1)
+    pixel = np.full((200, 200), 1)
     bch = bch_encode(data)
     values = [int(d) for d in str(bin(bch))[2:]]
-    for i in range(199):
-        for j in range(199):
+    for i in range(200):
+        for j in range(200):
             mod_x = j // 8;
             mod_y = i // 8;
 
@@ -124,10 +125,10 @@ def create_qr_code(data):
                            create_finder_pattern(mod_x, 24 - mod_y)
                            )
 
-    np.savetxt("qr_code_" + str(data-8) + "_reg0.txt", 1-pixel, fmt="%d", delimiter="", newline="\n")
+    np.savetxt("qr_code_" + str(data-8) + "_reg0.txt", pixel, fmt="%d", delimiter="", newline="\n")
     
-    for i in range(199):
-        for j in range(199):
+    for i in range(200):
+        for j in range(200):
             mod_x = j // 8;
             mod_y = i // 8;
 
@@ -135,10 +136,10 @@ def create_qr_code(data):
                            create_alignement_pattern(mod_x, mod_y)
                            
                            )
-    np.savetxt("qr_code_" + str(data-8) + "_reg1.txt", 1-pixel, fmt="%d", delimiter="", newline="\n")
+    np.savetxt("qr_code_" + str(data-8) + "_reg1.txt", pixel, fmt="%d", delimiter="", newline="\n")
     
-    for i in range(199):
-        for j in range(199):
+    for i in range(200):
+        for j in range(200):
             mod_x = j // 8;
             mod_y = i // 8;
 
@@ -146,10 +147,10 @@ def create_qr_code(data):
                            create_timing_pattern(mod_x, mod_y)
                            )
 
-    np.savetxt("qr_code_" + str(data-8) + "_reg2.txt", 1-pixel, fmt="%d", delimiter="", newline="\n")
+    np.savetxt("qr_code_" + str(data-8) + "_reg2.txt", pixel, fmt="%d", delimiter="", newline="\n")
     
-    for i in range(199):
-        for j in range(199):
+    for i in range(200):
+        for j in range(200):
             mod_x = j // 8;
             mod_y = i // 8;
 
@@ -157,17 +158,17 @@ def create_qr_code(data):
                            create_format_pattern(mod_x, mod_y, values)
                            )
     
-    np.savetxt("qr_code_" + str(data-8) + "_reg3.txt", 1-pixel, fmt="%d", delimiter="", newline="\n")
+    np.savetxt("qr_code_" + str(data-8) + "_reg3.txt", pixel, fmt="%d", delimiter="", newline="\n")
 
-    for i in range(199):
-        for j in range(199):
+    for i in range(200):
+        for j in range(200):
             mod_x = j // 8;
             mod_y = i // 8;
 
             pixel[i][j] = ( pixel[i][j] ^ 
                            apply_mask(mod_x, mod_y, data)
                            )
-    np.savetxt("qr_code_" + str(data-8) + "_reg4.txt", 1-pixel, fmt="%d", delimiter="", newline="\n")
+    np.savetxt("qr_code_" + str(data-8) + "_reg4.txt", pixel, fmt="%d", delimiter="", newline="\n")
     return pixel
 
 
