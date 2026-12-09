@@ -32,7 +32,7 @@ use IEEE.numeric_std.all;
 --library UNISIM;
 --use UNISIM.VComponents.all;
 
-entity reg5_gen is
+entity reg4_gen is
     Port ( clk : in STD_LOGIC;
            rst_n : in STD_LOGIC;
            module_x : in STD_LOGIC_VECTOR (4 downto 0);
@@ -45,9 +45,9 @@ entity reg5_gen is
            out_VGA_R : out STD_LOGIC_VECTOR (3 downto 0);
            out_VGA_G : out STD_LOGIC_VECTOR (3 downto 0);
            out_VGA_B : out STD_LOGIC_VECTOR (3 downto 0));
-end reg5_gen;
+end reg4_gen;
 
-architecture Behavioral of reg5_gen is
+architecture Behavioral of reg4_gen is
 
   signal x : natural range 0 to 31;
    signal y : natural range 0 to 31;
