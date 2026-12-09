@@ -1,6 +1,6 @@
 Vivado Simulator 2020.2
 Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
-Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_optimus_behav xil_defaultlib.tb_optimus xil_defaultlib.glbl -log elaborate.log 
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
 Using 8 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
@@ -13,7 +13,8 @@ Compiling package std.textio
 Compiling package ieee.std_logic_1164
 Compiling package ieee.numeric_std
 Compiling module xil_defaultlib.glbl
-Compiling architecture behavioral of entity xil_defaultlib.vga_timing [vga_timing_default]
-Compiling architecture behavioral of entity xil_defaultlib.optimus [optimus_default]
-Compiling architecture sim of entity xil_defaultlib.tb_optimus
-Built simulation snapshot tb_optimus_behav
+Compiling architecture behavioral of entity xil_defaultlib.reg1_gen [reg1_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg2_gen [reg2_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg0_gen [reg0_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_reg_chain
+Built simulation snapshot tb_reg_chain_behav

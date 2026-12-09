@@ -1,7 +1,7 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
--- Date        : Tue Dec  8 14:31:08 2026
+-- Date        : Tue Dec  8 17:21:35 2026
 -- Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 -- Command     : write_vhdl -force -mode funcsim
 --               /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_prime_0_0/part_1_prime_0_0_sim_netlist.vhdl
@@ -35,16 +35,16 @@ end part_1_prime_0_0_prime;
 
 architecture STRUCTURE of part_1_prime_0_0_prime is
   signal \delay_hsync_reg_n_0_[0]\ : STD_LOGIC;
-  signal delay_vsync : STD_LOGIC_VECTOR ( 2 to 2 );
+  signal delay_vsync : STD_LOGIC_VECTOR ( 6 to 6 );
   signal \delay_vsync_reg_n_0_[0]\ : STD_LOGIC;
   signal p_0_in : STD_LOGIC;
   signal p_1_in : STD_LOGIC;
   attribute srl_bus_name : string;
-  attribute srl_bus_name of \delay_hsync_reg[2]_srl2\ : label is "\U0/delay_hsync_reg ";
+  attribute srl_bus_name of \delay_hsync_reg[6]_srl6\ : label is "\U0/delay_hsync_reg ";
   attribute srl_name : string;
-  attribute srl_name of \delay_hsync_reg[2]_srl2\ : label is "\U0/delay_hsync_reg[2]_srl2 ";
-  attribute srl_bus_name of \delay_vsync_reg[2]_srl2\ : label is "\U0/delay_vsync_reg ";
-  attribute srl_name of \delay_vsync_reg[2]_srl2\ : label is "\U0/delay_vsync_reg[2]_srl2 ";
+  attribute srl_name of \delay_hsync_reg[6]_srl6\ : label is "\U0/delay_hsync_reg[6]_srl6 ";
+  attribute srl_bus_name of \delay_vsync_reg[6]_srl6\ : label is "\U0/delay_vsync_reg ";
+  attribute srl_name of \delay_vsync_reg[6]_srl6\ : label is "\U0/delay_vsync_reg[6]_srl6 ";
 begin
 \delay_hsync_reg[0]\: unisim.vcomponents.FDRE
     generic map(
@@ -57,14 +57,14 @@ begin
       Q => \delay_hsync_reg_n_0_[0]\,
       R => '0'
     );
-\delay_hsync_reg[2]_srl2\: unisim.vcomponents.SRL16E
+\delay_hsync_reg[6]_srl6\: unisim.vcomponents.SRL16E
     generic map(
-      INIT => X"0003"
+      INIT => X"003F"
     )
         port map (
       A0 => '1',
       A1 => '0',
-      A2 => '0',
+      A2 => '1',
       A3 => '0',
       CE => rst_n,
       CLK => clk,
@@ -82,19 +82,19 @@ begin
       Q => \delay_vsync_reg_n_0_[0]\,
       R => '0'
     );
-\delay_vsync_reg[2]_srl2\: unisim.vcomponents.SRL16E
+\delay_vsync_reg[6]_srl6\: unisim.vcomponents.SRL16E
     generic map(
-      INIT => X"0003"
+      INIT => X"003F"
     )
         port map (
       A0 => '1',
       A1 => '0',
-      A2 => '0',
+      A2 => '1',
       A3 => '0',
       CE => rst_n,
       CLK => clk,
       D => \delay_vsync_reg_n_0_[0]\,
-      Q => delay_vsync(2)
+      Q => delay_vsync(6)
     );
 \out_VGA_B_reg[0]\: unisim.vcomponents.FDRE
      port map (
@@ -212,7 +212,7 @@ out_vsync_reg: unisim.vcomponents.FDSE
      port map (
       C => clk,
       CE => '1',
-      D => delay_vsync(2),
+      D => delay_vsync(6),
       Q => out_vsync,
       S => p_0_in
     );

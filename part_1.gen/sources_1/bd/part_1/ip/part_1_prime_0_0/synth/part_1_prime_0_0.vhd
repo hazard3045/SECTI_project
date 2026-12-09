@@ -97,7 +97,7 @@ ARCHITECTURE part_1_prime_0_0_arch OF part_1_prime_0_0 IS
   ATTRIBUTE CHECK_LICENSE_TYPE : STRING;
   ATTRIBUTE CHECK_LICENSE_TYPE OF part_1_prime_0_0_arch : ARCHITECTURE IS "part_1_prime_0_0,prime,{}";
   ATTRIBUTE CORE_GENERATION_INFO : STRING;
-  ATTRIBUTE CORE_GENERATION_INFO OF part_1_prime_0_0_arch: ARCHITECTURE IS "part_1_prime_0_0,prime,{x_ipProduct=Vivado 2020.2,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=prime,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VHDL,x_ipSimLanguage=MIXED,delay=2}";
+  ATTRIBUTE CORE_GENERATION_INFO OF part_1_prime_0_0_arch: ARCHITECTURE IS "part_1_prime_0_0,prime,{x_ipProduct=Vivado 2020.2,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=prime,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VHDL,x_ipSimLanguage=MIXED,delay=6}";
   ATTRIBUTE IP_DEFINITION_SOURCE : STRING;
   ATTRIBUTE IP_DEFINITION_SOURCE OF part_1_prime_0_0_arch: ARCHITECTURE IS "module_ref";
   ATTRIBUTE X_INTERFACE_INFO : STRING;
@@ -109,7 +109,7 @@ ARCHITECTURE part_1_prime_0_0_arch OF part_1_prime_0_0 IS
 BEGIN
   U0 : prime
     GENERIC MAP (
-      delay => 2
+      delay => 6
     )
     PORT MAP (
       clk => clk,

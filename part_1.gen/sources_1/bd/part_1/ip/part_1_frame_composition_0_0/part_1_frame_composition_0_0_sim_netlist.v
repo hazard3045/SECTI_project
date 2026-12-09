@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-// Date        : Wed Dec  2 10:00:44 2026
+// Date        : Tue Dec  8 16:07:19 2026
 // Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode funcsim
 //               /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_frame_composition_0_0/part_1_frame_composition_0_0_sim_netlist.v
@@ -34,36 +34,9 @@ module part_1_frame_composition_0_0
   output [3:0]VGA_B;
 
   wire [3:0]VGA_B;
-  wire \VGA_B[3]_INST_0_i_1_n_0 ;
-  wire \VGA_B[3]_INST_0_i_2_n_0 ;
   wire [3:0]VGA_G;
-  wire \VGA_G[3]_INST_0_i_1_n_0 ;
-  wire \VGA_G[3]_INST_0_i_2_n_0 ;
-  wire \VGA_G[3]_INST_0_i_3_n_0 ;
   wire [3:0]VGA_R;
-  wire VGA_R121_out__0;
-  wire \VGA_R[3]_INST_0_i_10_n_0 ;
-  wire \VGA_R[3]_INST_0_i_11_n_0 ;
-  wire \VGA_R[3]_INST_0_i_12_n_0 ;
-  wire \VGA_R[3]_INST_0_i_13_n_0 ;
-  wire \VGA_R[3]_INST_0_i_14_n_0 ;
-  wire \VGA_R[3]_INST_0_i_15_n_0 ;
-  wire \VGA_R[3]_INST_0_i_16_n_0 ;
-  wire \VGA_R[3]_INST_0_i_17_n_0 ;
-  wire \VGA_R[3]_INST_0_i_18_n_0 ;
-  wire \VGA_R[3]_INST_0_i_19_n_0 ;
-  wire \VGA_R[3]_INST_0_i_1_n_0 ;
-  wire \VGA_R[3]_INST_0_i_20_n_0 ;
-  wire \VGA_R[3]_INST_0_i_21_n_0 ;
-  wire \VGA_R[3]_INST_0_i_22_n_0 ;
-  wire \VGA_R[3]_INST_0_i_3_n_0 ;
-  wire \VGA_R[3]_INST_0_i_4_n_0 ;
-  wire \VGA_R[3]_INST_0_i_5_n_0 ;
-  wire \VGA_R[3]_INST_0_i_6_n_0 ;
-  wire \VGA_R[3]_INST_0_i_8_n_0 ;
   wire clk;
-  wire p_11_in;
-  wire p_20_in;
   wire [9:0]pixel_x;
   wire [9:0]pixel_y;
   wire rst_n;
@@ -71,307 +44,65 @@ module part_1_frame_composition_0_0
 
   part_1_frame_composition_0_0_frame_composition U0
        (.VGA_B(VGA_B),
-        .\VGA_B[3]_0 (\VGA_B[3]_INST_0_i_1_n_0 ),
-        .\VGA_B[3]_1 (\VGA_B[3]_INST_0_i_2_n_0 ),
-        .VGA_B_3_sp_1(\VGA_R[3]_INST_0_i_1_n_0 ),
         .VGA_G(VGA_G),
-        .\VGA_G[3]_0 (\VGA_G[3]_INST_0_i_2_n_0 ),
-        .\VGA_G[3]_1 (\VGA_G[3]_INST_0_i_3_n_0 ),
-        .VGA_G_3_sp_1(\VGA_G[3]_INST_0_i_1_n_0 ),
         .VGA_R(VGA_R),
-        .VGA_R121_out__0(VGA_R121_out__0),
-        .\VGA_R[0]_0 (\VGA_R[3]_INST_0_i_4_n_0 ),
-        .VGA_R_0_sp_1(\VGA_R[3]_INST_0_i_3_n_0 ),
         .clk(clk),
-        .pixel_x(pixel_x),
-        .pixel_y(pixel_y),
+        .pixel_x(pixel_x[9:1]),
+        .pixel_y(pixel_y[9:1]),
         .rst_n(rst_n),
         .ven(ven));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
-  LUT3 #(
-    .INIT(8'h37)) 
-    \VGA_B[3]_INST_0_i_1 
-       (.I0(\VGA_R[3]_INST_0_i_6_n_0 ),
-        .I1(p_20_in),
-        .I2(\VGA_R[3]_INST_0_i_8_n_0 ),
-        .O(\VGA_B[3]_INST_0_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
-  LUT5 #(
-    .INIT(32'hFFF7F7F7)) 
-    \VGA_B[3]_INST_0_i_2 
-       (.I0(p_11_in),
-        .I1(\VGA_R[3]_INST_0_i_6_n_0 ),
-        .I2(\VGA_R[3]_INST_0_i_1_n_0 ),
-        .I3(\VGA_R[3]_INST_0_i_10_n_0 ),
-        .I4(p_20_in),
-        .O(\VGA_B[3]_INST_0_i_2_n_0 ));
-  LUT5 #(
-    .INIT(32'hFFFDFFFF)) 
-    \VGA_G[3]_INST_0_i_1 
-       (.I0(\VGA_R[3]_INST_0_i_10_n_0 ),
-        .I1(\VGA_R[3]_INST_0_i_8_n_0 ),
-        .I2(\VGA_R[3]_INST_0_i_1_n_0 ),
-        .I3(\VGA_R[3]_INST_0_i_6_n_0 ),
-        .I4(p_11_in),
-        .O(\VGA_G[3]_INST_0_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
-  LUT2 #(
-    .INIT(4'h7)) 
-    \VGA_G[3]_INST_0_i_2 
-       (.I0(p_20_in),
-        .I1(\VGA_R[3]_INST_0_i_6_n_0 ),
-        .O(\VGA_G[3]_INST_0_i_2_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
-  LUT4 #(
-    .INIT(16'hEFFF)) 
-    \VGA_G[3]_INST_0_i_3 
-       (.I0(\VGA_R[3]_INST_0_i_1_n_0 ),
-        .I1(\VGA_R[3]_INST_0_i_8_n_0 ),
-        .I2(p_20_in),
-        .I3(\VGA_R[3]_INST_0_i_10_n_0 ),
-        .O(\VGA_G[3]_INST_0_i_3_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
-  LUT5 #(
-    .INIT(32'h00000001)) 
-    \VGA_R[3]_INST_0_i_1 
-       (.I0(pixel_y[8]),
-        .I1(pixel_y[9]),
-        .I2(pixel_y[6]),
-        .I3(pixel_y[7]),
-        .I4(\VGA_R[3]_INST_0_i_5_n_0 ),
-        .O(\VGA_R[3]_INST_0_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
-  LUT5 #(
-    .INIT(32'h0022C000)) 
-    \VGA_R[3]_INST_0_i_10 
-       (.I0(\VGA_R[3]_INST_0_i_21_n_0 ),
-        .I1(pixel_x[7]),
-        .I2(\VGA_R[3]_INST_0_i_22_n_0 ),
-        .I3(pixel_x[8]),
-        .I4(pixel_x[9]),
-        .O(\VGA_R[3]_INST_0_i_10_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    \VGA_R[3]_INST_0_i_11 
-       (.I0(pixel_x[8]),
-        .I1(pixel_x[9]),
-        .O(\VGA_R[3]_INST_0_i_11_n_0 ));
-  LUT5 #(
-    .INIT(32'h00005557)) 
-    \VGA_R[3]_INST_0_i_12 
-       (.I0(pixel_x[4]),
-        .I1(pixel_x[3]),
-        .I2(pixel_x[2]),
-        .I3(pixel_x[1]),
-        .I4(pixel_x[5]),
-        .O(\VGA_R[3]_INST_0_i_12_n_0 ));
-  LUT6 #(
-    .INIT(64'hFFFFFFFFFEFEFEEE)) 
-    \VGA_R[3]_INST_0_i_13 
-       (.I0(pixel_x[8]),
-        .I1(pixel_x[7]),
-        .I2(pixel_x[3]),
-        .I3(pixel_x[1]),
-        .I4(pixel_x[2]),
-        .I5(pixel_x[9]),
-        .O(\VGA_R[3]_INST_0_i_13_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
-  LUT3 #(
-    .INIT(8'hFE)) 
-    \VGA_R[3]_INST_0_i_14 
-       (.I0(pixel_x[4]),
-        .I1(pixel_x[6]),
-        .I2(pixel_x[5]),
-        .O(\VGA_R[3]_INST_0_i_14_n_0 ));
-  LUT6 #(
-    .INIT(64'h0000000000000001)) 
-    \VGA_R[3]_INST_0_i_15 
-       (.I0(pixel_y[5]),
-        .I1(pixel_y[4]),
-        .I2(pixel_y[7]),
-        .I3(pixel_y[6]),
-        .I4(pixel_y[3]),
-        .I5(pixel_y[2]),
-        .O(\VGA_R[3]_INST_0_i_15_n_0 ));
-  LUT6 #(
-    .INIT(64'hA888888800000000)) 
-    \VGA_R[3]_INST_0_i_16 
-       (.I0(pixel_x[6]),
-        .I1(pixel_x[5]),
-        .I2(pixel_x[3]),
-        .I3(pixel_x[4]),
-        .I4(pixel_x[2]),
-        .I5(pixel_x[7]),
-        .O(\VGA_R[3]_INST_0_i_16_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
-  LUT5 #(
-    .INIT(32'h00005557)) 
-    \VGA_R[3]_INST_0_i_17 
-       (.I0(pixel_x[5]),
-        .I1(pixel_x[4]),
-        .I2(pixel_x[3]),
-        .I3(pixel_x[2]),
-        .I4(pixel_x[6]),
-        .O(\VGA_R[3]_INST_0_i_17_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
-  LUT5 #(
-    .INIT(32'h00005777)) 
-    \VGA_R[3]_INST_0_i_18 
-       (.I0(pixel_y[4]),
-        .I1(pixel_y[3]),
-        .I2(pixel_y[2]),
-        .I3(pixel_y[1]),
-        .I4(pixel_y[5]),
-        .O(\VGA_R[3]_INST_0_i_18_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
-  LUT3 #(
-    .INIT(8'h80)) 
-    \VGA_R[3]_INST_0_i_19 
-       (.I0(pixel_y[6]),
-        .I1(pixel_y[8]),
-        .I2(pixel_y[7]),
-        .O(\VGA_R[3]_INST_0_i_19_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    \VGA_R[3]_INST_0_i_2 
-       (.I0(\VGA_R[3]_INST_0_i_6_n_0 ),
-        .I1(p_20_in),
-        .O(VGA_R121_out__0));
-  LUT6 #(
-    .INIT(64'hFFFFFFFFFEEEEEEE)) 
-    \VGA_R[3]_INST_0_i_20 
-       (.I0(pixel_y[6]),
-        .I1(pixel_y[5]),
-        .I2(pixel_y[1]),
-        .I3(pixel_y[3]),
-        .I4(pixel_y[2]),
-        .I5(pixel_y[7]),
-        .O(\VGA_R[3]_INST_0_i_20_n_0 ));
-  LUT6 #(
-    .INIT(64'h07FFFFFFFFFFFFFF)) 
-    \VGA_R[3]_INST_0_i_21 
-       (.I0(pixel_x[1]),
-        .I1(pixel_x[2]),
-        .I2(pixel_x[3]),
-        .I3(pixel_x[5]),
-        .I4(pixel_x[6]),
-        .I5(pixel_x[4]),
-        .O(\VGA_R[3]_INST_0_i_21_n_0 ));
-  LUT6 #(
-    .INIT(64'hFEEEEEEEAAAAAAAA)) 
-    \VGA_R[3]_INST_0_i_22 
-       (.I0(pixel_x[6]),
-        .I1(pixel_x[4]),
-        .I2(pixel_x[2]),
-        .I3(pixel_x[3]),
-        .I4(pixel_x[1]),
-        .I5(pixel_x[5]),
-        .O(\VGA_R[3]_INST_0_i_22_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
-  LUT4 #(
-    .INIT(16'hFFC8)) 
-    \VGA_R[3]_INST_0_i_3 
-       (.I0(\VGA_R[3]_INST_0_i_6_n_0 ),
-        .I1(p_20_in),
-        .I2(\VGA_R[3]_INST_0_i_8_n_0 ),
-        .I3(\VGA_R[3]_INST_0_i_1_n_0 ),
-        .O(\VGA_R[3]_INST_0_i_3_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000F0F0003050F)) 
-    \VGA_R[3]_INST_0_i_4 
-       (.I0(p_11_in),
-        .I1(\VGA_R[3]_INST_0_i_10_n_0 ),
-        .I2(\VGA_R[3]_INST_0_i_1_n_0 ),
-        .I3(\VGA_R[3]_INST_0_i_8_n_0 ),
-        .I4(p_20_in),
-        .I5(\VGA_R[3]_INST_0_i_6_n_0 ),
-        .O(\VGA_R[3]_INST_0_i_4_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
-  LUT4 #(
-    .INIT(16'h8000)) 
-    \VGA_R[3]_INST_0_i_5 
-       (.I0(pixel_y[3]),
-        .I1(pixel_y[2]),
-        .I2(pixel_y[5]),
-        .I3(pixel_y[4]),
-        .O(\VGA_R[3]_INST_0_i_5_n_0 ));
-  LUT6 #(
-    .INIT(64'h4555455545550000)) 
-    \VGA_R[3]_INST_0_i_6 
-       (.I0(\VGA_R[3]_INST_0_i_11_n_0 ),
-        .I1(\VGA_R[3]_INST_0_i_12_n_0 ),
-        .I2(pixel_x[7]),
-        .I3(pixel_x[6]),
-        .I4(\VGA_R[3]_INST_0_i_13_n_0 ),
-        .I5(\VGA_R[3]_INST_0_i_14_n_0 ),
-        .O(\VGA_R[3]_INST_0_i_6_n_0 ));
-  LUT6 #(
-    .INIT(64'h0000BBBB0000BBB8)) 
-    \VGA_R[3]_INST_0_i_7 
-       (.I0(\VGA_R[3]_INST_0_i_15_n_0 ),
-        .I1(pixel_y[8]),
-        .I2(pixel_y[7]),
-        .I3(\VGA_R[3]_INST_0_i_5_n_0 ),
-        .I4(pixel_y[9]),
-        .I5(pixel_y[6]),
-        .O(p_20_in));
-  LUT5 #(
-    .INIT(32'h30223322)) 
-    \VGA_R[3]_INST_0_i_8 
-       (.I0(\VGA_R[3]_INST_0_i_16_n_0 ),
-        .I1(pixel_x[9]),
-        .I2(\VGA_R[3]_INST_0_i_17_n_0 ),
-        .I3(pixel_x[8]),
-        .I4(pixel_x[7]),
-        .O(\VGA_R[3]_INST_0_i_8_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000B0B0B000)) 
-    \VGA_R[3]_INST_0_i_9 
-       (.I0(\VGA_R[3]_INST_0_i_18_n_0 ),
-        .I1(\VGA_R[3]_INST_0_i_19_n_0 ),
-        .I2(pixel_y[8]),
-        .I3(\VGA_R[3]_INST_0_i_20_n_0 ),
-        .I4(pixel_y[4]),
-        .I5(pixel_y[9]),
-        .O(p_11_in));
 endmodule
 
 (* ORIG_REF_NAME = "SinglePortROMFileInitGeneric" *) 
 module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
-   (VGA_G,
-    VGA_R,
-    VGA_B,
-    ven,
-    VGA_G_3_sp_1,
-    \VGA_G[3]_0 ,
-    VGA_B_3_sp_1,
-    \VGA_G[3]_1 ,
-    VGA_R121_out__0,
-    VGA_R_0_sp_1,
-    \VGA_R[0]_0 ,
-    \VGA_B[3]_0 ,
-    \VGA_B[3]_1 ,
-    clk,
-    header_en,
-    header_addr);
-  output [3:0]VGA_G;
-  output [3:0]VGA_R;
-  output [3:0]VGA_B;
-  input ven;
-  input VGA_G_3_sp_1;
-  input \VGA_G[3]_0 ;
-  input VGA_B_3_sp_1;
-  input \VGA_G[3]_1 ;
-  input VGA_R121_out__0;
-  input VGA_R_0_sp_1;
-  input \VGA_R[0]_0 ;
-  input \VGA_B[3]_0 ;
-  input \VGA_B[3]_1 ;
-  input clk;
-  input header_en;
+   (O_dout_reg_1_4_0,
+    O_dout_reg_1_11_0,
+    O_dout_reg_1_2_0,
+    O_dout_reg_1_3_0,
+    O_dout_reg_1_10_0,
+    O_dout_reg_1_9_0,
+    O_dout_reg_1_8_0,
+    O_dout_reg_1_7_0,
+    O_dout_reg_1_12_0,
+    O_dout_reg_1_13_0,
+    O_dout_reg_1_14_0,
+    O_dout_reg_1_15_0,
+    rst_n,
+    header_addr,
+    \VGA_B_reg[3] ,
+    p_16_in,
+    \VGA_B_reg[3]_0 ,
+    \VGA_B_reg[3]_1 ,
+    VGA_R118_in,
+    \VGA_G_reg[3] ,
+    \VGA_G_reg[3]_0 ,
+    \VGA_R_reg[0] ,
+    \VGA_R_reg[0]_0 ,
+    clk);
+  output O_dout_reg_1_4_0;
+  output O_dout_reg_1_11_0;
+  output O_dout_reg_1_2_0;
+  output O_dout_reg_1_3_0;
+  output O_dout_reg_1_10_0;
+  output O_dout_reg_1_9_0;
+  output O_dout_reg_1_8_0;
+  output O_dout_reg_1_7_0;
+  output O_dout_reg_1_12_0;
+  output O_dout_reg_1_13_0;
+  output O_dout_reg_1_14_0;
+  output O_dout_reg_1_15_0;
+  input rst_n;
   input [15:0]header_addr;
+  input \VGA_B_reg[3] ;
+  input p_16_in;
+  input \VGA_B_reg[3]_0 ;
+  input \VGA_B_reg[3]_1 ;
+  input VGA_R118_in;
+  input \VGA_G_reg[3] ;
+  input \VGA_G_reg[3]_0 ;
+  input \VGA_R_reg[0] ;
+  input \VGA_R_reg[0]_0 ;
+  input clk;
 
   wire O_dout_reg_0_10_n_0;
   wire O_dout_reg_0_11_n_0;
@@ -379,34 +110,58 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
   wire O_dout_reg_0_13_n_0;
   wire O_dout_reg_0_14_n_0;
   wire O_dout_reg_0_15_n_0;
+  wire O_dout_reg_0_2_i_10_n_0;
+  wire O_dout_reg_0_2_i_11_n_0;
+  wire O_dout_reg_0_2_i_12_n_0;
+  wire O_dout_reg_0_2_i_13_n_0;
+  wire O_dout_reg_0_2_i_14_n_0;
+  wire O_dout_reg_0_2_i_15_n_0;
+  wire O_dout_reg_0_2_i_16_n_0;
+  wire O_dout_reg_0_2_i_1_n_0;
+  wire O_dout_reg_0_2_i_2_n_0;
+  wire O_dout_reg_0_2_i_3_n_0;
+  wire O_dout_reg_0_2_i_4_n_0;
+  wire O_dout_reg_0_2_i_5_n_0;
+  wire O_dout_reg_0_2_i_6_n_0;
+  wire O_dout_reg_0_2_i_7_n_0;
+  wire O_dout_reg_0_2_i_8_n_0;
+  wire O_dout_reg_0_2_i_9_n_0;
   wire O_dout_reg_0_2_n_0;
   wire O_dout_reg_0_3_n_0;
   wire O_dout_reg_0_4_n_0;
   wire O_dout_reg_0_7_n_0;
   wire O_dout_reg_0_8_n_0;
   wire O_dout_reg_0_9_n_0;
+  wire O_dout_reg_1_10_0;
   wire O_dout_reg_1_10_n_35;
+  wire O_dout_reg_1_11_0;
+  wire O_dout_reg_1_12_0;
+  wire O_dout_reg_1_13_0;
+  wire O_dout_reg_1_14_0;
+  wire O_dout_reg_1_15_0;
+  wire O_dout_reg_1_2_0;
+  wire O_dout_reg_1_3_0;
+  wire O_dout_reg_1_4_0;
+  wire O_dout_reg_1_7_0;
   wire O_dout_reg_1_7_n_35;
+  wire O_dout_reg_1_8_0;
   wire O_dout_reg_1_8_n_35;
+  wire O_dout_reg_1_9_0;
   wire O_dout_reg_1_9_n_35;
-  wire [3:0]VGA_B;
-  wire \VGA_B[3]_0 ;
-  wire \VGA_B[3]_1 ;
-  wire VGA_B_3_sn_1;
-  wire [3:0]VGA_G;
-  wire \VGA_G[3]_0 ;
-  wire \VGA_G[3]_1 ;
-  wire VGA_G_3_sn_1;
-  wire [3:0]VGA_R;
-  wire VGA_R121_out__0;
-  wire \VGA_R[0]_0 ;
-  wire VGA_R_0_sn_1;
+  wire \VGA_B_reg[3] ;
+  wire \VGA_B_reg[3]_0 ;
+  wire \VGA_B_reg[3]_1 ;
+  wire \VGA_G_reg[3] ;
+  wire \VGA_G_reg[3]_0 ;
+  wire VGA_R118_in;
+  wire \VGA_R_reg[0] ;
+  wire \VGA_R_reg[0]_0 ;
   wire clk;
   wire [3:0]data0;
   wire [15:0]header_addr;
   wire [7:4]header_dout;
-  wire header_en;
-  wire ven;
+  wire p_16_in;
+  wire rst_n;
   wire NLW_O_dout_reg_0_10_CASCADEOUTB_UNCONNECTED;
   wire NLW_O_dout_reg_0_10_DBITERR_UNCONNECTED;
   wire NLW_O_dout_reg_0_10_INJECTDBITERR_UNCONNECTED;
@@ -708,9 +463,6 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
   wire [7:0]NLW_O_dout_reg_1_9_ECCPARITY_UNCONNECTED;
   wire [8:0]NLW_O_dout_reg_1_9_RDADDRECC_UNCONNECTED;
 
-  assign VGA_B_3_sn_1 = VGA_B_3_sp_1;
-  assign VGA_G_3_sn_1 = VGA_G_3_sp_1;
-  assign VGA_R_0_sn_1 = VGA_R_0_sp_1;
   (* \MEM.PORTA.DATA_BIT_LAYOUT  = "p0_d1" *) 
   (* METHODOLOGY_DRC_VIOS = "" *) 
   (* RTL_RAM_BITS = "1048576" *) 
@@ -889,7 +641,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_10
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -907,7 +659,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_10_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_10_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_10_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_10_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_10_INJECTSBITERR_UNCONNECTED),
@@ -1099,7 +851,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_11
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -1117,7 +869,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_11_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_11_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_11_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_11_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_11_INJECTSBITERR_UNCONNECTED),
@@ -1309,7 +1061,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_12
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -1327,7 +1079,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_12_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_12_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_12_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_12_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_12_INJECTSBITERR_UNCONNECTED),
@@ -1519,7 +1271,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_13
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -1537,7 +1289,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_13_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_13_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_13_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_13_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_13_INJECTSBITERR_UNCONNECTED),
@@ -1729,7 +1481,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_14
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -1747,7 +1499,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_14_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_14_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_14_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_14_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_14_INJECTSBITERR_UNCONNECTED),
@@ -1939,7 +1691,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_15
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -1957,7 +1709,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_15_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_15_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_15_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_15_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_15_INJECTSBITERR_UNCONNECTED),
@@ -2149,7 +1901,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_2
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -2167,7 +1919,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_2_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_2_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_2_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_2_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_2_INJECTSBITERR_UNCONNECTED),
@@ -2181,6 +1933,102 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .SBITERR(NLW_O_dout_reg_0_2_SBITERR_UNCONNECTED),
         .WEA({1'b0,1'b0,1'b0,1'b0}),
         .WEBWE({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_1
+       (.I0(rst_n),
+        .I1(header_addr[15]),
+        .O(O_dout_reg_0_2_i_1_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_10
+       (.I0(rst_n),
+        .I1(header_addr[6]),
+        .O(O_dout_reg_0_2_i_10_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_11
+       (.I0(rst_n),
+        .I1(header_addr[5]),
+        .O(O_dout_reg_0_2_i_11_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_12
+       (.I0(rst_n),
+        .I1(header_addr[4]),
+        .O(O_dout_reg_0_2_i_12_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_13
+       (.I0(rst_n),
+        .I1(header_addr[3]),
+        .O(O_dout_reg_0_2_i_13_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_14
+       (.I0(rst_n),
+        .I1(header_addr[2]),
+        .O(O_dout_reg_0_2_i_14_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_15
+       (.I0(rst_n),
+        .I1(header_addr[1]),
+        .O(O_dout_reg_0_2_i_15_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_16
+       (.I0(rst_n),
+        .I1(header_addr[0]),
+        .O(O_dout_reg_0_2_i_16_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_2
+       (.I0(rst_n),
+        .I1(header_addr[14]),
+        .O(O_dout_reg_0_2_i_2_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_3
+       (.I0(rst_n),
+        .I1(header_addr[13]),
+        .O(O_dout_reg_0_2_i_3_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_4
+       (.I0(rst_n),
+        .I1(header_addr[12]),
+        .O(O_dout_reg_0_2_i_4_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_5
+       (.I0(rst_n),
+        .I1(header_addr[11]),
+        .O(O_dout_reg_0_2_i_5_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_6
+       (.I0(rst_n),
+        .I1(header_addr[10]),
+        .O(O_dout_reg_0_2_i_6_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_7
+       (.I0(rst_n),
+        .I1(header_addr[9]),
+        .O(O_dout_reg_0_2_i_7_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_8
+       (.I0(rst_n),
+        .I1(header_addr[8]),
+        .O(O_dout_reg_0_2_i_8_n_0));
+  LUT2 #(
+    .INIT(4'h8)) 
+    O_dout_reg_0_2_i_9
+       (.I0(rst_n),
+        .I1(header_addr[7]),
+        .O(O_dout_reg_0_2_i_9_n_0));
   (* \MEM.PORTA.DATA_BIT_LAYOUT  = "p0_d1" *) 
   (* METHODOLOGY_DRC_VIOS = "" *) 
   (* RTL_RAM_BITS = "1048576" *) 
@@ -2359,7 +2207,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_3
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -2377,7 +2225,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_3_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_3_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_3_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_3_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_3_INJECTSBITERR_UNCONNECTED),
@@ -2569,7 +2417,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_4
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -2587,7 +2435,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_4_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_4_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_4_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_4_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_4_INJECTSBITERR_UNCONNECTED),
@@ -2779,7 +2627,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_7
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -2797,7 +2645,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_7_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_7_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_7_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_7_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_7_INJECTSBITERR_UNCONNECTED),
@@ -2989,7 +2837,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_8
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -3007,7 +2855,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_8_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_8_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_8_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_8_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_8_INJECTSBITERR_UNCONNECTED),
@@ -3199,7 +3047,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_0_9
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(1'b1),
         .CASCADEINB(1'b0),
@@ -3217,7 +3065,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_0_9_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_0_9_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_0_9_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_0_9_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_0_9_INJECTSBITERR_UNCONNECTED),
@@ -3409,7 +3257,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_10
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_10_n_0),
         .CASCADEINB(1'b0),
@@ -3427,7 +3275,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_10_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_10_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_10_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_10_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_10_INJECTSBITERR_UNCONNECTED),
@@ -3619,7 +3467,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_11
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_11_n_0),
         .CASCADEINB(1'b0),
@@ -3637,7 +3485,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_11_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_11_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_11_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_11_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_11_INJECTSBITERR_UNCONNECTED),
@@ -3829,7 +3677,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_12
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_12_n_0),
         .CASCADEINB(1'b0),
@@ -3847,7 +3695,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_12_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_12_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_12_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_12_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_12_INJECTSBITERR_UNCONNECTED),
@@ -4039,7 +3887,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_13
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_13_n_0),
         .CASCADEINB(1'b0),
@@ -4057,7 +3905,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_13_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_13_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_13_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_13_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_13_INJECTSBITERR_UNCONNECTED),
@@ -4249,7 +4097,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_14
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_14_n_0),
         .CASCADEINB(1'b0),
@@ -4267,7 +4115,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_14_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_14_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_14_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_14_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_14_INJECTSBITERR_UNCONNECTED),
@@ -4459,7 +4307,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_15
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_15_n_0),
         .CASCADEINB(1'b0),
@@ -4477,7 +4325,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_15_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_15_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_15_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_15_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_15_INJECTSBITERR_UNCONNECTED),
@@ -4669,7 +4517,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_2
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_2_n_0),
         .CASCADEINB(1'b0),
@@ -4687,7 +4535,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_2_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_2_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_2_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_2_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_2_INJECTSBITERR_UNCONNECTED),
@@ -4879,7 +4727,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_3
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_3_n_0),
         .CASCADEINB(1'b0),
@@ -4897,7 +4745,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_3_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_3_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_3_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_3_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_3_INJECTSBITERR_UNCONNECTED),
@@ -5089,7 +4937,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_4
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_4_n_0),
         .CASCADEINB(1'b0),
@@ -5107,7 +4955,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_4_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_4_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_4_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_4_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_4_INJECTSBITERR_UNCONNECTED),
@@ -5299,7 +5147,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_7
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_7_n_0),
         .CASCADEINB(1'b0),
@@ -5317,7 +5165,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_7_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_7_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_7_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_7_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_7_INJECTSBITERR_UNCONNECTED),
@@ -5509,7 +5357,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_8
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_8_n_0),
         .CASCADEINB(1'b0),
@@ -5527,7 +5375,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_8_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_8_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_8_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_8_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_8_INJECTSBITERR_UNCONNECTED),
@@ -5719,7 +5567,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
     .WRITE_WIDTH_A(1),
     .WRITE_WIDTH_B(0)) 
     O_dout_reg_1_9
-       (.ADDRARDADDR(header_addr),
+       (.ADDRARDADDR({O_dout_reg_0_2_i_1_n_0,O_dout_reg_0_2_i_2_n_0,O_dout_reg_0_2_i_3_n_0,O_dout_reg_0_2_i_4_n_0,O_dout_reg_0_2_i_5_n_0,O_dout_reg_0_2_i_6_n_0,O_dout_reg_0_2_i_7_n_0,O_dout_reg_0_2_i_8_n_0,O_dout_reg_0_2_i_9_n_0,O_dout_reg_0_2_i_10_n_0,O_dout_reg_0_2_i_11_n_0,O_dout_reg_0_2_i_12_n_0,O_dout_reg_0_2_i_13_n_0,O_dout_reg_0_2_i_14_n_0,O_dout_reg_0_2_i_15_n_0,O_dout_reg_0_2_i_16_n_0}),
         .ADDRBWRADDR({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
         .CASCADEINA(O_dout_reg_0_9_n_0),
         .CASCADEINB(1'b0),
@@ -5737,7 +5585,7 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .DOPADOP(NLW_O_dout_reg_1_9_DOPADOP_UNCONNECTED[3:0]),
         .DOPBDOP(NLW_O_dout_reg_1_9_DOPBDOP_UNCONNECTED[3:0]),
         .ECCPARITY(NLW_O_dout_reg_1_9_ECCPARITY_UNCONNECTED[7:0]),
-        .ENARDEN(header_en),
+        .ENARDEN(1'b1),
         .ENBWREN(1'b0),
         .INJECTDBITERR(NLW_O_dout_reg_1_9_INJECTDBITERR_UNCONNECTED),
         .INJECTSBITERR(NLW_O_dout_reg_1_9_INJECTSBITERR_UNCONNECTED),
@@ -5751,843 +5599,837 @@ module part_1_frame_composition_0_0_SinglePortROMFileInitGeneric
         .SBITERR(NLW_O_dout_reg_1_9_SBITERR_UNCONNECTED),
         .WEA({1'b0,1'b0,1'b0,1'b0}),
         .WEBWE({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}));
-  LUT5 #(
-    .INIT(32'h8A800000)) 
-    \VGA_B[0]_INST_0 
-       (.I0(ven),
-        .I1(header_dout[4]),
-        .I2(VGA_B_3_sn_1),
-        .I3(\VGA_B[3]_0 ),
-        .I4(\VGA_B[3]_1 ),
-        .O(VGA_B[0]));
-  LUT5 #(
-    .INIT(32'h8A800000)) 
-    \VGA_B[1]_INST_0 
-       (.I0(ven),
-        .I1(header_dout[5]),
-        .I2(VGA_B_3_sn_1),
-        .I3(\VGA_B[3]_0 ),
-        .I4(\VGA_B[3]_1 ),
-        .O(VGA_B[1]));
-  LUT5 #(
-    .INIT(32'h8A800000)) 
-    \VGA_B[2]_INST_0 
-       (.I0(ven),
-        .I1(header_dout[6]),
-        .I2(VGA_B_3_sn_1),
-        .I3(\VGA_B[3]_0 ),
-        .I4(\VGA_B[3]_1 ),
-        .O(VGA_B[2]));
-  LUT5 #(
-    .INIT(32'h8A800000)) 
-    \VGA_B[3]_INST_0 
-       (.I0(ven),
-        .I1(header_dout[7]),
-        .I2(VGA_B_3_sn_1),
-        .I3(\VGA_B[3]_0 ),
-        .I4(\VGA_B[3]_1 ),
-        .O(VGA_B[3]));
   LUT6 #(
-    .INIT(64'h8880008000000000)) 
-    \VGA_G[0]_INST_0 
-       (.I0(ven),
-        .I1(VGA_G_3_sn_1),
-        .I2(\VGA_G[3]_0 ),
-        .I3(VGA_B_3_sn_1),
-        .I4(O_dout_reg_1_7_n_35),
-        .I5(\VGA_G[3]_1 ),
-        .O(VGA_G[0]));
+    .INIT(64'hFF00370000003700)) 
+    \VGA_B[0]_i_1 
+       (.I0(\VGA_B_reg[3] ),
+        .I1(p_16_in),
+        .I2(\VGA_B_reg[3]_0 ),
+        .I3(\VGA_B_reg[3]_1 ),
+        .I4(VGA_R118_in),
+        .I5(header_dout[4]),
+        .O(O_dout_reg_1_11_0));
   LUT6 #(
-    .INIT(64'h8880008000000000)) 
-    \VGA_G[1]_INST_0 
-       (.I0(ven),
-        .I1(VGA_G_3_sn_1),
-        .I2(\VGA_G[3]_0 ),
-        .I3(VGA_B_3_sn_1),
-        .I4(O_dout_reg_1_8_n_35),
-        .I5(\VGA_G[3]_1 ),
-        .O(VGA_G[1]));
+    .INIT(64'hFF00370000003700)) 
+    \VGA_B[1]_i_1 
+       (.I0(\VGA_B_reg[3] ),
+        .I1(p_16_in),
+        .I2(\VGA_B_reg[3]_0 ),
+        .I3(\VGA_B_reg[3]_1 ),
+        .I4(VGA_R118_in),
+        .I5(header_dout[5]),
+        .O(O_dout_reg_1_2_0));
   LUT6 #(
-    .INIT(64'h8880008000000000)) 
-    \VGA_G[2]_INST_0 
-       (.I0(ven),
-        .I1(VGA_G_3_sn_1),
-        .I2(\VGA_G[3]_0 ),
-        .I3(VGA_B_3_sn_1),
-        .I4(O_dout_reg_1_9_n_35),
-        .I5(\VGA_G[3]_1 ),
-        .O(VGA_G[2]));
+    .INIT(64'hFF00370000003700)) 
+    \VGA_B[2]_i_1 
+       (.I0(\VGA_B_reg[3] ),
+        .I1(p_16_in),
+        .I2(\VGA_B_reg[3]_0 ),
+        .I3(\VGA_B_reg[3]_1 ),
+        .I4(VGA_R118_in),
+        .I5(header_dout[6]),
+        .O(O_dout_reg_1_3_0));
   LUT6 #(
-    .INIT(64'h8880008000000000)) 
-    \VGA_G[3]_INST_0 
-       (.I0(ven),
-        .I1(VGA_G_3_sn_1),
-        .I2(\VGA_G[3]_0 ),
-        .I3(VGA_B_3_sn_1),
-        .I4(O_dout_reg_1_10_n_35),
-        .I5(\VGA_G[3]_1 ),
-        .O(VGA_G[3]));
+    .INIT(64'hFF00370000003700)) 
+    \VGA_B[3]_i_1 
+       (.I0(\VGA_B_reg[3] ),
+        .I1(p_16_in),
+        .I2(\VGA_B_reg[3]_0 ),
+        .I3(\VGA_B_reg[3]_1 ),
+        .I4(VGA_R118_in),
+        .I5(header_dout[7]),
+        .O(O_dout_reg_1_4_0));
   LUT6 #(
-    .INIT(64'hAAAAAAAA8A800000)) 
-    \VGA_R[0]_INST_0 
-       (.I0(ven),
-        .I1(data0[0]),
-        .I2(VGA_B_3_sn_1),
-        .I3(VGA_R121_out__0),
-        .I4(VGA_R_0_sn_1),
-        .I5(\VGA_R[0]_0 ),
-        .O(VGA_R[0]));
+    .INIT(64'hF000707000000000)) 
+    \VGA_G[0]_i_1 
+       (.I0(p_16_in),
+        .I1(\VGA_B_reg[3] ),
+        .I2(\VGA_G_reg[3] ),
+        .I3(O_dout_reg_1_7_n_35),
+        .I4(VGA_R118_in),
+        .I5(\VGA_G_reg[3]_0 ),
+        .O(O_dout_reg_1_7_0));
   LUT6 #(
-    .INIT(64'hAAAAAAAA8A800000)) 
-    \VGA_R[1]_INST_0 
-       (.I0(ven),
-        .I1(data0[1]),
-        .I2(VGA_B_3_sn_1),
-        .I3(VGA_R121_out__0),
-        .I4(VGA_R_0_sn_1),
-        .I5(\VGA_R[0]_0 ),
-        .O(VGA_R[1]));
+    .INIT(64'hF000707000000000)) 
+    \VGA_G[1]_i_1 
+       (.I0(p_16_in),
+        .I1(\VGA_B_reg[3] ),
+        .I2(\VGA_G_reg[3] ),
+        .I3(O_dout_reg_1_8_n_35),
+        .I4(VGA_R118_in),
+        .I5(\VGA_G_reg[3]_0 ),
+        .O(O_dout_reg_1_8_0));
   LUT6 #(
-    .INIT(64'hAAAAAAAA8A800000)) 
-    \VGA_R[2]_INST_0 
-       (.I0(ven),
-        .I1(data0[2]),
-        .I2(VGA_B_3_sn_1),
-        .I3(VGA_R121_out__0),
-        .I4(VGA_R_0_sn_1),
-        .I5(\VGA_R[0]_0 ),
-        .O(VGA_R[2]));
+    .INIT(64'hF000707000000000)) 
+    \VGA_G[2]_i_1 
+       (.I0(p_16_in),
+        .I1(\VGA_B_reg[3] ),
+        .I2(\VGA_G_reg[3] ),
+        .I3(O_dout_reg_1_9_n_35),
+        .I4(VGA_R118_in),
+        .I5(\VGA_G_reg[3]_0 ),
+        .O(O_dout_reg_1_9_0));
   LUT6 #(
-    .INIT(64'hAAAAAAAA8A800000)) 
-    \VGA_R[3]_INST_0 
-       (.I0(ven),
-        .I1(data0[3]),
-        .I2(VGA_B_3_sn_1),
-        .I3(VGA_R121_out__0),
-        .I4(VGA_R_0_sn_1),
-        .I5(\VGA_R[0]_0 ),
-        .O(VGA_R[3]));
+    .INIT(64'hF000707000000000)) 
+    \VGA_G[3]_i_1 
+       (.I0(p_16_in),
+        .I1(\VGA_B_reg[3] ),
+        .I2(\VGA_G_reg[3] ),
+        .I3(O_dout_reg_1_10_n_35),
+        .I4(VGA_R118_in),
+        .I5(\VGA_G_reg[3]_0 ),
+        .O(O_dout_reg_1_10_0));
+  LUT6 #(
+    .INIT(64'hFFF0F8F0F0F0F8F0)) 
+    \VGA_R[0]_i_1 
+       (.I0(\VGA_B_reg[3] ),
+        .I1(p_16_in),
+        .I2(\VGA_R_reg[0] ),
+        .I3(\VGA_R_reg[0]_0 ),
+        .I4(VGA_R118_in),
+        .I5(data0[0]),
+        .O(O_dout_reg_1_12_0));
+  LUT6 #(
+    .INIT(64'hFFF0F8F0F0F0F8F0)) 
+    \VGA_R[1]_i_1 
+       (.I0(\VGA_B_reg[3] ),
+        .I1(p_16_in),
+        .I2(\VGA_R_reg[0] ),
+        .I3(\VGA_R_reg[0]_0 ),
+        .I4(VGA_R118_in),
+        .I5(data0[1]),
+        .O(O_dout_reg_1_13_0));
+  LUT6 #(
+    .INIT(64'hFFF0F8F0F0F0F8F0)) 
+    \VGA_R[2]_i_1 
+       (.I0(\VGA_B_reg[3] ),
+        .I1(p_16_in),
+        .I2(\VGA_R_reg[0] ),
+        .I3(\VGA_R_reg[0]_0 ),
+        .I4(VGA_R118_in),
+        .I5(data0[2]),
+        .O(O_dout_reg_1_14_0));
+  LUT6 #(
+    .INIT(64'hFFF0F8F0F0F0F8F0)) 
+    \VGA_R[3]_i_2 
+       (.I0(\VGA_B_reg[3] ),
+        .I1(p_16_in),
+        .I2(\VGA_R_reg[0] ),
+        .I3(\VGA_R_reg[0]_0 ),
+        .I4(VGA_R118_in),
+        .I5(data0[3]),
+        .O(O_dout_reg_1_15_0));
 endmodule
 
 (* ORIG_REF_NAME = "frame_composition" *) 
 module part_1_frame_composition_0_0_frame_composition
-   (VGA_G,
-    VGA_R,
+   (VGA_R,
+    VGA_G,
     VGA_B,
-    clk,
     ven,
-    VGA_G_3_sp_1,
-    \VGA_G[3]_0 ,
-    VGA_B_3_sp_1,
-    \VGA_G[3]_1 ,
-    VGA_R121_out__0,
-    VGA_R_0_sp_1,
-    \VGA_R[0]_0 ,
-    \VGA_B[3]_0 ,
-    \VGA_B[3]_1 ,
-    pixel_x,
+    rst_n,
+    clk,
     pixel_y,
-    rst_n);
-  output [3:0]VGA_G;
+    pixel_x);
   output [3:0]VGA_R;
+  output [3:0]VGA_G;
   output [3:0]VGA_B;
-  input clk;
   input ven;
-  input VGA_G_3_sp_1;
-  input \VGA_G[3]_0 ;
-  input VGA_B_3_sp_1;
-  input \VGA_G[3]_1 ;
-  input VGA_R121_out__0;
-  input VGA_R_0_sp_1;
-  input \VGA_R[0]_0 ;
-  input \VGA_B[3]_0 ;
-  input \VGA_B[3]_1 ;
-  input [9:0]pixel_x;
-  input [9:0]pixel_y;
   input rst_n;
+  input clk;
+  input [8:0]pixel_y;
+  input [8:0]pixel_x;
 
+  wire O_dout_reg_0_2_i_17_n_1;
+  wire O_dout_reg_0_2_i_17_n_2;
+  wire O_dout_reg_0_2_i_17_n_3;
+  wire O_dout_reg_0_2_i_18_n_0;
+  wire O_dout_reg_0_2_i_18_n_1;
+  wire O_dout_reg_0_2_i_18_n_2;
+  wire O_dout_reg_0_2_i_18_n_3;
+  wire O_dout_reg_0_2_i_19_n_0;
+  wire O_dout_reg_0_2_i_19_n_1;
+  wire O_dout_reg_0_2_i_19_n_2;
+  wire O_dout_reg_0_2_i_19_n_3;
+  wire O_dout_reg_0_2_i_20_n_0;
+  wire O_dout_reg_0_2_i_20_n_1;
+  wire O_dout_reg_0_2_i_20_n_2;
+  wire O_dout_reg_0_2_i_20_n_3;
+  wire O_dout_reg_0_2_i_21_n_0;
   wire [3:0]VGA_B;
-  wire \VGA_B[3]_0 ;
-  wire \VGA_B[3]_1 ;
-  wire VGA_B_3_sn_1;
+  wire \VGA_B[3]_i_2_n_0 ;
+  wire \VGA_B[3]_i_3_n_0 ;
+  wire \VGA_B[3]_i_4_n_0 ;
+  wire \VGA_B[3]_i_5_n_0 ;
   wire [3:0]VGA_G;
-  wire \VGA_G[3]_0 ;
-  wire \VGA_G[3]_1 ;
-  wire VGA_G_3_sn_1;
+  wire \VGA_G[3]_i_2_n_0 ;
+  wire \VGA_G[3]_i_3_n_0 ;
   wire [3:0]VGA_R;
-  wire VGA_R121_out__0;
-  wire \VGA_R[0]_0 ;
-  wire VGA_R_0_sn_1;
-  wire [17:0]addr_count;
-  wire addr_count0_carry__0_n_0;
-  wire addr_count0_carry__0_n_1;
-  wire addr_count0_carry__0_n_2;
-  wire addr_count0_carry__0_n_3;
-  wire addr_count0_carry__1_n_0;
-  wire addr_count0_carry__1_n_1;
-  wire addr_count0_carry__1_n_2;
-  wire addr_count0_carry__1_n_3;
-  wire addr_count0_carry__2_n_0;
-  wire addr_count0_carry__2_n_1;
-  wire addr_count0_carry__2_n_2;
-  wire addr_count0_carry__2_n_3;
-  wire addr_count0_carry_n_0;
-  wire addr_count0_carry_n_1;
-  wire addr_count0_carry_n_2;
-  wire addr_count0_carry_n_3;
-  wire addr_count12_out__16;
-  wire addr_count2;
-  wire addr_count2_carry_i_1_n_0;
-  wire addr_count2_carry_i_2_n_0;
-  wire addr_count2_carry_i_3_n_0;
-  wire addr_count2_carry_i_4_n_0;
-  wire addr_count2_carry_n_1;
-  wire addr_count2_carry_n_2;
-  wire addr_count2_carry_n_3;
+  wire VGA_R118_in;
+  wire \VGA_R[3]_i_10_n_0 ;
+  wire \VGA_R[3]_i_11_n_0 ;
+  wire \VGA_R[3]_i_12_n_0 ;
+  wire \VGA_R[3]_i_13_n_0 ;
+  wire \VGA_R[3]_i_15_n_0 ;
+  wire \VGA_R[3]_i_16_n_0 ;
+  wire \VGA_R[3]_i_17_n_0 ;
+  wire \VGA_R[3]_i_18_n_0 ;
+  wire \VGA_R[3]_i_19_n_0 ;
+  wire \VGA_R[3]_i_1_n_0 ;
+  wire \VGA_R[3]_i_20_n_0 ;
+  wire \VGA_R[3]_i_3_n_0 ;
+  wire \VGA_R[3]_i_5_n_0 ;
+  wire \VGA_R[3]_i_6_n_0 ;
+  wire \VGA_R[3]_i_8_n_0 ;
+  wire \VGA_R[3]_i_9_n_0 ;
+  wire addr_count1__0;
+  wire addr_count2__3;
   wire \addr_count[0]_i_1_n_0 ;
-  wire \addr_count[16]_i_1_n_0 ;
-  wire \addr_count[17]_i_10_n_0 ;
-  wire \addr_count[17]_i_11_n_0 ;
-  wire \addr_count[17]_i_1_n_0 ;
-  wire \addr_count[17]_i_2_n_0 ;
-  wire \addr_count[17]_i_3_n_0 ;
-  wire \addr_count[17]_i_5_n_0 ;
-  wire \addr_count[17]_i_6_n_0 ;
-  wire \addr_count[17]_i_7_n_0 ;
-  wire \addr_count[17]_i_8_n_0 ;
-  wire \addr_count[17]_i_9_n_0 ;
+  wire \addr_count[0]_i_5_n_0 ;
+  wire \addr_count[0]_i_6_n_0 ;
+  wire \addr_count[0]_i_7_n_0 ;
+  wire \addr_count[0]_i_8_n_0 ;
+  wire [15:0]addr_count_reg;
+  wire \addr_count_reg[0]_i_2_n_0 ;
+  wire \addr_count_reg[0]_i_2_n_1 ;
+  wire \addr_count_reg[0]_i_2_n_2 ;
+  wire \addr_count_reg[0]_i_2_n_3 ;
+  wire \addr_count_reg[0]_i_2_n_4 ;
+  wire \addr_count_reg[0]_i_2_n_5 ;
+  wire \addr_count_reg[0]_i_2_n_6 ;
+  wire \addr_count_reg[0]_i_2_n_7 ;
+  wire \addr_count_reg[12]_i_1_n_1 ;
+  wire \addr_count_reg[12]_i_1_n_2 ;
+  wire \addr_count_reg[12]_i_1_n_3 ;
+  wire \addr_count_reg[12]_i_1_n_4 ;
+  wire \addr_count_reg[12]_i_1_n_5 ;
+  wire \addr_count_reg[12]_i_1_n_6 ;
+  wire \addr_count_reg[12]_i_1_n_7 ;
+  wire \addr_count_reg[4]_i_1_n_0 ;
+  wire \addr_count_reg[4]_i_1_n_1 ;
+  wire \addr_count_reg[4]_i_1_n_2 ;
+  wire \addr_count_reg[4]_i_1_n_3 ;
+  wire \addr_count_reg[4]_i_1_n_4 ;
+  wire \addr_count_reg[4]_i_1_n_5 ;
+  wire \addr_count_reg[4]_i_1_n_6 ;
+  wire \addr_count_reg[4]_i_1_n_7 ;
+  wire \addr_count_reg[8]_i_1_n_0 ;
+  wire \addr_count_reg[8]_i_1_n_1 ;
+  wire \addr_count_reg[8]_i_1_n_2 ;
+  wire \addr_count_reg[8]_i_1_n_3 ;
+  wire \addr_count_reg[8]_i_1_n_4 ;
+  wire \addr_count_reg[8]_i_1_n_5 ;
+  wire \addr_count_reg[8]_i_1_n_6 ;
+  wire \addr_count_reg[8]_i_1_n_7 ;
   wire clk;
   wire [15:0]header_addr;
-  wire \header_addr[10]_i_1_n_0 ;
-  wire \header_addr[11]_i_1_n_0 ;
-  wire \header_addr[12]_i_1_n_0 ;
-  wire \header_addr[13]_i_1_n_0 ;
-  wire \header_addr[14]_i_1_n_0 ;
-  wire \header_addr[15]_i_1_n_0 ;
-  wire \header_addr[1]_i_1_n_0 ;
-  wire \header_addr[2]_i_1_n_0 ;
-  wire \header_addr[3]_i_1_n_0 ;
-  wire \header_addr[4]_i_1_n_0 ;
-  wire \header_addr[5]_i_1_n_0 ;
-  wire \header_addr[6]_i_1_n_0 ;
-  wire \header_addr[7]_i_1_n_0 ;
-  wire \header_addr[8]_i_1_n_0 ;
-  wire \header_addr[9]_i_1_n_0 ;
-  wire header_en;
-  wire header_en_i_1_n_0;
-  wire [17:1]p_1_in;
-  wire [9:0]pixel_temp;
-  wire \pixel_temp[9]_i_1_n_0 ;
-  wire [9:0]pixel_x;
-  wire [9:0]pixel_y;
+  wire img_rom_n_0;
+  wire img_rom_n_1;
+  wire img_rom_n_10;
+  wire img_rom_n_11;
+  wire img_rom_n_2;
+  wire img_rom_n_3;
+  wire img_rom_n_4;
+  wire img_rom_n_5;
+  wire img_rom_n_6;
+  wire img_rom_n_7;
+  wire img_rom_n_8;
+  wire img_rom_n_9;
+  wire p_16_in;
+  wire p_8_in;
+  wire [8:0]pixel_x;
+  wire [8:0]pixel_y;
   wire rst_n;
   wire ven;
-  wire [3:0]NLW_addr_count0_carry__3_CO_UNCONNECTED;
-  wire [3:1]NLW_addr_count0_carry__3_O_UNCONNECTED;
-  wire [3:0]NLW_addr_count2_carry_O_UNCONNECTED;
+  wire [3:3]NLW_O_dout_reg_0_2_i_17_CO_UNCONNECTED;
+  wire [3:3]\NLW_addr_count_reg[12]_i_1_CO_UNCONNECTED ;
 
-  assign VGA_B_3_sn_1 = VGA_B_3_sp_1;
-  assign VGA_G_3_sn_1 = VGA_G_3_sp_1;
-  assign VGA_R_0_sn_1 = VGA_R_0_sp_1;
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 addr_count0_carry
+  CARRY4 O_dout_reg_0_2_i_17
+       (.CI(O_dout_reg_0_2_i_18_n_0),
+        .CO({NLW_O_dout_reg_0_2_i_17_CO_UNCONNECTED[3],O_dout_reg_0_2_i_17_n_1,O_dout_reg_0_2_i_17_n_2,O_dout_reg_0_2_i_17_n_3}),
+        .CYINIT(1'b0),
+        .DI({1'b0,1'b0,1'b0,1'b0}),
+        .O(header_addr[15:12]),
+        .S(addr_count_reg[15:12]));
+  (* ADDER_THRESHOLD = "35" *) 
+  CARRY4 O_dout_reg_0_2_i_18
+       (.CI(O_dout_reg_0_2_i_19_n_0),
+        .CO({O_dout_reg_0_2_i_18_n_0,O_dout_reg_0_2_i_18_n_1,O_dout_reg_0_2_i_18_n_2,O_dout_reg_0_2_i_18_n_3}),
+        .CYINIT(1'b0),
+        .DI({1'b0,1'b0,1'b0,1'b0}),
+        .O(header_addr[11:8]),
+        .S(addr_count_reg[11:8]));
+  (* ADDER_THRESHOLD = "35" *) 
+  CARRY4 O_dout_reg_0_2_i_19
+       (.CI(O_dout_reg_0_2_i_20_n_0),
+        .CO({O_dout_reg_0_2_i_19_n_0,O_dout_reg_0_2_i_19_n_1,O_dout_reg_0_2_i_19_n_2,O_dout_reg_0_2_i_19_n_3}),
+        .CYINIT(1'b0),
+        .DI({1'b0,1'b0,1'b0,1'b0}),
+        .O(header_addr[7:4]),
+        .S(addr_count_reg[7:4]));
+  (* ADDER_THRESHOLD = "35" *) 
+  CARRY4 O_dout_reg_0_2_i_20
        (.CI(1'b0),
-        .CO({addr_count0_carry_n_0,addr_count0_carry_n_1,addr_count0_carry_n_2,addr_count0_carry_n_3}),
-        .CYINIT(addr_count[0]),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O(p_1_in[4:1]),
-        .S(header_addr[4:1]));
-  (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 addr_count0_carry__0
-       (.CI(addr_count0_carry_n_0),
-        .CO({addr_count0_carry__0_n_0,addr_count0_carry__0_n_1,addr_count0_carry__0_n_2,addr_count0_carry__0_n_3}),
+        .CO({O_dout_reg_0_2_i_20_n_0,O_dout_reg_0_2_i_20_n_1,O_dout_reg_0_2_i_20_n_2,O_dout_reg_0_2_i_20_n_3}),
         .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O(p_1_in[8:5]),
-        .S(header_addr[8:5]));
-  (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 addr_count0_carry__1
-       (.CI(addr_count0_carry__0_n_0),
-        .CO({addr_count0_carry__1_n_0,addr_count0_carry__1_n_1,addr_count0_carry__1_n_2,addr_count0_carry__1_n_3}),
-        .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O(p_1_in[12:9]),
-        .S(header_addr[12:9]));
-  (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 addr_count0_carry__2
-       (.CI(addr_count0_carry__1_n_0),
-        .CO({addr_count0_carry__2_n_0,addr_count0_carry__2_n_1,addr_count0_carry__2_n_2,addr_count0_carry__2_n_3}),
-        .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O(p_1_in[16:13]),
-        .S({addr_count[16],header_addr[15:13]}));
-  (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 addr_count0_carry__3
-       (.CI(addr_count0_carry__2_n_0),
-        .CO(NLW_addr_count0_carry__3_CO_UNCONNECTED[3:0]),
-        .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O({NLW_addr_count0_carry__3_O_UNCONNECTED[3:1],p_1_in[17]}),
-        .S({1'b0,1'b0,1'b0,addr_count[17]}));
-  CARRY4 addr_count2_carry
-       (.CI(1'b0),
-        .CO({addr_count2,addr_count2_carry_n_1,addr_count2_carry_n_2,addr_count2_carry_n_3}),
-        .CYINIT(1'b0),
-        .DI({1'b1,1'b1,1'b1,1'b1}),
-        .O(NLW_addr_count2_carry_O_UNCONNECTED[3:0]),
-        .S({addr_count2_carry_i_1_n_0,addr_count2_carry_i_2_n_0,addr_count2_carry_i_3_n_0,addr_count2_carry_i_4_n_0}));
-  LUT2 #(
-    .INIT(4'h9)) 
-    addr_count2_carry_i_1
-       (.I0(pixel_x[9]),
-        .I1(pixel_temp[9]),
-        .O(addr_count2_carry_i_1_n_0));
-  LUT6 #(
-    .INIT(64'h9009000000009009)) 
-    addr_count2_carry_i_2
-       (.I0(pixel_temp[6]),
+        .DI({1'b0,1'b0,1'b0,addr_count_reg[0]}),
+        .O(header_addr[3:0]),
+        .S({addr_count_reg[3:1],O_dout_reg_0_2_i_21_n_0}));
+  LUT4 #(
+    .INIT(16'h6AAA)) 
+    O_dout_reg_0_2_i_21
+       (.I0(addr_count_reg[0]),
+        .I1(VGA_R118_in),
+        .I2(ven),
+        .I3(addr_count1__0),
+        .O(O_dout_reg_0_2_i_21_n_0));
+  LUT5 #(
+    .INIT(32'h0B0B0F00)) 
+    \VGA_B[3]_i_2 
+       (.I0(\VGA_B[3]_i_4_n_0 ),
         .I1(pixel_x[6]),
         .I2(pixel_x[8]),
-        .I3(pixel_temp[8]),
+        .I3(\VGA_B[3]_i_5_n_0 ),
         .I4(pixel_x[7]),
-        .I5(pixel_temp[7]),
-        .O(addr_count2_carry_i_2_n_0));
-  LUT6 #(
-    .INIT(64'h9009000000009009)) 
-    addr_count2_carry_i_3
-       (.I0(pixel_temp[3]),
+        .O(\VGA_B[3]_i_2_n_0 ));
+  LUT5 #(
+    .INIT(32'hFFF7F7F7)) 
+    \VGA_B[3]_i_3 
+       (.I0(p_8_in),
+        .I1(\VGA_R[3]_i_3_n_0 ),
+        .I2(VGA_R118_in),
+        .I3(\VGA_R[3]_i_15_n_0 ),
+        .I4(p_16_in),
+        .O(\VGA_B[3]_i_3_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  LUT5 #(
+    .INIT(32'h00005557)) 
+    \VGA_B[3]_i_4 
+       (.I0(pixel_x[4]),
         .I1(pixel_x[3]),
-        .I2(pixel_x[5]),
-        .I3(pixel_temp[5]),
-        .I4(pixel_x[4]),
-        .I5(pixel_temp[4]),
-        .O(addr_count2_carry_i_3_n_0));
-  LUT6 #(
-    .INIT(64'h9009000000009009)) 
-    addr_count2_carry_i_4
-       (.I0(pixel_temp[0]),
-        .I1(pixel_x[0]),
         .I2(pixel_x[2]),
-        .I3(pixel_temp[2]),
-        .I4(pixel_x[1]),
-        .I5(pixel_temp[1]),
-        .O(addr_count2_carry_i_4_n_0));
-  LUT5 #(
-    .INIT(32'hBEEEAEEE)) 
-    \addr_count[0]_i_1 
-       (.I0(addr_count12_out__16),
-        .I1(addr_count[0]),
-        .I2(addr_count2),
-        .I3(ven),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .O(\addr_count[0]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \addr_count[16]_i_1 
-       (.I0(addr_count[16]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[16]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\addr_count[16]_i_1_n_0 ));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \addr_count[17]_i_1 
-       (.I0(rst_n),
-        .O(\addr_count[17]_i_1_n_0 ));
-  LUT4 #(
-    .INIT(16'hFFFE)) 
-    \addr_count[17]_i_10 
-       (.I0(pixel_y[2]),
-        .I1(pixel_y[3]),
-        .I2(pixel_y[0]),
-        .I3(pixel_y[1]),
-        .O(\addr_count[17]_i_10_n_0 ));
-  LUT4 #(
-    .INIT(16'hFFFE)) 
-    \addr_count[17]_i_11 
-       (.I0(pixel_x[2]),
-        .I1(pixel_x[3]),
-        .I2(pixel_x[0]),
         .I3(pixel_x[1]),
-        .O(\addr_count[17]_i_11_n_0 ));
+        .I4(pixel_x[5]),
+        .O(\VGA_B[3]_i_4_n_0 ));
   LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \addr_count[17]_i_2 
-       (.I0(addr_count[17]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[17]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\addr_count[17]_i_2_n_0 ));
-  LUT6 #(
-    .INIT(64'h15FFFFFFFFFFFFFF)) 
-    \addr_count[17]_i_3 
-       (.I0(\addr_count[17]_i_5_n_0 ),
-        .I1(\addr_count[17]_i_6_n_0 ),
-        .I2(addr_count[0]),
-        .I3(addr_count[16]),
-        .I4(addr_count[17]),
-        .I5(header_addr[15]),
-        .O(\addr_count[17]_i_3_n_0 ));
-  LUT6 #(
-    .INIT(64'h0000000000000001)) 
-    \addr_count[17]_i_4 
-       (.I0(\addr_count[17]_i_7_n_0 ),
-        .I1(pixel_y[8]),
-        .I2(pixel_y[9]),
-        .I3(\addr_count[17]_i_8_n_0 ),
-        .I4(pixel_x[8]),
-        .I5(pixel_x[9]),
-        .O(addr_count12_out__16));
-  LUT5 #(
-    .INIT(32'hFFFFFFFE)) 
-    \addr_count[17]_i_5 
-       (.I0(header_addr[10]),
-        .I1(header_addr[13]),
-        .I2(header_addr[14]),
-        .I3(header_addr[11]),
-        .I4(header_addr[12]),
-        .O(\addr_count[17]_i_5_n_0 ));
-  LUT6 #(
-    .INIT(64'h2000000000000000)) 
-    \addr_count[17]_i_6 
-       (.I0(header_addr[1]),
-        .I1(\addr_count[17]_i_9_n_0 ),
-        .I2(header_addr[3]),
-        .I3(header_addr[2]),
-        .I4(header_addr[5]),
-        .I5(header_addr[4]),
-        .O(\addr_count[17]_i_6_n_0 ));
-  LUT5 #(
-    .INIT(32'hFFFFFFFE)) 
-    \addr_count[17]_i_7 
-       (.I0(pixel_y[5]),
-        .I1(pixel_y[4]),
-        .I2(pixel_y[7]),
-        .I3(pixel_y[6]),
-        .I4(\addr_count[17]_i_10_n_0 ),
-        .O(\addr_count[17]_i_7_n_0 ));
-  LUT5 #(
-    .INIT(32'hFFFFFFFE)) 
-    \addr_count[17]_i_8 
+    .INIT(64'hA888888800000000)) 
+    \VGA_B[3]_i_5 
        (.I0(pixel_x[5]),
         .I1(pixel_x[4]),
-        .I2(pixel_x[7]),
-        .I3(pixel_x[6]),
-        .I4(\addr_count[17]_i_11_n_0 ),
-        .O(\addr_count[17]_i_8_n_0 ));
+        .I2(pixel_x[2]),
+        .I3(pixel_x[3]),
+        .I4(pixel_x[1]),
+        .I5(pixel_x[6]),
+        .O(\VGA_B[3]_i_5_n_0 ));
+  FDRE \VGA_B_reg[0] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_1),
+        .Q(VGA_B[0]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  FDRE \VGA_B_reg[1] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_2),
+        .Q(VGA_B[1]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  FDRE \VGA_B_reg[2] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_3),
+        .Q(VGA_B[2]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  FDRE \VGA_B_reg[3] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_0),
+        .Q(VGA_B[3]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT4 #(
+    .INIT(16'hEFFF)) 
+    \VGA_G[3]_i_2 
+       (.I0(VGA_R118_in),
+        .I1(\VGA_B[3]_i_2_n_0 ),
+        .I2(p_16_in),
+        .I3(\VGA_R[3]_i_15_n_0 ),
+        .O(\VGA_G[3]_i_2_n_0 ));
+  LUT5 #(
+    .INIT(32'hFFFDFFFF)) 
+    \VGA_G[3]_i_3 
+       (.I0(\VGA_R[3]_i_15_n_0 ),
+        .I1(\VGA_B[3]_i_2_n_0 ),
+        .I2(VGA_R118_in),
+        .I3(\VGA_R[3]_i_3_n_0 ),
+        .I4(p_8_in),
+        .O(\VGA_G[3]_i_3_n_0 ));
+  FDRE \VGA_G_reg[0] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_7),
+        .Q(VGA_G[0]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  FDRE \VGA_G_reg[1] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_6),
+        .Q(VGA_G[1]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  FDRE \VGA_G_reg[2] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_5),
+        .Q(VGA_G[2]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  FDRE \VGA_G_reg[3] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_4),
+        .Q(VGA_G[3]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  LUT2 #(
+    .INIT(4'h7)) 
+    \VGA_R[3]_i_1 
+       (.I0(ven),
+        .I1(rst_n),
+        .O(\VGA_R[3]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hFFFFFFFFFEFEFEEE)) 
+    \VGA_R[3]_i_10 
+       (.I0(pixel_x[7]),
+        .I1(pixel_x[6]),
+        .I2(pixel_x[2]),
+        .I3(pixel_x[0]),
+        .I4(pixel_x[1]),
+        .I5(pixel_x[8]),
+        .O(\VGA_R[3]_i_10_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  LUT3 #(
+    .INIT(8'hFE)) 
+    \VGA_R[3]_i_11 
+       (.I0(pixel_x[3]),
+        .I1(pixel_x[5]),
+        .I2(pixel_x[4]),
+        .O(\VGA_R[3]_i_11_n_0 ));
+  LUT6 #(
+    .INIT(64'h0000000000000001)) 
+    \VGA_R[3]_i_12 
+       (.I0(pixel_y[4]),
+        .I1(pixel_y[3]),
+        .I2(pixel_y[6]),
+        .I3(pixel_y[5]),
+        .I4(pixel_y[2]),
+        .I5(pixel_y[1]),
+        .O(\VGA_R[3]_i_12_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT4 #(
+    .INIT(16'h8000)) 
+    \VGA_R[3]_i_13 
+       (.I0(pixel_y[2]),
+        .I1(pixel_y[1]),
+        .I2(pixel_y[4]),
+        .I3(pixel_y[3]),
+        .O(\VGA_R[3]_i_13_n_0 ));
+  LUT6 #(
+    .INIT(64'h00000000B0B0B000)) 
+    \VGA_R[3]_i_14 
+       (.I0(\VGA_R[3]_i_16_n_0 ),
+        .I1(\VGA_R[3]_i_17_n_0 ),
+        .I2(pixel_y[7]),
+        .I3(\VGA_R[3]_i_18_n_0 ),
+        .I4(pixel_y[3]),
+        .I5(pixel_y[8]),
+        .O(p_8_in));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT5 #(
+    .INIT(32'h0022C000)) 
+    \VGA_R[3]_i_15 
+       (.I0(\VGA_R[3]_i_19_n_0 ),
+        .I1(pixel_x[6]),
+        .I2(\VGA_R[3]_i_20_n_0 ),
+        .I3(pixel_x[7]),
+        .I4(pixel_x[8]),
+        .O(\VGA_R[3]_i_15_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT5 #(
+    .INIT(32'h00005777)) 
+    \VGA_R[3]_i_16 
+       (.I0(pixel_y[3]),
+        .I1(pixel_y[2]),
+        .I2(pixel_y[1]),
+        .I3(pixel_y[0]),
+        .I4(pixel_y[4]),
+        .O(\VGA_R[3]_i_16_n_0 ));
+  LUT3 #(
+    .INIT(8'h80)) 
+    \VGA_R[3]_i_17 
+       (.I0(pixel_y[5]),
+        .I1(pixel_y[7]),
+        .I2(pixel_y[6]),
+        .O(\VGA_R[3]_i_17_n_0 ));
+  LUT6 #(
+    .INIT(64'hFFFFFFFFFEEEEEEE)) 
+    \VGA_R[3]_i_18 
+       (.I0(pixel_y[5]),
+        .I1(pixel_y[4]),
+        .I2(pixel_y[0]),
+        .I3(pixel_y[2]),
+        .I4(pixel_y[1]),
+        .I5(pixel_y[6]),
+        .O(\VGA_R[3]_i_18_n_0 ));
+  LUT6 #(
+    .INIT(64'h07FFFFFFFFFFFFFF)) 
+    \VGA_R[3]_i_19 
+       (.I0(pixel_x[0]),
+        .I1(pixel_x[1]),
+        .I2(pixel_x[2]),
+        .I3(pixel_x[4]),
+        .I4(pixel_x[5]),
+        .I5(pixel_x[3]),
+        .O(\VGA_R[3]_i_19_n_0 ));
+  LUT6 #(
+    .INIT(64'hFEEEEEEEAAAAAAAA)) 
+    \VGA_R[3]_i_20 
+       (.I0(pixel_x[5]),
+        .I1(pixel_x[3]),
+        .I2(pixel_x[1]),
+        .I3(pixel_x[2]),
+        .I4(pixel_x[0]),
+        .I5(pixel_x[4]),
+        .O(\VGA_R[3]_i_20_n_0 ));
+  LUT6 #(
+    .INIT(64'h4555455545550000)) 
+    \VGA_R[3]_i_3 
+       (.I0(\VGA_R[3]_i_8_n_0 ),
+        .I1(\VGA_R[3]_i_9_n_0 ),
+        .I2(pixel_x[6]),
+        .I3(pixel_x[5]),
+        .I4(\VGA_R[3]_i_10_n_0 ),
+        .I5(\VGA_R[3]_i_11_n_0 ),
+        .O(\VGA_R[3]_i_3_n_0 ));
+  LUT6 #(
+    .INIT(64'h0000BBBB0000BBB8)) 
+    \VGA_R[3]_i_4 
+       (.I0(\VGA_R[3]_i_12_n_0 ),
+        .I1(pixel_y[7]),
+        .I2(pixel_y[6]),
+        .I3(\VGA_R[3]_i_13_n_0 ),
+        .I4(pixel_y[8]),
+        .I5(pixel_y[5]),
+        .O(p_16_in));
+  LUT6 #(
+    .INIT(64'h00000F0F0003050F)) 
+    \VGA_R[3]_i_5 
+       (.I0(p_8_in),
+        .I1(\VGA_R[3]_i_15_n_0 ),
+        .I2(VGA_R118_in),
+        .I3(\VGA_B[3]_i_2_n_0 ),
+        .I4(p_16_in),
+        .I5(\VGA_R[3]_i_3_n_0 ),
+        .O(\VGA_R[3]_i_5_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT4 #(
+    .INIT(16'hFFC8)) 
+    \VGA_R[3]_i_6 
+       (.I0(\VGA_R[3]_i_3_n_0 ),
+        .I1(p_16_in),
+        .I2(\VGA_B[3]_i_2_n_0 ),
+        .I3(VGA_R118_in),
+        .O(\VGA_R[3]_i_6_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT5 #(
+    .INIT(32'h00000001)) 
+    \VGA_R[3]_i_7 
+       (.I0(pixel_y[7]),
+        .I1(pixel_y[8]),
+        .I2(pixel_y[5]),
+        .I3(pixel_y[6]),
+        .I4(\VGA_R[3]_i_13_n_0 ),
+        .O(VGA_R118_in));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \VGA_R[3]_i_8 
+       (.I0(pixel_x[7]),
+        .I1(pixel_x[8]),
+        .O(\VGA_R[3]_i_8_n_0 ));
+  LUT5 #(
+    .INIT(32'h00005557)) 
+    \VGA_R[3]_i_9 
+       (.I0(pixel_x[3]),
+        .I1(pixel_x[2]),
+        .I2(pixel_x[1]),
+        .I3(pixel_x[0]),
+        .I4(pixel_x[4]),
+        .O(\VGA_R[3]_i_9_n_0 ));
+  FDRE \VGA_R_reg[0] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_8),
+        .Q(VGA_R[0]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  FDRE \VGA_R_reg[1] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_9),
+        .Q(VGA_R[1]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  FDRE \VGA_R_reg[2] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_10),
+        .Q(VGA_R[2]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  FDRE \VGA_R_reg[3] 
+       (.C(clk),
+        .CE(1'b1),
+        .D(img_rom_n_11),
+        .Q(VGA_R[3]),
+        .R(\VGA_R[3]_i_1_n_0 ));
+  LUT4 #(
+    .INIT(16'hDFDD)) 
+    \addr_count[0]_i_1 
+       (.I0(rst_n),
+        .I1(addr_count2__3),
+        .I2(addr_count1__0),
+        .I3(ven),
+        .O(\addr_count[0]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT5 #(
+    .INIT(32'hFFFFFFFE)) 
+    \addr_count[0]_i_3 
+       (.I0(pixel_y[5]),
+        .I1(pixel_y[8]),
+        .I2(\VGA_R[3]_i_13_n_0 ),
+        .I3(pixel_y[6]),
+        .I4(pixel_y[7]),
+        .O(addr_count2__3));
+  LUT5 #(
+    .INIT(32'h1011FFFF)) 
+    \addr_count[0]_i_4 
+       (.I0(addr_count_reg[13]),
+        .I1(addr_count_reg[14]),
+        .I2(\addr_count[0]_i_6_n_0 ),
+        .I3(addr_count_reg[12]),
+        .I4(addr_count_reg[15]),
+        .O(addr_count1__0));
+  LUT1 #(
+    .INIT(2'h1)) 
+    \addr_count[0]_i_5 
+       (.I0(addr_count_reg[0]),
+        .O(\addr_count[0]_i_5_n_0 ));
+  LUT6 #(
+    .INIT(64'h000000005555FFF7)) 
+    \addr_count[0]_i_6 
+       (.I0(addr_count_reg[10]),
+        .I1(addr_count_reg[0]),
+        .I2(\addr_count[0]_i_7_n_0 ),
+        .I3(\addr_count[0]_i_8_n_0 ),
+        .I4(addr_count_reg[9]),
+        .I5(addr_count_reg[11]),
+        .O(\addr_count[0]_i_6_n_0 ));
   LUT4 #(
     .INIT(16'h7FFF)) 
-    \addr_count[17]_i_9 
-       (.I0(header_addr[7]),
-        .I1(header_addr[6]),
-        .I2(header_addr[9]),
-        .I3(header_addr[8]),
-        .O(\addr_count[17]_i_9_n_0 ));
-  FDSE #(
+    \addr_count[0]_i_7 
+       (.I0(addr_count_reg[2]),
+        .I1(addr_count_reg[1]),
+        .I2(addr_count_reg[4]),
+        .I3(addr_count_reg[3]),
+        .O(\addr_count[0]_i_7_n_0 ));
+  LUT4 #(
+    .INIT(16'h7FFF)) 
+    \addr_count[0]_i_8 
+       (.I0(addr_count_reg[6]),
+        .I1(addr_count_reg[5]),
+        .I2(addr_count_reg[8]),
+        .I3(addr_count_reg[7]),
+        .O(\addr_count[0]_i_8_n_0 ));
+  FDRE #(
     .INIT(1'b0)) 
     \addr_count_reg[0] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\addr_count[0]_i_1_n_0 ),
-        .Q(addr_count[0]),
-        .S(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[0]_i_2_n_7 ),
+        .Q(addr_count_reg[0]),
+        .R(\addr_count[0]_i_1_n_0 ));
+  (* ADDER_THRESHOLD = "11" *) 
+  CARRY4 \addr_count_reg[0]_i_2 
+       (.CI(1'b0),
+        .CO({\addr_count_reg[0]_i_2_n_0 ,\addr_count_reg[0]_i_2_n_1 ,\addr_count_reg[0]_i_2_n_2 ,\addr_count_reg[0]_i_2_n_3 }),
+        .CYINIT(1'b0),
+        .DI({1'b0,1'b0,1'b0,1'b1}),
+        .O({\addr_count_reg[0]_i_2_n_4 ,\addr_count_reg[0]_i_2_n_5 ,\addr_count_reg[0]_i_2_n_6 ,\addr_count_reg[0]_i_2_n_7 }),
+        .S({addr_count_reg[3:1],\addr_count[0]_i_5_n_0 }));
   FDRE #(
     .INIT(1'b0)) 
-    \addr_count_reg[16] 
+    \addr_count_reg[10] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\addr_count[16]_i_1_n_0 ),
-        .Q(addr_count[16]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[8]_i_1_n_5 ),
+        .Q(addr_count_reg[10]),
+        .R(\addr_count[0]_i_1_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
-    \addr_count_reg[17] 
+    \addr_count_reg[11] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\addr_count[17]_i_2_n_0 ),
-        .Q(addr_count[17]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[10]_i_1 
-       (.I0(header_addr[10]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[10]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[10]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[11]_i_1 
-       (.I0(header_addr[11]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[11]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[11]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[12]_i_1 
-       (.I0(header_addr[12]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[12]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[12]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[13]_i_1 
-       (.I0(header_addr[13]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[13]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[13]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[14]_i_1 
-       (.I0(header_addr[14]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[14]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[14]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[15]_i_1 
-       (.I0(header_addr[15]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[15]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[15]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[1]_i_1 
-       (.I0(header_addr[1]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[1]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[1]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[2]_i_1 
-       (.I0(header_addr[2]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[2]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[2]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[3]_i_1 
-       (.I0(header_addr[3]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[3]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[3]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[4]_i_1 
-       (.I0(header_addr[4]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[4]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[4]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[5]_i_1 
-       (.I0(header_addr[5]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[5]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[5]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[6]_i_1 
-       (.I0(header_addr[6]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[6]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[6]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[7]_i_1 
-       (.I0(header_addr[7]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[7]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[7]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[8]_i_1 
-       (.I0(header_addr[8]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[8]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[8]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h00000000EA2A2A2A)) 
-    \header_addr[9]_i_1 
-       (.I0(header_addr[9]),
-        .I1(addr_count2),
-        .I2(ven),
-        .I3(p_1_in[9]),
-        .I4(\addr_count[17]_i_3_n_0 ),
-        .I5(addr_count12_out__16),
-        .O(\header_addr[9]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[8]_i_1_n_4 ),
+        .Q(addr_count_reg[11]),
+        .R(\addr_count[0]_i_1_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[0] 
+    \addr_count_reg[12] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\addr_count[0]_i_1_n_0 ),
-        .Q(header_addr[0]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[12]_i_1_n_7 ),
+        .Q(addr_count_reg[12]),
+        .R(\addr_count[0]_i_1_n_0 ));
+  (* ADDER_THRESHOLD = "11" *) 
+  CARRY4 \addr_count_reg[12]_i_1 
+       (.CI(\addr_count_reg[8]_i_1_n_0 ),
+        .CO({\NLW_addr_count_reg[12]_i_1_CO_UNCONNECTED [3],\addr_count_reg[12]_i_1_n_1 ,\addr_count_reg[12]_i_1_n_2 ,\addr_count_reg[12]_i_1_n_3 }),
+        .CYINIT(1'b0),
+        .DI({1'b0,1'b0,1'b0,1'b0}),
+        .O({\addr_count_reg[12]_i_1_n_4 ,\addr_count_reg[12]_i_1_n_5 ,\addr_count_reg[12]_i_1_n_6 ,\addr_count_reg[12]_i_1_n_7 }),
+        .S(addr_count_reg[15:12]));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[10] 
+    \addr_count_reg[13] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[10]_i_1_n_0 ),
-        .Q(header_addr[10]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[12]_i_1_n_6 ),
+        .Q(addr_count_reg[13]),
+        .R(\addr_count[0]_i_1_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[11] 
+    \addr_count_reg[14] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[11]_i_1_n_0 ),
-        .Q(header_addr[11]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[12]_i_1_n_5 ),
+        .Q(addr_count_reg[14]),
+        .R(\addr_count[0]_i_1_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[12] 
+    \addr_count_reg[15] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[12]_i_1_n_0 ),
-        .Q(header_addr[12]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[12]_i_1_n_4 ),
+        .Q(addr_count_reg[15]),
+        .R(\addr_count[0]_i_1_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[13] 
+    \addr_count_reg[1] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[13]_i_1_n_0 ),
-        .Q(header_addr[13]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[0]_i_2_n_6 ),
+        .Q(addr_count_reg[1]),
+        .R(\addr_count[0]_i_1_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[14] 
+    \addr_count_reg[2] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[14]_i_1_n_0 ),
-        .Q(header_addr[14]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[0]_i_2_n_5 ),
+        .Q(addr_count_reg[2]),
+        .R(\addr_count[0]_i_1_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[15] 
+    \addr_count_reg[3] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[15]_i_1_n_0 ),
-        .Q(header_addr[15]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[0]_i_2_n_4 ),
+        .Q(addr_count_reg[3]),
+        .R(\addr_count[0]_i_1_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[1] 
+    \addr_count_reg[4] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[1]_i_1_n_0 ),
-        .Q(header_addr[1]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[4]_i_1_n_7 ),
+        .Q(addr_count_reg[4]),
+        .R(\addr_count[0]_i_1_n_0 ));
+  (* ADDER_THRESHOLD = "11" *) 
+  CARRY4 \addr_count_reg[4]_i_1 
+       (.CI(\addr_count_reg[0]_i_2_n_0 ),
+        .CO({\addr_count_reg[4]_i_1_n_0 ,\addr_count_reg[4]_i_1_n_1 ,\addr_count_reg[4]_i_1_n_2 ,\addr_count_reg[4]_i_1_n_3 }),
+        .CYINIT(1'b0),
+        .DI({1'b0,1'b0,1'b0,1'b0}),
+        .O({\addr_count_reg[4]_i_1_n_4 ,\addr_count_reg[4]_i_1_n_5 ,\addr_count_reg[4]_i_1_n_6 ,\addr_count_reg[4]_i_1_n_7 }),
+        .S(addr_count_reg[7:4]));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[2] 
+    \addr_count_reg[5] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[2]_i_1_n_0 ),
-        .Q(header_addr[2]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[4]_i_1_n_6 ),
+        .Q(addr_count_reg[5]),
+        .R(\addr_count[0]_i_1_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[3] 
+    \addr_count_reg[6] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[3]_i_1_n_0 ),
-        .Q(header_addr[3]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[4]_i_1_n_5 ),
+        .Q(addr_count_reg[6]),
+        .R(\addr_count[0]_i_1_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[4] 
+    \addr_count_reg[7] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[4]_i_1_n_0 ),
-        .Q(header_addr[4]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[4]_i_1_n_4 ),
+        .Q(addr_count_reg[7]),
+        .R(\addr_count[0]_i_1_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[5] 
+    \addr_count_reg[8] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[5]_i_1_n_0 ),
-        .Q(header_addr[5]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .CE(ven),
+        .D(\addr_count_reg[8]_i_1_n_7 ),
+        .Q(addr_count_reg[8]),
+        .R(\addr_count[0]_i_1_n_0 ));
+  (* ADDER_THRESHOLD = "11" *) 
+  CARRY4 \addr_count_reg[8]_i_1 
+       (.CI(\addr_count_reg[4]_i_1_n_0 ),
+        .CO({\addr_count_reg[8]_i_1_n_0 ,\addr_count_reg[8]_i_1_n_1 ,\addr_count_reg[8]_i_1_n_2 ,\addr_count_reg[8]_i_1_n_3 }),
+        .CYINIT(1'b0),
+        .DI({1'b0,1'b0,1'b0,1'b0}),
+        .O({\addr_count_reg[8]_i_1_n_4 ,\addr_count_reg[8]_i_1_n_5 ,\addr_count_reg[8]_i_1_n_6 ,\addr_count_reg[8]_i_1_n_7 }),
+        .S(addr_count_reg[11:8]));
   FDRE #(
     .INIT(1'b0)) 
-    \header_addr_reg[6] 
+    \addr_count_reg[9] 
        (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[6]_i_1_n_0 ),
-        .Q(header_addr[6]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE #(
-    .INIT(1'b0)) 
-    \header_addr_reg[7] 
-       (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[7]_i_1_n_0 ),
-        .Q(header_addr[7]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE #(
-    .INIT(1'b0)) 
-    \header_addr_reg[8] 
-       (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[8]_i_1_n_0 ),
-        .Q(header_addr[8]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE #(
-    .INIT(1'b0)) 
-    \header_addr_reg[9] 
-       (.C(clk),
-        .CE(1'b1),
-        .D(\header_addr[9]_i_1_n_0 ),
-        .Q(header_addr[9]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  LUT3 #(
-    .INIT(8'hB8)) 
-    header_en_i_1
-       (.I0(ven),
-        .I1(rst_n),
-        .I2(header_en),
-        .O(header_en_i_1_n_0));
-  FDRE #(
-    .INIT(1'b1)) 
-    header_en_reg
-       (.C(clk),
-        .CE(1'b1),
-        .D(header_en_i_1_n_0),
-        .Q(header_en),
-        .R(1'b0));
+        .CE(ven),
+        .D(\addr_count_reg[8]_i_1_n_6 ),
+        .Q(addr_count_reg[9]),
+        .R(\addr_count[0]_i_1_n_0 ));
   part_1_frame_composition_0_0_SinglePortROMFileInitGeneric img_rom
-       (.VGA_B(VGA_B),
-        .\VGA_B[3]_0 (\VGA_B[3]_0 ),
-        .\VGA_B[3]_1 (\VGA_B[3]_1 ),
-        .VGA_B_3_sp_1(VGA_B_3_sn_1),
-        .VGA_G(VGA_G),
-        .\VGA_G[3]_0 (\VGA_G[3]_0 ),
-        .\VGA_G[3]_1 (\VGA_G[3]_1 ),
-        .VGA_G_3_sp_1(VGA_G_3_sn_1),
-        .VGA_R(VGA_R),
-        .VGA_R121_out__0(VGA_R121_out__0),
-        .\VGA_R[0]_0 (\VGA_R[0]_0 ),
-        .VGA_R_0_sp_1(VGA_R_0_sn_1),
+       (.O_dout_reg_1_10_0(img_rom_n_4),
+        .O_dout_reg_1_11_0(img_rom_n_1),
+        .O_dout_reg_1_12_0(img_rom_n_8),
+        .O_dout_reg_1_13_0(img_rom_n_9),
+        .O_dout_reg_1_14_0(img_rom_n_10),
+        .O_dout_reg_1_15_0(img_rom_n_11),
+        .O_dout_reg_1_2_0(img_rom_n_2),
+        .O_dout_reg_1_3_0(img_rom_n_3),
+        .O_dout_reg_1_4_0(img_rom_n_0),
+        .O_dout_reg_1_7_0(img_rom_n_7),
+        .O_dout_reg_1_8_0(img_rom_n_6),
+        .O_dout_reg_1_9_0(img_rom_n_5),
+        .\VGA_B_reg[3] (\VGA_R[3]_i_3_n_0 ),
+        .\VGA_B_reg[3]_0 (\VGA_B[3]_i_2_n_0 ),
+        .\VGA_B_reg[3]_1 (\VGA_B[3]_i_3_n_0 ),
+        .\VGA_G_reg[3] (\VGA_G[3]_i_2_n_0 ),
+        .\VGA_G_reg[3]_0 (\VGA_G[3]_i_3_n_0 ),
+        .VGA_R118_in(VGA_R118_in),
+        .\VGA_R_reg[0] (\VGA_R[3]_i_5_n_0 ),
+        .\VGA_R_reg[0]_0 (\VGA_R[3]_i_6_n_0 ),
         .clk(clk),
         .header_addr(header_addr),
-        .header_en(header_en),
-        .ven(ven));
-  LUT3 #(
-    .INIT(8'hEA)) 
-    \pixel_temp[9]_i_1 
-       (.I0(addr_count12_out__16),
-        .I1(addr_count2),
-        .I2(ven),
-        .O(\pixel_temp[9]_i_1_n_0 ));
-  FDRE \pixel_temp_reg[0] 
-       (.C(clk),
-        .CE(\pixel_temp[9]_i_1_n_0 ),
-        .D(pixel_x[0]),
-        .Q(pixel_temp[0]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE \pixel_temp_reg[1] 
-       (.C(clk),
-        .CE(\pixel_temp[9]_i_1_n_0 ),
-        .D(pixel_x[1]),
-        .Q(pixel_temp[1]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE \pixel_temp_reg[2] 
-       (.C(clk),
-        .CE(\pixel_temp[9]_i_1_n_0 ),
-        .D(pixel_x[2]),
-        .Q(pixel_temp[2]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE \pixel_temp_reg[3] 
-       (.C(clk),
-        .CE(\pixel_temp[9]_i_1_n_0 ),
-        .D(pixel_x[3]),
-        .Q(pixel_temp[3]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE \pixel_temp_reg[4] 
-       (.C(clk),
-        .CE(\pixel_temp[9]_i_1_n_0 ),
-        .D(pixel_x[4]),
-        .Q(pixel_temp[4]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE \pixel_temp_reg[5] 
-       (.C(clk),
-        .CE(\pixel_temp[9]_i_1_n_0 ),
-        .D(pixel_x[5]),
-        .Q(pixel_temp[5]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE \pixel_temp_reg[6] 
-       (.C(clk),
-        .CE(\pixel_temp[9]_i_1_n_0 ),
-        .D(pixel_x[6]),
-        .Q(pixel_temp[6]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE \pixel_temp_reg[7] 
-       (.C(clk),
-        .CE(\pixel_temp[9]_i_1_n_0 ),
-        .D(pixel_x[7]),
-        .Q(pixel_temp[7]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE \pixel_temp_reg[8] 
-       (.C(clk),
-        .CE(\pixel_temp[9]_i_1_n_0 ),
-        .D(pixel_x[8]),
-        .Q(pixel_temp[8]),
-        .R(\addr_count[17]_i_1_n_0 ));
-  FDRE \pixel_temp_reg[9] 
-       (.C(clk),
-        .CE(\pixel_temp[9]_i_1_n_0 ),
-        .D(pixel_x[9]),
-        .Q(pixel_temp[9]),
-        .R(\addr_count[17]_i_1_n_0 ));
+        .p_16_in(p_16_in),
+        .rst_n(rst_n));
 endmodule
 `ifndef GLBL
 `define GLBL

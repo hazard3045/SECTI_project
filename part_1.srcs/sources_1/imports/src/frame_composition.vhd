@@ -50,7 +50,8 @@ architecture Behavioral of frame_composition is
     
     -- temp signal to detect changes in pixel displayed
     signal pixel_temp : std_logic_vector(9 downto 0);
-    constant size_header : integer := nb_col*nb_col;
+    constant size_header : integer := nb_lines * 60; -- 640 * 60 = 38400
+    signal addr_count    : unsigned(15 downto 0) := (others => '0');
 
     -- Header memory interface
     signal header_en   : std_logic := '1';
@@ -58,6 +59,10 @@ architecture Behavioral of frame_composition is
     signal header_dout : std_logic_vector(23 downto 0);  -- 24-bit RGB, red in the most significant byte
 
 begin
+
+    header_addr <= (others => '0') when rst_n = '0' else
+               std_logic_vector(addr_count + 1) when (ven = '1' and unsigned(pixel_y) < 60 and addr_count < size_header - 1) else
+               std_logic_vector(addr_count);
 
     -- Header ROM Instantiation
     img_rom : SinglePortROMFileInitGeneric
@@ -71,40 +76,30 @@ begin
     
     
     process(clk)
-        variable addr_count : integer range 0 to size_header := 0;
     begin
-            if (rising_edge(clk)) then
-                if rst_n = '0' then
-                    addr_count  := 1;
-                    pixel_temp  <= (others => '0');
-                    header_addr <= (others => '0');
+        if rising_edge(clk) then
+            if rst_n = '0' or unsigned(pixel_y) >= 60 then
+                addr_count <= (others => '0');
+            elsif ven = '1' then
+                if addr_count < size_header - 1 then
+                    addr_count <= addr_count + 1;
                 else
-                    if pixel_x = "0000000000" and pixel_y = "0000000000" then
-                        addr_count := 1;
-                        pixel_temp <= pixel_x;
-                    elsif pixel_temp /= pixel_x and ven = '1' then
-                        if addr_count < size_header -1 then
-                            addr_count := addr_count + 1;
-                        else
-                            addr_count := 0;
-                        end if;
-                        pixel_temp <= pixel_x;
-                    end if;
-                    header_addr <= std_logic_vector(to_unsigned(addr_count,16));
-                    header_en <= ven;
+                    addr_count <= (others => '0');
                 end if;
             end if;
+        end if;
     end process;
     
     
    
-    process(ven,pixel_x,pixel_y,header_dout)
-        begin
+    process(clk)
+    begin
+        if rising_edge(clk) then
             VGA_R <= (others => '0');
             VGA_G <= (others => '0');
             VGA_B <= (others => '0');
-        
-            if ven = '1' then
+    
+            if rst_n = '1' and ven = '1' then
                 if to_integer(unsigned(pixel_y)) < 60 then
                     VGA_R <= header_dout(23 downto 20);
                     VGA_G <= header_dout(15 downto 12);
@@ -138,8 +133,11 @@ begin
                     VGA_G <= (others => '1');
                     VGA_B <= (others => '1');
                 end if;
-            end if;
+              end if;
+        end if;
     end process;
+    
+    
     
     
 --    VGA_R <= header_dout(23 downto 20) when (to_integer(unsigned(pixel_y)) < 60 and ven ='1') else (others => '1');

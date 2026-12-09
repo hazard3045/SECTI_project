@@ -1,0 +1,12 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../part_1.srcs/sources_1/new/reg0_gen.vhd" \
+"../../../../part_1.srcs/sources_1/new/reg1_gen.vhd" \
+"../../../../part_1.srcs/sources_1/new/reg2_gen.vhd" \
+"../../../../part_1.srcs/sources_1/new/reg3_gen.vhd" \
+"../../../../part_1.srcs/sources_1/new/reg4_gen.vhd" \
+"../../../../part_1.srcs/sources_1/new/reg5_gen.vhd" \
+"../../../../part_1.srcs/sim_1/new/tb_reg_chain.vhd" \
+
+# Do not sort compile order
+nosort

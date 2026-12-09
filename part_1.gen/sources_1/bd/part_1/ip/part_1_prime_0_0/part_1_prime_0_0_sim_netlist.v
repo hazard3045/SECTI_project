@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-// Date        : Tue Dec  8 14:31:08 2026
+// Date        : Tue Dec  8 17:21:35 2026
 // Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode funcsim
 //               /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_prime_0_0/part_1_prime_0_0_sim_netlist.v
@@ -101,7 +101,7 @@ module part_1_prime_0_0_prime
   wire [3:0]VGA_R;
   wire clk;
   wire \delay_hsync_reg_n_0_[0] ;
-  wire [2:2]delay_vsync;
+  wire [6:6]delay_vsync;
   wire \delay_vsync_reg_n_0_[0] ;
   wire hsync;
   wire [3:0]out_VGA_B;
@@ -123,13 +123,13 @@ module part_1_prime_0_0_prime
         .Q(\delay_hsync_reg_n_0_[0] ),
         .R(1'b0));
   (* srl_bus_name = "\U0/delay_hsync_reg " *) 
-  (* srl_name = "\U0/delay_hsync_reg[2]_srl2 " *) 
+  (* srl_name = "\U0/delay_hsync_reg[6]_srl6 " *) 
   SRL16E #(
-    .INIT(16'h0003)) 
-    \delay_hsync_reg[2]_srl2 
+    .INIT(16'h003F)) 
+    \delay_hsync_reg[6]_srl6 
        (.A0(1'b1),
         .A1(1'b0),
-        .A2(1'b0),
+        .A2(1'b1),
         .A3(1'b0),
         .CE(rst_n),
         .CLK(clk),
@@ -144,13 +144,13 @@ module part_1_prime_0_0_prime
         .Q(\delay_vsync_reg_n_0_[0] ),
         .R(1'b0));
   (* srl_bus_name = "\U0/delay_vsync_reg " *) 
-  (* srl_name = "\U0/delay_vsync_reg[2]_srl2 " *) 
+  (* srl_name = "\U0/delay_vsync_reg[6]_srl6 " *) 
   SRL16E #(
-    .INIT(16'h0003)) 
-    \delay_vsync_reg[2]_srl2 
+    .INIT(16'h003F)) 
+    \delay_vsync_reg[6]_srl6 
        (.A0(1'b1),
         .A1(1'b0),
-        .A2(1'b0),
+        .A2(1'b1),
         .A3(1'b0),
         .CE(rst_n),
         .CLK(clk),

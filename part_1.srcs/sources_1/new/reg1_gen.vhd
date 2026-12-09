@@ -44,7 +44,7 @@ entity reg1_gen is
            reserved : in STD_LOGIC;
            out_module_x : out STD_LOGIC_VECTOR (4 downto 0);
            out_module_y : out STD_LOGIC_VECTOR (4 downto 0);
-           out_n : out STD_LOGIC_VECTOR (0 downto 0);
+           out_n : out STD_LOGIC_VECTOR (2 downto 0);
            out_VGA_R : out STD_LOGIC_VECTOR (3 downto 0);
            out_VGA_G : out STD_LOGIC_VECTOR (3 downto 0);
            out_VGA_B : out STD_LOGIC_VECTOR (3 downto 0);
@@ -75,12 +75,39 @@ architecture Behavioral of reg1_gen is
                     out_reserved <= '0';
                 else
                     if to_integer(unsigned(n)) <6 and to_integer(unsigned(n)) > 0  then --dans une région
-                        if(x >= 17 and x <= 21 and y = 21 or
-                           x == 17 and y >=  
-                        out_VGA_R <= VGA_R;
-                        out_VGA_G <= VGA_G;
-                        out_VGA_B <= VGA_B;
-                        out_reserved <= '0';
+                        if( 
+                            (x >= 17 and x <= 21 and y = 17) or
+                            (x = 17 and y >=  17 and y <= 21) or
+                            (x >= 17 and x <=  21 and y = 21) or
+                            (x = 21 and y >=  17 and y <= 21) or
+                            (x = 19 and y = 19 )
+                        ) then
+                            out_VGA_R <= "0000";
+                            out_VGA_G <= "0000";
+                            out_VGA_B <= "0000";
+                            out_reserved <= '1';
+                        elsif( (x = 20 and y = 20) or 
+                               (x = 19 and y = 20) or 
+                               (x = 18 and y = 20) or
+                               (x = 20 and y = 18) or 
+                               (x = 19 and y = 18) or 
+                               (x = 18 and y = 18) or
+                               (x = 20 and y = 20) or 
+                               (x = 19 and y = 20) or 
+                               (x = 18 and y = 20) or
+                               (x = 20 and y = 18) or 
+                               (x = 19 and y = 18) or 
+                               (x = 18 and y = 18)) then
+                            out_VGA_R <= "1111";
+                            out_VGA_G <= "1111";
+                            out_VGA_B <= "1111";
+                            out_reserved <= '1';
+                        else 
+                            out_VGA_R <= VGA_R;
+                            out_VGA_G <= VGA_G;
+                            out_VGA_B <= VGA_B;
+                            out_reserved <= '0';
+                        end if;
                     else 
                         out_VGA_R <= VGA_R;
                         out_VGA_G <= VGA_G;

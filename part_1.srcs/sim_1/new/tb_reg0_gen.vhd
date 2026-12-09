@@ -6,7 +6,7 @@ use std.textio.all;
 entity tb_reg0_gen is
     generic (
         -- Remplace par le chemin absolu du fichier si Vivado ne le trouve pas
-        G_REF_FILE : string := "qr_code_ref_reg0.txt"
+        G_REF_FILE : string := "/users/local/SECTI/part_1_student_2026/src/qr_code_ref_reg0.txt"
     );
 end tb_reg0_gen;
 
