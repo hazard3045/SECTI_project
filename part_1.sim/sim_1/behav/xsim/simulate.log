@@ -1,10 +1,16 @@
 Vivado Simulator 2020.2
 Time resolution is 1 ps
+Error: ERREUR reset : sorties finales non reinitialisees.
+Time: 221 ns  Iteration: 0  Process: /tb_reg_chain/stim_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
-Time: 4800421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
-Time: 4800421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
-Time: 4800421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Note: SIMULATION REUSSIE : chaine reg0 -> reg2 validee (0 erreur).
-Time: 4800421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 4 : OK (40 000 pixels, 0 erreur).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: SIMULATION TERMINEE AVEC 1 ERREUR(S).
+Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd

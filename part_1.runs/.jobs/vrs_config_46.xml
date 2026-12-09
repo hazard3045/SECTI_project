@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="part_1_reg1_gen_0_0_synth_1" LaunchDir="/users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg1_gen_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="part_1_reg4_gen_0_0_synth_1" LaunchDir="/users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg4_gen_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="part_1_reg5_gen_0_0_synth_1" LaunchDir="/users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg5_gen_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="part_1_reg2_gen_0_0_synth_1" LaunchDir="/users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg2_gen_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="part_1_reg3_gen_0_0_synth_1" LaunchDir="/users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg3_gen_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="part_1_reg0_gen_0_0_synth_1" LaunchDir="/users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg0_gen_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="synth_1" LaunchDir="/users/local/SECTI/part_1_student_2026/part_1.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="part_1_reg1_gen_0_0_synth_1"/>
+		<Parent Id="part_1_reg4_gen_0_0_synth_1"/>
+		<Parent Id="part_1_reg5_gen_0_0_synth_1"/>
+		<Parent Id="part_1_reg2_gen_0_0_synth_1"/>
+		<Parent Id="part_1_reg3_gen_0_0_synth_1"/>
+		<Parent Id="part_1_reg0_gen_0_0_synth_1"/>
+	</Run>
+	<Run Id="impl_1" LaunchDir="/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1" FlowId="Vivado_Implementation" FromStepId="init_design" ToStepId="write_bitstream">
+		<Parent Id="synth_1"/>
+		<Parent Id="part_1_reg1_gen_0_0_synth_1"/>
+		<Parent Id="part_1_reg4_gen_0_0_synth_1"/>
+		<Parent Id="part_1_reg5_gen_0_0_synth_1"/>
+		<Parent Id="part_1_reg2_gen_0_0_synth_1"/>
+		<Parent Id="part_1_reg3_gen_0_0_synth_1"/>
+		<Parent Id="part_1_reg0_gen_0_0_synth_1"/>
+	</Run>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+	</Parameters>
+</Runs>
+

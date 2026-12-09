@@ -64,16 +64,18 @@ architecture Behavioral of reg1_gen is
     process(clk)
         begin
             if(rising_edge(clk)) then
-                out_n <= n;
-                out_module_x <= module_x;
-                out_module_y <= module_y;
                 if (rst_n = '0') then
                     out_n <= "111";
                     out_VGA_R <= (others => '0') ;
                     out_VGA_G <= (others => '0') ;
                     out_VGA_B <= (others => '0') ;
-                    out_reserved <= '0';
+                    out_reserved <= '0';                    
+                    out_module_x <= (others => '0');
+                    out_module_y <= (others => '0');
                 else
+                    out_n <= n;
+                    out_module_x <= module_x;
+                    out_module_y <= module_y;
                     if to_integer(unsigned(n)) <6 and to_integer(unsigned(n)) > 0  then --dans une région
                         if( 
                             (x >= 17 and x <= 21 and y = 17) or
@@ -92,12 +94,8 @@ architecture Behavioral of reg1_gen is
                                (x = 20 and y = 18) or 
                                (x = 19 and y = 18) or 
                                (x = 18 and y = 18) or
-                               (x = 20 and y = 20) or 
-                               (x = 19 and y = 20) or 
-                               (x = 18 and y = 20) or
-                               (x = 20 and y = 18) or 
-                               (x = 19 and y = 18) or 
-                               (x = 18 and y = 18)) then
+                               (x = 20 and y = 19) or 
+                               (x = 18 and y = 19) )then
                             out_VGA_R <= "1111";
                             out_VGA_G <= "1111";
                             out_VGA_B <= "1111";
@@ -106,13 +104,13 @@ architecture Behavioral of reg1_gen is
                             out_VGA_R <= VGA_R;
                             out_VGA_G <= VGA_G;
                             out_VGA_B <= VGA_B;
-                            out_reserved <= '0';
+                            out_reserved <= reserved;
                         end if;
                     else 
                         out_VGA_R <= VGA_R;
                         out_VGA_G <= VGA_G;
                         out_VGA_B <= VGA_B;
-                        out_reserved <= '0';
+                        out_reserved <= reserved;
                     end if;
                 end if;
             end if;

@@ -361,6 +361,13 @@
         </spirit:wire>
       </spirit:port>
     </spirit:ports>
+    <spirit:modelParameters>
+      <spirit:modelParameter xsi:type="spirit:nameValueTypeType" spirit:dataType="integer">
+        <spirit:name>mask</spirit:name>
+        <spirit:displayName>Mask</spirit:displayName>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.mask" spirit:minimum="0" spirit:maximum="7" spirit:rangeType="long">0</spirit:value>
+      </spirit:modelParameter>
+    </spirit:modelParameters>
   </spirit:model>
   <spirit:choices>
     <spirit:choice>
@@ -371,6 +378,11 @@
   </spirit:choices>
   <spirit:description>xilinx.com:module_ref:reg3_gen:1.0</spirit:description>
   <spirit:parameters>
+    <spirit:parameter>
+      <spirit:name>mask</spirit:name>
+      <spirit:displayName>Mask</spirit:displayName>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.mask" spirit:minimum="0" spirit:maximum="7" spirit:rangeType="long">0</spirit:value>
+    </spirit:parameter>
     <spirit:parameter>
       <spirit:name>Component_Name</spirit:name>
       <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.Component_Name" spirit:order="1">part_1_reg3_gen_0_0</spirit:value>

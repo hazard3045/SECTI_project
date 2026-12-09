@@ -11,7 +11,7 @@ entity tb_reg_chain is
         --   3 -> reg0 -> ... -> reg3       (latence 4 cycles)
         --   4 -> reg0 -> ... -> reg4       (latence 5 cycles)
         --   5 -> reg0 -> ... -> reg5       (latence 6 cycles, sorties VGA uniquement)
-        G_LAST_REG      : integer range 1 to 5 := 2;
+        G_LAST_REG      : integer range 1 to 5 := 4;
 
         -- true  : vérifie toutes les régions de 0 à G_LAST_REG
         -- false : vérifie uniquement la région G_LAST_REG

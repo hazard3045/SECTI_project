@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="part_1_reg0_gen_0_0_synth_1" LaunchPart="xc7z020clg484-1" LaunchTime="1796736255">
+<GenRun Id="part_1_reg0_gen_0_0_synth_1" LaunchPart="xc7z020clg484-1" LaunchTime="1796806068">
   <File Type="REPORTS-TCL" Name="part_1_reg0_gen_0_0_reports.tcl"/>
   <File Type="PA-TCL" Name="part_1_reg0_gen_0_0.tcl"/>
   <File Type="RDS-DCP" Name="part_1_reg0_gen_0_0.dcp"/>

@@ -49,32 +49,32 @@ entity reg2_gen is
            out_VGA_G : out STD_LOGIC_VECTOR (3 downto 0);
            out_VGA_B : out STD_LOGIC_VECTOR (3 downto 0);
            out_reserved : out STD_LOGIC);
+           
 end reg2_gen;
 
 architecture Behavioral of reg2_gen is
-
-  signal x : natural range 0 to 31;
-   signal y : natural range 0 to 31;
-    
-   begin
+   signal x : natural range 0 to 31;
+   signal y : natural range 0 to 31;  
+begin
         -- Assignations concurrentes (combinatoires, 0 cycle de retard)
-        x <= to_integer(unsigned(module_x));
-        y <= to_integer(unsigned(module_y));
+    x <= to_integer(unsigned(module_x));
+    y <= to_integer(unsigned(module_y));
 
     process(clk)
         begin
             if(rising_edge(clk)) then
-                out_n <= n;
-                out_module_x <= module_x;
-                out_module_y <= module_y;
                 if (rst_n = '0') then
                     out_n <= "111";
                     out_VGA_R <= (others => '0') ;
                     out_VGA_G <= (others => '0') ;
                     out_VGA_B <= (others => '0') ;
-                    out_reserved <= '0';
-                else 
+                    out_reserved <= '0';                    
+                    out_module_x <= (others => '0');
+                    out_module_y <= (others => '0');
+                else
                     out_n <= n;
+                    out_module_x <= module_x;
+                    out_module_y <= module_y;
                     if to_integer(unsigned(n)) >1 and to_integer(unsigned(n)) <6 then
                         if x = 6 and y > 7 and y < 17  then
                             out_reserved <='1';
@@ -102,13 +102,13 @@ architecture Behavioral of reg2_gen is
                             out_VGA_R <= VGA_R ;
                             out_VGA_G <= VGA_G ;
                             out_VGA_B <= VGA_B ;
-                            out_reserved <= '0';
+                            out_reserved <= reserved;
                         end if;
                     else
                         out_VGA_R <= VGA_R ;
                         out_VGA_G <= VGA_G ;
                         out_VGA_B <= VGA_B ;
-                        out_reserved <= '0';
+                        out_reserved <= reserved;
                     end if;
   
                 end if;

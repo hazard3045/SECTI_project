@@ -78,6 +78,9 @@ ARCHITECTURE part_1_reg4_gen_0_0_arch OF part_1_reg4_gen_0_0 IS
   ATTRIBUTE DowngradeIPIdentifiedWarnings : STRING;
   ATTRIBUTE DowngradeIPIdentifiedWarnings OF part_1_reg4_gen_0_0_arch: ARCHITECTURE IS "yes";
   COMPONENT reg4_gen IS
+    GENERIC (
+      mask : INTEGER
+    );
     PORT (
       clk : IN STD_LOGIC;
       rst_n : IN STD_LOGIC;
@@ -107,6 +110,9 @@ ARCHITECTURE part_1_reg4_gen_0_0_arch OF part_1_reg4_gen_0_0 IS
   ATTRIBUTE X_INTERFACE_INFO OF clk: SIGNAL IS "xilinx.com:signal:clock:1.0 clk CLK";
 BEGIN
   U0 : reg4_gen
+    GENERIC MAP (
+      mask => 5
+    )
     PORT MAP (
       clk => clk,
       rst_n => rst_n,

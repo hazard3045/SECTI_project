@@ -32,7 +32,7 @@ use IEEE.numeric_std.all;
 --library UNISIM;
 --use UNISIM.VComponents.all;
 
-entity reg5_gen is
+entity reg4_gen is
     generic(
         mask : integer range 0 to 7 := 5
     );
@@ -45,12 +45,16 @@ entity reg5_gen is
            VGA_G : in STD_LOGIC_VECTOR (3 downto 0);
            VGA_B : in STD_LOGIC_VECTOR (3 downto 0);
            reserved : in STD_LOGIC;
+           out_module_x : out STD_LOGIC_VECTOR (4 downto 0);
+           out_module_y : out STD_LOGIC_VECTOR (4 downto 0);
+           out_n : out STD_LOGIC_VECTOR (2 downto 0);
            out_VGA_R : out STD_LOGIC_VECTOR (3 downto 0);
            out_VGA_G : out STD_LOGIC_VECTOR (3 downto 0);
-           out_VGA_B : out STD_LOGIC_VECTOR (3 downto 0));
-end reg5_gen;
+           out_VGA_B : out STD_LOGIC_VECTOR (3 downto 0);
+           out_reserved : out STD_LOGIC);
+end reg4_gen;
 
-architecture Behavioral of reg5_gen is
+architecture Behavioral of reg4_gen is
 
    signal x : natural range 0 to 31;
    signal y : natural range 0 to 31;
@@ -67,8 +71,15 @@ architecture Behavioral of reg5_gen is
                 if (rst_n = '0') then
                     out_VGA_R <= (others => '0') ;
                     out_VGA_G <= (others => '0') ;
-                    out_VGA_B <= (others => '0') ;
-                else 
+                    out_VGA_B <= (others => '0') ;                    
+                    out_module_x <= (others => '0');
+                    out_module_y <= (others => '0');
+                    out_reserved <= '0';
+                else
+                    out_n <= n;
+                    out_module_x <= module_x;
+                    out_module_y <= module_y;
+                    out_reserved <= reserved;
                     if to_integer(unsigned(n)) = 4 or to_integer(unsigned(n)) = 5 then 
                         if reserved = '0' then
                             case mask is
@@ -123,7 +134,7 @@ architecture Behavioral of reg5_gen is
                                         out_VGA_B <= "1111" ; 
                                     end if;
                                 when 5 =>
-                                    if ((x*y) mod 2) + ((i*j) mod 3) = 0 then
+                                    if ((x*y) mod 2) + ((x*y) mod 3) = 0 then
                                         out_VGA_R <= "0000" ;
                                         out_VGA_G <= "0000" ;
                                         out_VGA_B <= "0000" ; 
@@ -133,7 +144,7 @@ architecture Behavioral of reg5_gen is
                                         out_VGA_B <= "1111" ; 
                                     end if;
                                 when 6 =>
-                                    if (((x*y) mod 2) + ((i*j) mod 3)) mod 2 = 0 then
+                                    if (((x*y) mod 2) + ((x*y) mod 3)) mod 2 = 0 then
                                         out_VGA_R <= "0000" ;
                                         out_VGA_G <= "0000" ;
                                         out_VGA_B <= "0000" ; 
@@ -143,7 +154,7 @@ architecture Behavioral of reg5_gen is
                                         out_VGA_B <= "1111" ; 
                                     end if;
                                 when 7 =>
-                                    if (((x + y) mod 2) + ((i*j) mod 3)) mod 2 = 0 then
+                                    if (((x + y) mod 2) + ((x*y) mod 3)) mod 2 = 0 then
                                         out_VGA_R <= "0000" ;
                                         out_VGA_G <= "0000" ;
                                         out_VGA_B <= "0000" ; 

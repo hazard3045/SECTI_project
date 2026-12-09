@@ -63,16 +63,18 @@ architecture Behavioral of reg0_gen is
     process(clk)
         begin
             if(rising_edge(clk)) then
-                out_n <= n;
-                out_module_x <= module_x;
-                out_module_y <= module_y;
                 if (rst_n = '0') then
                     out_n <= "111";
                     out_VGA_R <= (others => '0') ;
                     out_VGA_G <= (others => '0') ;
                     out_VGA_B <= (others => '0') ;
                     reserved <= '0';
+                    out_module_x <= (others => '0');
+                    out_module_y <= (others => '0');
                 else
+                    out_n <= n;
+                    out_module_x <= module_x;
+                    out_module_y <= module_y;
                     if to_integer(unsigned(n)) <6 then --dans une région
                         if x <= 7 and y <= 7 then -- dans le carré en haut à gauche
                             reserved <= '1';

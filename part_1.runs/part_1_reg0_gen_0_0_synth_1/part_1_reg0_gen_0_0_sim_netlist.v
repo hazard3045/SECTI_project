@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-// Date        : Tue Dec  8 14:25:10 2026
+// Date        : Wed Dec  9 09:50:01 2026
 // Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode funcsim -rename_top decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix -prefix
 //               decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_ part_1_reg0_gen_0_0_sim_netlist.v
@@ -483,71 +483,71 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg0_gen
         .D(\out_VGA_R[3]_i_1_n_0 ),
         .Q(out_VGA_R[3]),
         .R(p_0_in));
+  LUT1 #(
+    .INIT(2'h1)) 
+    \out_module_x[4]_i_1 
+       (.I0(rst_n),
+        .O(p_0_in));
   FDRE \out_module_x_reg[0] 
        (.C(clk),
         .CE(1'b1),
         .D(module_x[0]),
         .Q(out_module_x[0]),
-        .R(1'b0));
+        .R(p_0_in));
   FDRE \out_module_x_reg[1] 
        (.C(clk),
         .CE(1'b1),
         .D(module_x[1]),
         .Q(out_module_x[1]),
-        .R(1'b0));
+        .R(p_0_in));
   FDRE \out_module_x_reg[2] 
        (.C(clk),
         .CE(1'b1),
         .D(module_x[2]),
         .Q(out_module_x[2]),
-        .R(1'b0));
+        .R(p_0_in));
   FDRE \out_module_x_reg[3] 
        (.C(clk),
         .CE(1'b1),
         .D(module_x[3]),
         .Q(out_module_x[3]),
-        .R(1'b0));
+        .R(p_0_in));
   FDRE \out_module_x_reg[4] 
        (.C(clk),
         .CE(1'b1),
         .D(module_x[4]),
         .Q(out_module_x[4]),
-        .R(1'b0));
+        .R(p_0_in));
   FDRE \out_module_y_reg[0] 
        (.C(clk),
         .CE(1'b1),
         .D(module_y[0]),
         .Q(out_module_y[0]),
-        .R(1'b0));
+        .R(p_0_in));
   FDRE \out_module_y_reg[1] 
        (.C(clk),
         .CE(1'b1),
         .D(module_y[1]),
         .Q(out_module_y[1]),
-        .R(1'b0));
+        .R(p_0_in));
   FDRE \out_module_y_reg[2] 
        (.C(clk),
         .CE(1'b1),
         .D(module_y[2]),
         .Q(out_module_y[2]),
-        .R(1'b0));
+        .R(p_0_in));
   FDRE \out_module_y_reg[3] 
        (.C(clk),
         .CE(1'b1),
         .D(module_y[3]),
         .Q(out_module_y[3]),
-        .R(1'b0));
+        .R(p_0_in));
   FDRE \out_module_y_reg[4] 
        (.C(clk),
         .CE(1'b1),
         .D(module_y[4]),
         .Q(out_module_y[4]),
-        .R(1'b0));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \out_n[2]_i_1 
-       (.I0(rst_n),
-        .O(p_0_in));
+        .R(p_0_in));
   FDSE \out_n_reg[0] 
        (.C(clk),
         .CE(1'b1),

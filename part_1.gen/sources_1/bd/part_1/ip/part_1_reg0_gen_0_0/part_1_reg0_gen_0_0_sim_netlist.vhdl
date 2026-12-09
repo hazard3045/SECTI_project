@@ -1,7 +1,7 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
--- Date        : Tue Dec  8 14:25:10 2026
+-- Date        : Wed Dec  9 09:50:01 2026
 -- Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 -- Command     : write_vhdl -force -mode funcsim
 --               /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg0_gen_0_0/part_1_reg0_gen_0_0_sim_netlist.vhdl
@@ -497,13 +497,21 @@ begin
       Q => out_VGA_R(3),
       R => p_0_in
     );
+\out_module_x[4]_i_1\: unisim.vcomponents.LUT1
+    generic map(
+      INIT => X"1"
+    )
+        port map (
+      I0 => rst_n,
+      O => p_0_in
+    );
 \out_module_x_reg[0]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => '1',
       D => module_x(0),
       Q => out_module_x(0),
-      R => '0'
+      R => p_0_in
     );
 \out_module_x_reg[1]\: unisim.vcomponents.FDRE
      port map (
@@ -511,7 +519,7 @@ begin
       CE => '1',
       D => module_x(1),
       Q => out_module_x(1),
-      R => '0'
+      R => p_0_in
     );
 \out_module_x_reg[2]\: unisim.vcomponents.FDRE
      port map (
@@ -519,7 +527,7 @@ begin
       CE => '1',
       D => module_x(2),
       Q => out_module_x(2),
-      R => '0'
+      R => p_0_in
     );
 \out_module_x_reg[3]\: unisim.vcomponents.FDRE
      port map (
@@ -527,7 +535,7 @@ begin
       CE => '1',
       D => module_x(3),
       Q => out_module_x(3),
-      R => '0'
+      R => p_0_in
     );
 \out_module_x_reg[4]\: unisim.vcomponents.FDRE
      port map (
@@ -535,7 +543,7 @@ begin
       CE => '1',
       D => module_x(4),
       Q => out_module_x(4),
-      R => '0'
+      R => p_0_in
     );
 \out_module_y_reg[0]\: unisim.vcomponents.FDRE
      port map (
@@ -543,7 +551,7 @@ begin
       CE => '1',
       D => module_y(0),
       Q => out_module_y(0),
-      R => '0'
+      R => p_0_in
     );
 \out_module_y_reg[1]\: unisim.vcomponents.FDRE
      port map (
@@ -551,7 +559,7 @@ begin
       CE => '1',
       D => module_y(1),
       Q => out_module_y(1),
-      R => '0'
+      R => p_0_in
     );
 \out_module_y_reg[2]\: unisim.vcomponents.FDRE
      port map (
@@ -559,7 +567,7 @@ begin
       CE => '1',
       D => module_y(2),
       Q => out_module_y(2),
-      R => '0'
+      R => p_0_in
     );
 \out_module_y_reg[3]\: unisim.vcomponents.FDRE
      port map (
@@ -567,7 +575,7 @@ begin
       CE => '1',
       D => module_y(3),
       Q => out_module_y(3),
-      R => '0'
+      R => p_0_in
     );
 \out_module_y_reg[4]\: unisim.vcomponents.FDRE
      port map (
@@ -575,15 +583,7 @@ begin
       CE => '1',
       D => module_y(4),
       Q => out_module_y(4),
-      R => '0'
-    );
-\out_n[2]_i_1\: unisim.vcomponents.LUT1
-    generic map(
-      INIT => X"1"
-    )
-        port map (
-      I0 => rst_n,
-      O => p_0_in
+      R => p_0_in
     );
 \out_n_reg[0]\: unisim.vcomponents.FDSE
      port map (
