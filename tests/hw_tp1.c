@@ -5,14 +5,14 @@
 #include "qrcodegen.h"
 
 static bool isFunctionOrReservedModule(int x, int y, int size);
-static void doBasicDemo(void);
-static void printQr(const uint8_t qrcode[]);
+void swtchIsr(void *InstancePtr);
 
 #define CHANNEL       1             /* an AXI GPIO has 2 channels; we use channel 1 */
 #define ALL_INPUTS    0xFF          /* TRI register: 1 = input  */
 #define ALL_OUTPUTS   0x00          /* TRI register: 0 = output */
-#define EXIT_PATTERN  0xF0
-#define DELAY_LOOPS   100000000     /* the delay between two reads */
+#define INTC_SWITCH_INTERRUPT_ID	XPAR_FABRIC_GPIO_1_VEC_ID
+#define INTC_DEVICE_ID	XPAR_PS7_SCUGIC_0_DEVICE_ID
+
 
 
 
@@ -20,12 +20,24 @@ int main(void)
 {
 
     /** init gpio */
-    XGpio reg, ready = {0};
+    XGpio reg, ready, swtch, mask = {0};
     int status;
     u32 word;
     volatile int i;                
 
+    status = XGpio_Initialize(&swtch, XPAR_SWITCHES_DEVICE_ID);
+    if (status != XST_SUCCESS) {
+        xil_printf("ERROR: cannot initialise the switches GPIO\r\n");
+        return 1;
+    }
+
     status = XGpio_Initialize(&reg,  """XPAR_SWITCHES_DEVICE_ID""");
+    if (status != XST_SUCCESS) {
+        xil_printf("ERROR: cannot initialise the switches GPIO\r\n");
+        return 1;
+    }
+
+    status = XGpio_Initialize(&mask,  """XPAR_SWITCHES_DEVICE_ID""");
     if (status != XST_SUCCESS) {
         xil_printf("ERROR: cannot initialise the switches GPIO\r\n");
         return 1;
@@ -39,6 +51,9 @@ int main(void)
 
     XGpio_SetDataDirection(&reg, CHANNEL, ALL_OUTPUTS);
     XGpio_SetDataDirection(&ready, CHANNEL, ALL_OUTPUTS);
+    XGpio_SetDataDirection(&mask, CHANNEL, ALL_OUTPUTS);
+    
+    SetupInterruptSystem();
 
     /** generate qr code */
     const char *text = "Hello, world!";                // User-supplied text
@@ -75,7 +90,7 @@ int main(void)
     XGpio_DiscreteWrite(&ready, CHANNEL, 0);
 
     while(1) {
-        
+
     }
 
     xil_printf("\r\n-- End of program --\r\n");
@@ -104,20 +119,59 @@ static bool isFunctionOrReservedModule(int x, int y, int size) {
 	return false;
 }
 
-static void printQr(const uint8_t qrcode[]) {
-	int size = qrcodegen_getSize(qrcode);
-	int border = 0;
+void swtchIsr(void *InstancePtr)
+{
+    XGpio *GpioPtr = (XGpio *)InstancePtr;
 
-	for (int y = -border; y < size + border; y++) {
-		for (int x = -border; x < size + border; x++) {
-			if (!isFunctionOrReservedModule(x, y, size)) {
-				bool val = qrcodegen_getModule(qrcode, x, y) ^ ((x+y)%2==0);
-				fputs((val ? "##" : "  "), stdout);
-			} else {
-				fputs("  ", stdout);
-			}
-		}
-		fputs("\n", stdout);
-	}
-	fputs("\n", stdout);
+    XGpio_InterruptDisable(GpioPtr, SWITCH_CHANNEL_IRQ_MASK);
+
+    last_switch_val = XGpio_DiscreteRead(GpioPtr, CHANNEL);
+    switch_changed = 1;
+
+    if(last_switch_val >= 0 && last_switch_val <= 7) {
+        XGpio_DiscreteWrite(&mask, CHANNEL, last_switch_val);
+    }
+
+    XGpio_InterruptClear(GpioPtr, SWITCH_CHANNEL_IRQ_MASK);
+    XGpio_InterruptEnable(GpioPtr, SWITCH_CHANNEL_IRQ_MASK);
+}
+
+int SetupInterruptSystem(XScuGic *IntcInstancePtr, XGpio *GpioInstancePtr)
+{
+    int Status;
+    XScuGic_Config *IntcConfig;
+
+    IntcConfig = XScuGic_LookupConfig(INTC_DEVICE_ID);
+    if (IntcConfig == NULL) {
+        return XST_FAILURE;
+    }
+
+    Status = XScuGic_CfgInitialize(IntcInstancePtr, IntcConfig,
+                                  IntcConfig->CpuBaseAddress);
+    if (Status != XST_SUCCESS) {
+        return XST_FAILURE;
+    }
+
+    XScuGic_SetPriorityTriggerType(IntcInstancePtr, INTC_SWITCH_INTERRUPT_ID,
+                                   0xA0, 0x3);
+
+    Status = XScuGic_Connect(IntcInstancePtr, INTC_SWITCH_INTERRUPT_ID,
+                             (Xil_ExceptionHandler)swtchIsr,
+                             (void *)GpioInstancePtr);
+    if (Status != XST_SUCCESS) {
+        return XST_FAILURE;
+    }
+
+    XScuGic_Enable(IntcInstancePtr, INTC_SWITCH_INTERRUPT_ID);
+
+    XGpio_InterruptEnable(GpioInstancePtr, SWITCH_CHANNEL_IRQ_MASK);
+    XGpio_InterruptGlobalEnable(GpioInstancePtr);
+
+    Xil_ExceptionInit();
+    Xil_ExceptionRegisterHandler(XIL_EXCEPTION_ID_INT,
+                                 (Xil_ExceptionHandler)XScuGic_InterruptHandler,
+                                 IntcInstancePtr);
+    Xil_ExceptionEnable();
+
+    return XST_SUCCESS;
 }
