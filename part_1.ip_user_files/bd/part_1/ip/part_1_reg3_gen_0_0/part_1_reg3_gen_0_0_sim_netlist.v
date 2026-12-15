@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-// Date        : Tue Dec  8 17:21:35 2026
+// Date        : Wed Dec  9 14:47:44 2026
 // Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode funcsim
 //               /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg3_gen_0_0/part_1_reg3_gen_0_0_sim_netlist.v
@@ -49,7 +49,6 @@ module part_1_reg3_gen_0_0
   output [3:0]out_VGA_B;
   output out_reserved;
 
-  wire \<const0> ;
   wire [3:0]VGA_B;
   wire [3:0]VGA_G;
   wire [3:0]VGA_R;
@@ -63,11 +62,10 @@ module part_1_reg3_gen_0_0
   wire [4:0]out_module_x;
   wire [4:0]out_module_y;
   wire [2:0]out_n;
+  wire out_reserved;
+  wire reserved;
   wire rst_n;
 
-  assign out_reserved = \<const0> ;
-  GND GND
-       (.G(\<const0> ));
   part_1_reg3_gen_0_0_reg3_gen U0
        (.VGA_B(VGA_B),
         .VGA_G(VGA_G),
@@ -82,6 +80,8 @@ module part_1_reg3_gen_0_0
         .out_module_x(out_module_x),
         .out_module_y(out_module_y),
         .out_n(out_n),
+        .out_reserved(out_reserved),
+        .reserved(reserved),
         .rst_n(rst_n));
 endmodule
 
@@ -93,13 +93,15 @@ module part_1_reg3_gen_0_0_reg3_gen
     out_VGA_R,
     out_VGA_G,
     out_VGA_B,
+    out_reserved,
     module_x,
     clk,
     module_y,
     n,
-    VGA_R,
-    VGA_G,
+    reserved,
     VGA_B,
+    VGA_G,
+    VGA_R,
     rst_n);
   output [4:0]out_module_x;
   output [4:0]out_module_y;
@@ -107,13 +109,15 @@ module part_1_reg3_gen_0_0_reg3_gen
   output [3:0]out_VGA_R;
   output [3:0]out_VGA_G;
   output [3:0]out_VGA_B;
+  output out_reserved;
   input [4:0]module_x;
   input clk;
   input [4:0]module_y;
   input [2:0]n;
-  input [3:0]VGA_R;
-  input [3:0]VGA_G;
+  input reserved;
   input [3:0]VGA_B;
+  input [3:0]VGA_G;
+  input [3:0]VGA_R;
   input rst_n;
 
   wire [3:0]VGA_B;
@@ -124,169 +128,394 @@ module part_1_reg3_gen_0_0_reg3_gen
   wire [4:0]module_y;
   wire [2:0]n;
   wire [3:0]out_VGA_B;
+  wire \out_VGA_B[0]_i_1_n_0 ;
+  wire \out_VGA_B[1]_i_1_n_0 ;
+  wire \out_VGA_B[2]_i_1_n_0 ;
+  wire \out_VGA_B[3]_i_1_n_0 ;
   wire [3:0]out_VGA_G;
+  wire \out_VGA_G[0]_i_1_n_0 ;
+  wire \out_VGA_G[1]_i_1_n_0 ;
+  wire \out_VGA_G[2]_i_1_n_0 ;
+  wire \out_VGA_G[3]_i_1_n_0 ;
   wire [3:0]out_VGA_R;
+  wire out_VGA_R110_out;
+  wire out_VGA_R17_out;
+  wire out_VGA_R1__9;
+  wire \out_VGA_R[0]_i_1_n_0 ;
+  wire \out_VGA_R[1]_i_1_n_0 ;
+  wire \out_VGA_R[2]_i_1_n_0 ;
+  wire \out_VGA_R[3]_i_1_n_0 ;
+  wire \out_VGA_R[3]_i_3_n_0 ;
+  wire \out_VGA_R[3]_i_6_n_0 ;
+  wire \out_VGA_R[3]_i_7_n_0 ;
+  wire \out_VGA_R[3]_i_8_n_0 ;
   wire [4:0]out_module_x;
+  wire \out_module_x[4]_i_1_n_0 ;
   wire [4:0]out_module_y;
   wire [2:0]out_n;
-  wire p_0_in;
+  wire out_reserved;
+  wire out_reserved_i_1_n_0;
+  wire reserved;
   wire rst_n;
 
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_B[0]_i_1 
+       (.I0(VGA_B[0]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_B[0]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_B[1]_i_1 
+       (.I0(VGA_B[1]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_B[1]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_B[2]_i_1 
+       (.I0(VGA_B[2]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_B[2]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_B[3]_i_1 
+       (.I0(VGA_B[3]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_B[3]_i_1_n_0 ));
   FDRE \out_VGA_B_reg[0] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_B[0]),
+        .D(\out_VGA_B[0]_i_1_n_0 ),
         .Q(out_VGA_B[0]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_VGA_B_reg[1] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_B[1]),
+        .D(\out_VGA_B[1]_i_1_n_0 ),
         .Q(out_VGA_B[1]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_VGA_B_reg[2] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_B[2]),
+        .D(\out_VGA_B[2]_i_1_n_0 ),
         .Q(out_VGA_B[2]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_VGA_B_reg[3] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_B[3]),
+        .D(\out_VGA_B[3]_i_1_n_0 ),
         .Q(out_VGA_B[3]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_G[0]_i_1 
+       (.I0(VGA_G[0]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_G[0]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_G[1]_i_1 
+       (.I0(VGA_G[1]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_G[1]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_G[2]_i_1 
+       (.I0(VGA_G[2]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_G[2]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_G[3]_i_1 
+       (.I0(VGA_G[3]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_G[3]_i_1_n_0 ));
   FDRE \out_VGA_G_reg[0] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_G[0]),
+        .D(\out_VGA_G[0]_i_1_n_0 ),
         .Q(out_VGA_G[0]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_VGA_G_reg[1] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_G[1]),
+        .D(\out_VGA_G[1]_i_1_n_0 ),
         .Q(out_VGA_G[1]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_VGA_G_reg[2] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_G[2]),
+        .D(\out_VGA_G[2]_i_1_n_0 ),
         .Q(out_VGA_G[2]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_VGA_G_reg[3] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_G[3]),
+        .D(\out_VGA_G[3]_i_1_n_0 ),
         .Q(out_VGA_G[3]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_R[0]_i_1 
+       (.I0(VGA_R[0]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_R[0]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_R[1]_i_1 
+       (.I0(VGA_R[1]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_R[1]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_R[2]_i_1 
+       (.I0(VGA_R[2]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_R[2]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hEEEEE2AA2222E2AA)) 
+    \out_VGA_R[3]_i_1 
+       (.I0(VGA_R[3]),
+        .I1(out_VGA_R110_out),
+        .I2(\out_VGA_R[3]_i_3_n_0 ),
+        .I3(out_VGA_R1__9),
+        .I4(out_VGA_R17_out),
+        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .O(\out_VGA_R[3]_i_1_n_0 ));
+  LUT3 #(
+    .INIT(8'h38)) 
+    \out_VGA_R[3]_i_2 
+       (.I0(n[0]),
+        .I1(n[1]),
+        .I2(n[2]),
+        .O(out_VGA_R110_out));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT5 #(
+    .INIT(32'hEFFFB2BE)) 
+    \out_VGA_R[3]_i_3 
+       (.I0(module_x[1]),
+        .I1(module_x[2]),
+        .I2(module_x[4]),
+        .I3(module_x[0]),
+        .I4(module_x[3]),
+        .O(\out_VGA_R[3]_i_3_n_0 ));
+  LUT6 #(
+    .INIT(64'h8A8A8A8A888A8A82)) 
+    \out_VGA_R[3]_i_4 
+       (.I0(\out_VGA_R[3]_i_7_n_0 ),
+        .I1(module_x[4]),
+        .I2(module_x[3]),
+        .I3(module_x[2]),
+        .I4(module_x[1]),
+        .I5(module_x[0]),
+        .O(out_VGA_R1__9));
+  LUT6 #(
+    .INIT(64'hAA08AA0AAA0AA82A)) 
+    \out_VGA_R[3]_i_5 
+       (.I0(\out_VGA_R[3]_i_8_n_0 ),
+        .I1(module_y[0]),
+        .I2(module_y[3]),
+        .I3(module_y[4]),
+        .I4(module_y[2]),
+        .I5(module_y[1]),
+        .O(out_VGA_R17_out));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT5 #(
+    .INIT(32'hEEFF2BBD)) 
+    \out_VGA_R[3]_i_6 
+       (.I0(module_y[2]),
+        .I1(module_y[1]),
+        .I2(module_y[0]),
+        .I3(module_y[4]),
+        .I4(module_y[3]),
+        .O(\out_VGA_R[3]_i_6_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT5 #(
+    .INIT(32'h00000004)) 
+    \out_VGA_R[3]_i_7 
+       (.I0(module_y[0]),
+        .I1(module_y[3]),
+        .I2(module_y[4]),
+        .I3(module_y[1]),
+        .I4(module_y[2]),
+        .O(\out_VGA_R[3]_i_7_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT5 #(
+    .INIT(32'h00000004)) 
+    \out_VGA_R[3]_i_8 
+       (.I0(module_x[4]),
+        .I1(module_x[3]),
+        .I2(module_x[0]),
+        .I3(module_x[1]),
+        .I4(module_x[2]),
+        .O(\out_VGA_R[3]_i_8_n_0 ));
   FDRE \out_VGA_R_reg[0] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_R[0]),
+        .D(\out_VGA_R[0]_i_1_n_0 ),
         .Q(out_VGA_R[0]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_VGA_R_reg[1] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_R[1]),
+        .D(\out_VGA_R[1]_i_1_n_0 ),
         .Q(out_VGA_R[1]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_VGA_R_reg[2] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_R[2]),
+        .D(\out_VGA_R[2]_i_1_n_0 ),
         .Q(out_VGA_R[2]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_VGA_R_reg[3] 
        (.C(clk),
         .CE(1'b1),
-        .D(VGA_R[3]),
+        .D(\out_VGA_R[3]_i_1_n_0 ),
         .Q(out_VGA_R[3]),
-        .R(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
+  LUT1 #(
+    .INIT(2'h1)) 
+    \out_module_x[4]_i_1 
+       (.I0(rst_n),
+        .O(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_module_x_reg[0] 
        (.C(clk),
         .CE(1'b1),
         .D(module_x[0]),
         .Q(out_module_x[0]),
-        .R(1'b0));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_module_x_reg[1] 
        (.C(clk),
         .CE(1'b1),
         .D(module_x[1]),
         .Q(out_module_x[1]),
-        .R(1'b0));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_module_x_reg[2] 
        (.C(clk),
         .CE(1'b1),
         .D(module_x[2]),
         .Q(out_module_x[2]),
-        .R(1'b0));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_module_x_reg[3] 
        (.C(clk),
         .CE(1'b1),
         .D(module_x[3]),
         .Q(out_module_x[3]),
-        .R(1'b0));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_module_x_reg[4] 
        (.C(clk),
         .CE(1'b1),
         .D(module_x[4]),
         .Q(out_module_x[4]),
-        .R(1'b0));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_module_y_reg[0] 
        (.C(clk),
         .CE(1'b1),
         .D(module_y[0]),
         .Q(out_module_y[0]),
-        .R(1'b0));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_module_y_reg[1] 
        (.C(clk),
         .CE(1'b1),
         .D(module_y[1]),
         .Q(out_module_y[1]),
-        .R(1'b0));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_module_y_reg[2] 
        (.C(clk),
         .CE(1'b1),
         .D(module_y[2]),
         .Q(out_module_y[2]),
-        .R(1'b0));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_module_y_reg[3] 
        (.C(clk),
         .CE(1'b1),
         .D(module_y[3]),
         .Q(out_module_y[3]),
-        .R(1'b0));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDRE \out_module_y_reg[4] 
        (.C(clk),
         .CE(1'b1),
         .D(module_y[4]),
         .Q(out_module_y[4]),
-        .R(1'b0));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \out_n[2]_i_1 
-       (.I0(rst_n),
-        .O(p_0_in));
+        .R(\out_module_x[4]_i_1_n_0 ));
   FDSE \out_n_reg[0] 
        (.C(clk),
         .CE(1'b1),
         .D(n[0]),
         .Q(out_n[0]),
-        .S(p_0_in));
+        .S(\out_module_x[4]_i_1_n_0 ));
   FDSE \out_n_reg[1] 
        (.C(clk),
         .CE(1'b1),
         .D(n[1]),
         .Q(out_n[1]),
-        .S(p_0_in));
+        .S(\out_module_x[4]_i_1_n_0 ));
   FDSE \out_n_reg[2] 
        (.C(clk),
         .CE(1'b1),
         .D(n[2]),
         .Q(out_n[2]),
-        .S(p_0_in));
+        .S(\out_module_x[4]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hBEAEBEAEBEAEAAAA)) 
+    out_reserved_i_1
+       (.I0(reserved),
+        .I1(n[2]),
+        .I2(n[1]),
+        .I3(n[0]),
+        .I4(out_VGA_R1__9),
+        .I5(out_VGA_R17_out),
+        .O(out_reserved_i_1_n_0));
+  FDRE out_reserved_reg
+       (.C(clk),
+        .CE(1'b1),
+        .D(out_reserved_i_1_n_0),
+        .Q(out_reserved),
+        .R(\out_module_x[4]_i_1_n_0 ));
 endmodule
 `ifndef GLBL
 `define GLBL

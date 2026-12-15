@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Dec 15 17:10:44 2026
+# Process ID: 710294
+# Current directory: /users/local/SECTI/part_1_student_2026
+# Command line: wbtcv -mode batch -source /users/local/SECTI/part_1_student_2026/part_1.tmp/data_processing_v1_0_project/data_processing_v1_0_project.hw/webtalk/labtool_webtalk.tcl -notrace
+# Log file: /users/local/SECTI/part_1_student_2026/webtalk.log
+# Journal file: /users/local/SECTI/part_1_student_2026/webtalk.jou
+#-----------------------------------------------------------
+source /users/local/SECTI/part_1_student_2026/part_1.tmp/data_processing_v1_0_project/data_processing_v1_0_project.hw/webtalk/labtool_webtalk.tcl -notrace

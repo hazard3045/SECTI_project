@@ -64,6 +64,7 @@ ENTITY part_1_reg4_gen_0_0 IS
     VGA_G : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
     VGA_B : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
     reserved : IN STD_LOGIC;
+    mask_id : IN STD_LOGIC_VECTOR(2 DOWNTO 0);
     out_module_x : OUT STD_LOGIC_VECTOR(4 DOWNTO 0);
     out_module_y : OUT STD_LOGIC_VECTOR(4 DOWNTO 0);
     out_n : OUT STD_LOGIC_VECTOR(2 DOWNTO 0);
@@ -78,9 +79,6 @@ ARCHITECTURE part_1_reg4_gen_0_0_arch OF part_1_reg4_gen_0_0 IS
   ATTRIBUTE DowngradeIPIdentifiedWarnings : STRING;
   ATTRIBUTE DowngradeIPIdentifiedWarnings OF part_1_reg4_gen_0_0_arch: ARCHITECTURE IS "yes";
   COMPONENT reg4_gen IS
-    GENERIC (
-      mask : INTEGER
-    );
     PORT (
       clk : IN STD_LOGIC;
       rst_n : IN STD_LOGIC;
@@ -91,6 +89,7 @@ ARCHITECTURE part_1_reg4_gen_0_0_arch OF part_1_reg4_gen_0_0 IS
       VGA_G : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
       VGA_B : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
       reserved : IN STD_LOGIC;
+      mask_id : IN STD_LOGIC_VECTOR(2 DOWNTO 0);
       out_module_x : OUT STD_LOGIC_VECTOR(4 DOWNTO 0);
       out_module_y : OUT STD_LOGIC_VECTOR(4 DOWNTO 0);
       out_n : OUT STD_LOGIC_VECTOR(2 DOWNTO 0);
@@ -110,9 +109,6 @@ ARCHITECTURE part_1_reg4_gen_0_0_arch OF part_1_reg4_gen_0_0 IS
   ATTRIBUTE X_INTERFACE_INFO OF clk: SIGNAL IS "xilinx.com:signal:clock:1.0 clk CLK";
 BEGIN
   U0 : reg4_gen
-    GENERIC MAP (
-      mask => 5
-    )
     PORT MAP (
       clk => clk,
       rst_n => rst_n,
@@ -123,6 +119,7 @@ BEGIN
       VGA_G => VGA_G,
       VGA_B => VGA_B,
       reserved => reserved,
+      mask_id => mask_id,
       out_module_x => out_module_x,
       out_module_y => out_module_y,
       out_n => out_n,

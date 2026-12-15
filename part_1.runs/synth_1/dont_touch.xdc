@@ -9,9 +9,6 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1 || O
 # IP: bd/part_1/ip/part_1_clk_wiz_0_0/part_1_clk_wiz_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_clk_wiz_0_0 || ORIG_REF_NAME==part_1_clk_wiz_0_0} -quiet] -quiet
 
-# IP: bd/part_1/ip/part_1_proc_sys_reset_0_0/part_1_proc_sys_reset_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_proc_sys_reset_0_0 || ORIG_REF_NAME==part_1_proc_sys_reset_0_0} -quiet] -quiet
-
 # IP: bd/part_1/ip/part_1_vga_timing_0_0/part_1_vga_timing_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_vga_timing_0_0 || ORIG_REF_NAME==part_1_vga_timing_0_0} -quiet] -quiet
 
@@ -24,22 +21,49 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_opti
 # IP: bd/part_1/ip/part_1_frame_composition_0_0/part_1_frame_composition_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_frame_composition_0_0 || ORIG_REF_NAME==part_1_frame_composition_0_0} -quiet] -quiet
 
-# IP: bd/part_1/ip/part_1_reg5_gen_0_0/part_1_reg5_gen_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg5_gen_0_0 || ORIG_REF_NAME==part_1_reg5_gen_0_0} -quiet] -quiet
-
-# IP: bd/part_1/ip/part_1_reg4_gen_0_0/part_1_reg4_gen_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg4_gen_0_0 || ORIG_REF_NAME==part_1_reg4_gen_0_0} -quiet] -quiet
-
 # IP: bd/part_1/ip/part_1_reg0_gen_0_0/part_1_reg0_gen_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg0_gen_0_0 || ORIG_REF_NAME==part_1_reg0_gen_0_0} -quiet] -quiet
-
-# IP: bd/part_1/ip/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg1_gen_0_0 || ORIG_REF_NAME==part_1_reg1_gen_0_0} -quiet] -quiet
 
 # IP: bd/part_1/ip/part_1_reg2_gen_0_0/part_1_reg2_gen_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg2_gen_0_0 || ORIG_REF_NAME==part_1_reg2_gen_0_0} -quiet] -quiet
 
 # IP: bd/part_1/ip/part_1_reg3_gen_0_0/part_1_reg3_gen_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg3_gen_0_0 || ORIG_REF_NAME==part_1_reg3_gen_0_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg1_gen_0_0 || ORIG_REF_NAME==part_1_reg1_gen_0_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_processing_system7_0_0/part_1_processing_system7_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_processing_system7_0_0 || ORIG_REF_NAME==part_1_processing_system7_0_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_axi_gpio_0_0 || ORIG_REF_NAME==part_1_axi_gpio_0_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_axi_gpio_1_0 || ORIG_REF_NAME==part_1_axi_gpio_1_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_xbar_0/part_1_xbar_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_xbar_0 || ORIG_REF_NAME==part_1_xbar_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_ps7_0_axi_periph_0/part_1_ps7_0_axi_periph_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_ps7_0_axi_periph_0 || ORIG_REF_NAME==part_1_ps7_0_axi_periph_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_rst_ps7_0_100M_0 || ORIG_REF_NAME==part_1_rst_ps7_0_100M_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_xlconcat_0_0/part_1_xlconcat_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_xlconcat_0_0 || ORIG_REF_NAME==part_1_xlconcat_0_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_reg4_gen_0_0/part_1_reg4_gen_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg4_gen_0_0 || ORIG_REF_NAME==part_1_reg4_gen_0_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_data_processing_0_0/part_1_data_processing_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_data_processing_0_0 || ORIG_REF_NAME==part_1_data_processing_0_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_reg5_gen_0_0/part_1_reg5_gen_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg5_gen_0_0 || ORIG_REF_NAME==part_1_reg5_gen_0_0} -quiet] -quiet
+
+# IP: bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_auto_pc_0 || ORIG_REF_NAME==part_1_auto_pc_0} -quiet] -quiet
 
 # XDC: /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/part_1_ooc.xdc

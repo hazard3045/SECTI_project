@@ -1,7 +1,7 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
--- Date        : Wed Dec  9 09:50:01 2026
+-- Date        : Tue Dec 15 17:19:37 2026
 -- Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 -- Command     : write_vhdl -force -mode funcsim -rename_top decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix -prefix
 --               decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_ part_1_reg5_gen_0_0_sim_netlist.vhdl
@@ -19,22 +19,88 @@ entity decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg5_gen is
     out_VGA_R : out STD_LOGIC_VECTOR ( 3 downto 0 );
     out_VGA_G : out STD_LOGIC_VECTOR ( 3 downto 0 );
     out_VGA_B : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    VGA_R : in STD_LOGIC_VECTOR ( 3 downto 0 );
     clk : in STD_LOGIC;
+    rst_n : in STD_LOGIC;
     VGA_G : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    VGA_R : in STD_LOGIC_VECTOR ( 3 downto 0 );
     VGA_B : in STD_LOGIC_VECTOR ( 3 downto 0 );
-    rst_n : in STD_LOGIC
+    data : in STD_LOGIC;
+    n : in STD_LOGIC_VECTOR ( 2 downto 0 );
+    ready : in STD_LOGIC;
+    reserved : in STD_LOGIC
   );
 end decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg5_gen;
 
 architecture STRUCTURE of decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg5_gen is
+  signal \out_VGA_B[0]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_B[1]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_B[2]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_B[3]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_G[0]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_G[1]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_G[2]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_G[3]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[0]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[1]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[2]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_2_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_3_n_0\ : STD_LOGIC;
   signal p_0_in : STD_LOGIC;
+  attribute SOFT_HLUTNM : string;
+  attribute SOFT_HLUTNM of \out_VGA_B[0]_i_1\ : label is "soft_lutpair4";
+  attribute SOFT_HLUTNM of \out_VGA_B[1]_i_1\ : label is "soft_lutpair4";
+  attribute SOFT_HLUTNM of \out_VGA_B[2]_i_1\ : label is "soft_lutpair5";
+  attribute SOFT_HLUTNM of \out_VGA_B[3]_i_1\ : label is "soft_lutpair5";
+  attribute SOFT_HLUTNM of \out_VGA_G[0]_i_1\ : label is "soft_lutpair1";
+  attribute SOFT_HLUTNM of \out_VGA_G[1]_i_1\ : label is "soft_lutpair1";
+  attribute SOFT_HLUTNM of \out_VGA_G[2]_i_1\ : label is "soft_lutpair0";
+  attribute SOFT_HLUTNM of \out_VGA_G[3]_i_1\ : label is "soft_lutpair0";
+  attribute SOFT_HLUTNM of \out_VGA_R[0]_i_1\ : label is "soft_lutpair2";
+  attribute SOFT_HLUTNM of \out_VGA_R[1]_i_1\ : label is "soft_lutpair2";
+  attribute SOFT_HLUTNM of \out_VGA_R[2]_i_1\ : label is "soft_lutpair3";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_2\ : label is "soft_lutpair3";
 begin
+\out_VGA_B[0]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_B(0),
+      O => \out_VGA_B[0]_i_1_n_0\
+    );
+\out_VGA_B[1]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_B(1),
+      O => \out_VGA_B[1]_i_1_n_0\
+    );
+\out_VGA_B[2]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_B(2),
+      O => \out_VGA_B[2]_i_1_n_0\
+    );
+\out_VGA_B[3]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_B(3),
+      O => \out_VGA_B[3]_i_1_n_0\
+    );
 \out_VGA_B_reg[0]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => '1',
-      D => VGA_B(0),
+      D => \out_VGA_B[0]_i_1_n_0\,
       Q => out_VGA_B(0),
       R => p_0_in
     );
@@ -42,7 +108,7 @@ begin
      port map (
       C => clk,
       CE => '1',
-      D => VGA_B(1),
+      D => \out_VGA_B[1]_i_1_n_0\,
       Q => out_VGA_B(1),
       R => p_0_in
     );
@@ -50,7 +116,7 @@ begin
      port map (
       C => clk,
       CE => '1',
-      D => VGA_B(2),
+      D => \out_VGA_B[2]_i_1_n_0\,
       Q => out_VGA_B(2),
       R => p_0_in
     );
@@ -58,15 +124,51 @@ begin
      port map (
       C => clk,
       CE => '1',
-      D => VGA_B(3),
+      D => \out_VGA_B[3]_i_1_n_0\,
       Q => out_VGA_B(3),
       R => p_0_in
+    );
+\out_VGA_G[0]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_G(0),
+      O => \out_VGA_G[0]_i_1_n_0\
+    );
+\out_VGA_G[1]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_G(1),
+      O => \out_VGA_G[1]_i_1_n_0\
+    );
+\out_VGA_G[2]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_G(2),
+      O => \out_VGA_G[2]_i_1_n_0\
+    );
+\out_VGA_G[3]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_G(3),
+      O => \out_VGA_G[3]_i_1_n_0\
     );
 \out_VGA_G_reg[0]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => '1',
-      D => VGA_G(0),
+      D => \out_VGA_G[0]_i_1_n_0\,
       Q => out_VGA_G(0),
       R => p_0_in
     );
@@ -74,7 +176,7 @@ begin
      port map (
       C => clk,
       CE => '1',
-      D => VGA_G(1),
+      D => \out_VGA_G[1]_i_1_n_0\,
       Q => out_VGA_G(1),
       R => p_0_in
     );
@@ -82,7 +184,7 @@ begin
      port map (
       C => clk,
       CE => '1',
-      D => VGA_G(2),
+      D => \out_VGA_G[2]_i_1_n_0\,
       Q => out_VGA_G(2),
       R => p_0_in
     );
@@ -90,9 +192,36 @@ begin
      port map (
       C => clk,
       CE => '1',
-      D => VGA_G(3),
+      D => \out_VGA_G[3]_i_1_n_0\,
       Q => out_VGA_G(3),
       R => p_0_in
+    );
+\out_VGA_R[0]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_R(0),
+      O => \out_VGA_R[0]_i_1_n_0\
+    );
+\out_VGA_R[1]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_R(1),
+      O => \out_VGA_R[1]_i_1_n_0\
+    );
+\out_VGA_R[2]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_R(2),
+      O => \out_VGA_R[2]_i_1_n_0\
     );
 \out_VGA_R[3]_i_1\: unisim.vcomponents.LUT1
     generic map(
@@ -102,11 +231,33 @@ begin
       I0 => rst_n,
       O => p_0_in
     );
+\out_VGA_R[3]_i_2\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_3_n_0\,
+      I1 => VGA_R(3),
+      O => \out_VGA_R[3]_i_2_n_0\
+    );
+\out_VGA_R[3]_i_3\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"0000000020000000"
+    )
+        port map (
+      I0 => data,
+      I1 => n(1),
+      I2 => n(0),
+      I3 => n(2),
+      I4 => ready,
+      I5 => reserved,
+      O => \out_VGA_R[3]_i_3_n_0\
+    );
 \out_VGA_R_reg[0]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => '1',
-      D => VGA_R(0),
+      D => \out_VGA_R[0]_i_1_n_0\,
       Q => out_VGA_R(0),
       R => p_0_in
     );
@@ -114,7 +265,7 @@ begin
      port map (
       C => clk,
       CE => '1',
-      D => VGA_R(1),
+      D => \out_VGA_R[1]_i_1_n_0\,
       Q => out_VGA_R(1),
       R => p_0_in
     );
@@ -122,7 +273,7 @@ begin
      port map (
       C => clk,
       CE => '1',
-      D => VGA_R(2),
+      D => \out_VGA_R[2]_i_1_n_0\,
       Q => out_VGA_R(2),
       R => p_0_in
     );
@@ -130,7 +281,7 @@ begin
      port map (
       C => clk,
       CE => '1',
-      D => VGA_R(3),
+      D => \out_VGA_R[3]_i_2_n_0\,
       Q => out_VGA_R(3),
       R => p_0_in
     );
@@ -150,9 +301,13 @@ entity decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix is
     VGA_G : in STD_LOGIC_VECTOR ( 3 downto 0 );
     VGA_B : in STD_LOGIC_VECTOR ( 3 downto 0 );
     reserved : in STD_LOGIC;
+    data : in STD_LOGIC;
+    ready : in STD_LOGIC;
     out_VGA_R : out STD_LOGIC_VECTOR ( 3 downto 0 );
     out_VGA_G : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    out_VGA_B : out STD_LOGIC_VECTOR ( 3 downto 0 )
+    out_VGA_B : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    addrx : out STD_LOGIC_VECTOR ( 4 downto 0 );
+    addry : out STD_LOGIC_VECTOR ( 4 downto 0 )
   );
   attribute NotValidForBitStream : boolean;
   attribute NotValidForBitStream of decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix : entity is true;
@@ -167,6 +322,8 @@ entity decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix is
 end decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix;
 
 architecture STRUCTURE of decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix is
+  signal \^module_x\ : STD_LOGIC_VECTOR ( 4 downto 0 );
+  signal \^module_y\ : STD_LOGIC_VECTOR ( 4 downto 0 );
   attribute x_interface_info : string;
   attribute x_interface_info of clk : signal is "xilinx.com:signal:clock:1.0 clk CLK";
   attribute x_interface_parameter : string;
@@ -174,15 +331,23 @@ architecture STRUCTURE of decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix is
   attribute x_interface_info of rst_n : signal is "xilinx.com:signal:reset:1.0 rst_n RST";
   attribute x_interface_parameter of rst_n : signal is "XIL_INTERFACENAME rst_n, POLARITY ACTIVE_LOW, INSERT_VIP 0";
 begin
+  \^module_x\(4 downto 0) <= module_x(4 downto 0);
+  \^module_y\(4 downto 0) <= module_y(4 downto 0);
+  addrx(4 downto 0) <= \^module_x\(4 downto 0);
+  addry(4 downto 0) <= \^module_y\(4 downto 0);
 U0: entity work.decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg5_gen
      port map (
       VGA_B(3 downto 0) => VGA_B(3 downto 0),
       VGA_G(3 downto 0) => VGA_G(3 downto 0),
       VGA_R(3 downto 0) => VGA_R(3 downto 0),
       clk => clk,
+      data => data,
+      n(2 downto 0) => n(2 downto 0),
       out_VGA_B(3 downto 0) => out_VGA_B(3 downto 0),
       out_VGA_G(3 downto 0) => out_VGA_G(3 downto 0),
       out_VGA_R(3 downto 0) => out_VGA_R(3 downto 0),
+      ready => ready,
+      reserved => reserved,
       rst_n => rst_n
     );
 end STRUCTURE;

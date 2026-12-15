@@ -64,6 +64,7 @@ ENTITY part_1_reg4_gen_0_0 IS
     VGA_G : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
     VGA_B : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
     reserved : IN STD_LOGIC;
+    mask_id : IN STD_LOGIC_VECTOR(2 DOWNTO 0);
     out_module_x : OUT STD_LOGIC_VECTOR(4 DOWNTO 0);
     out_module_y : OUT STD_LOGIC_VECTOR(4 DOWNTO 0);
     out_n : OUT STD_LOGIC_VECTOR(2 DOWNTO 0);
@@ -88,6 +89,7 @@ ARCHITECTURE part_1_reg4_gen_0_0_arch OF part_1_reg4_gen_0_0 IS
       VGA_G : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
       VGA_B : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
       reserved : IN STD_LOGIC;
+      mask_id : IN STD_LOGIC_VECTOR(2 DOWNTO 0);
       out_module_x : OUT STD_LOGIC_VECTOR(4 DOWNTO 0);
       out_module_y : OUT STD_LOGIC_VECTOR(4 DOWNTO 0);
       out_n : OUT STD_LOGIC_VECTOR(2 DOWNTO 0);
@@ -117,6 +119,7 @@ BEGIN
       VGA_G => VGA_G,
       VGA_B => VGA_B,
       reserved => reserved,
+      mask_id => mask_id,
       out_module_x => out_module_x,
       out_module_y => out_module_y,
       out_n => out_n,

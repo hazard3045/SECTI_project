@@ -1,7 +1,7 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
--- Date        : Wed Nov 25 16:43:44 2026
+-- Date        : Tue Dec  1 16:14:10 2026
 -- Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 -- Command     : write_vhdl -force -mode funcsim
 --               /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_vga_timing_0_0/part_1_vga_timing_0_0_sim_netlist.vhdl
@@ -17,11 +17,12 @@ use UNISIM.VCOMPONENTS.ALL;
 entity part_1_vga_timing_0_0_vga_timing is
   port (
     Q : out STD_LOGIC_VECTOR ( 9 downto 0 );
-    \vcounter_reg[9]_0\ : out STD_LOGIC_VECTOR ( 9 downto 0 );
     ven : out STD_LOGIC;
+    \vcounter_reg[9]_0\ : out STD_LOGIC_VECTOR ( 9 downto 0 );
+    vsync : out STD_LOGIC;
     hsync : out STD_LOGIC;
-    clk : in STD_LOGIC;
-    rst_n : in STD_LOGIC
+    rst_n : in STD_LOGIC;
+    clk : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
   attribute ORIG_REF_NAME of part_1_vga_timing_0_0_vga_timing : entity is "vga_timing";
@@ -30,178 +31,146 @@ end part_1_vga_timing_0_0_vga_timing;
 architecture STRUCTURE of part_1_vga_timing_0_0_vga_timing is
   signal \^q\ : STD_LOGIC_VECTOR ( 9 downto 0 );
   signal hcounter : STD_LOGIC_VECTOR ( 9 downto 0 );
-  signal \hcounter[0]_i_2_n_0\ : STD_LOGIC;
-  signal \hcounter[5]_i_2_n_0\ : STD_LOGIC;
+  signal \hcounter[4]_i_1_n_0\ : STD_LOGIC;
   signal \hcounter[9]_i_3_n_0\ : STD_LOGIC;
   signal hsync_INST_0_i_1_n_0 : STD_LOGIC;
-  signal hsync_INST_0_i_2_n_0 : STD_LOGIC;
-  signal hsync_INST_0_i_3_n_0 : STD_LOGIC;
-  signal hsync_INST_0_i_4_n_0 : STD_LOGIC;
   signal p_0_in : STD_LOGIC;
   signal vcounter : STD_LOGIC;
   signal \vcounter[0]_i_1_n_0\ : STD_LOGIC;
   signal \vcounter[1]_i_1_n_0\ : STD_LOGIC;
   signal \vcounter[2]_i_1_n_0\ : STD_LOGIC;
   signal \vcounter[3]_i_1_n_0\ : STD_LOGIC;
+  signal \vcounter[3]_i_2_n_0\ : STD_LOGIC;
   signal \vcounter[4]_i_1_n_0\ : STD_LOGIC;
   signal \vcounter[5]_i_1_n_0\ : STD_LOGIC;
-  signal \vcounter[5]_i_2_n_0\ : STD_LOGIC;
   signal \vcounter[6]_i_1_n_0\ : STD_LOGIC;
   signal \vcounter[7]_i_1_n_0\ : STD_LOGIC;
   signal \vcounter[8]_i_1_n_0\ : STD_LOGIC;
+  signal \vcounter[8]_i_2_n_0\ : STD_LOGIC;
   signal \vcounter[9]_i_2_n_0\ : STD_LOGIC;
   signal \vcounter[9]_i_3_n_0\ : STD_LOGIC;
   signal \vcounter[9]_i_4_n_0\ : STD_LOGIC;
   signal \vcounter[9]_i_5_n_0\ : STD_LOGIC;
   signal \^vcounter_reg[9]_0\ : STD_LOGIC_VECTOR ( 9 downto 0 );
-  signal ven_INST_0_i_1_n_0 : STD_LOGIC;
-  signal ven_INST_0_i_2_n_0 : STD_LOGIC;
+  signal vsync_INST_0_i_1_n_0 : STD_LOGIC;
+  signal vsync_INST_0_i_2_n_0 : STD_LOGIC;
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \hcounter[0]_i_2\ : label is "soft_lutpair6";
-  attribute SOFT_HLUTNM of \hcounter[1]_i_1\ : label is "soft_lutpair7";
-  attribute SOFT_HLUTNM of \hcounter[2]_i_1\ : label is "soft_lutpair0";
-  attribute SOFT_HLUTNM of \hcounter[3]_i_1\ : label is "soft_lutpair0";
-  attribute SOFT_HLUTNM of \hcounter[5]_i_1\ : label is "soft_lutpair7";
-  attribute SOFT_HLUTNM of \hcounter[5]_i_2\ : label is "soft_lutpair2";
-  attribute SOFT_HLUTNM of \hcounter[7]_i_1\ : label is "soft_lutpair1";
-  attribute SOFT_HLUTNM of \hcounter[8]_i_1\ : label is "soft_lutpair1";
-  attribute SOFT_HLUTNM of hsync_INST_0_i_2 : label is "soft_lutpair6";
-  attribute SOFT_HLUTNM of hsync_INST_0_i_3 : label is "soft_lutpair2";
-  attribute SOFT_HLUTNM of \vcounter[0]_i_1\ : label is "soft_lutpair5";
-  attribute SOFT_HLUTNM of \vcounter[1]_i_1\ : label is "soft_lutpair8";
-  attribute SOFT_HLUTNM of \vcounter[2]_i_1\ : label is "soft_lutpair3";
-  attribute SOFT_HLUTNM of \vcounter[3]_i_1\ : label is "soft_lutpair3";
-  attribute SOFT_HLUTNM of \vcounter[5]_i_1\ : label is "soft_lutpair8";
-  attribute SOFT_HLUTNM of \vcounter[5]_i_2\ : label is "soft_lutpair5";
+  attribute SOFT_HLUTNM of \hcounter[0]_i_1\ : label is "soft_lutpair8";
+  attribute SOFT_HLUTNM of \hcounter[1]_i_1\ : label is "soft_lutpair8";
+  attribute SOFT_HLUTNM of \hcounter[2]_i_1\ : label is "soft_lutpair6";
+  attribute SOFT_HLUTNM of \hcounter[3]_i_1\ : label is "soft_lutpair6";
+  attribute SOFT_HLUTNM of \hcounter[4]_i_1\ : label is "soft_lutpair1";
+  attribute SOFT_HLUTNM of \hcounter[6]_i_1\ : label is "soft_lutpair3";
+  attribute SOFT_HLUTNM of \hcounter[7]_i_1\ : label is "soft_lutpair3";
+  attribute SOFT_HLUTNM of \hcounter[9]_i_3\ : label is "soft_lutpair1";
+  attribute SOFT_HLUTNM of \vcounter[1]_i_1\ : label is "soft_lutpair2";
+  attribute SOFT_HLUTNM of \vcounter[2]_i_1\ : label is "soft_lutpair2";
+  attribute SOFT_HLUTNM of \vcounter[3]_i_2\ : label is "soft_lutpair7";
+  attribute SOFT_HLUTNM of \vcounter[4]_i_1\ : label is "soft_lutpair0";
+  attribute SOFT_HLUTNM of \vcounter[6]_i_1\ : label is "soft_lutpair5";
   attribute SOFT_HLUTNM of \vcounter[7]_i_1\ : label is "soft_lutpair4";
   attribute SOFT_HLUTNM of \vcounter[8]_i_1\ : label is "soft_lutpair4";
+  attribute SOFT_HLUTNM of \vcounter[9]_i_3\ : label is "soft_lutpair0";
+  attribute SOFT_HLUTNM of \vcounter[9]_i_4\ : label is "soft_lutpair7";
+  attribute SOFT_HLUTNM of vsync_INST_0_i_2 : label is "soft_lutpair5";
 begin
   Q(9 downto 0) <= \^q\(9 downto 0);
   \vcounter_reg[9]_0\(9 downto 0) <= \^vcounter_reg[9]_0\(9 downto 0);
-\hcounter[0]_i_1\: unisim.vcomponents.LUT6
+\hcounter[0]_i_1\: unisim.vcomponents.LUT1
     generic map(
-      INIT => X"00000000FFFFFFFB"
+      INIT => X"1"
     )
         port map (
-      I0 => \hcounter[0]_i_2_n_0\,
-      I1 => \^q\(8),
-      I2 => \^q\(4),
-      I3 => \^q\(7),
-      I4 => \^q\(6),
-      I5 => \^q\(0),
+      I0 => \^q\(0),
       O => hcounter(0)
     );
-\hcounter[0]_i_2\: unisim.vcomponents.LUT5
+\hcounter[1]_i_1\: unisim.vcomponents.LUT2
     generic map(
-      INIT => X"FFFFEFFF"
+      INIT => X"6"
+    )
+        port map (
+      I0 => \^q\(1),
+      I1 => \^q\(0),
+      O => hcounter(1)
+    );
+\hcounter[2]_i_1\: unisim.vcomponents.LUT3
+    generic map(
+      INIT => X"6A"
     )
         port map (
       I0 => \^q\(2),
-      I1 => \^q\(3),
-      I2 => \^q\(5),
-      I3 => \^q\(9),
-      I4 => \^q\(1),
-      O => \hcounter[0]_i_2_n_0\
-    );
-\hcounter[1]_i_1\: unisim.vcomponents.LUT3
-    generic map(
-      INIT => X"28"
-    )
-        port map (
-      I0 => \hcounter[9]_i_3_n_0\,
       I1 => \^q\(1),
       I2 => \^q\(0),
-      O => hcounter(1)
-    );
-\hcounter[2]_i_1\: unisim.vcomponents.LUT4
-    generic map(
-      INIT => X"2888"
-    )
-        port map (
-      I0 => \hcounter[9]_i_3_n_0\,
-      I1 => \^q\(2),
-      I2 => \^q\(0),
-      I3 => \^q\(1),
       O => hcounter(2)
     );
-\hcounter[3]_i_1\: unisim.vcomponents.LUT5
+\hcounter[3]_i_1\: unisim.vcomponents.LUT4
     generic map(
-      INIT => X"28888888"
-    )
-        port map (
-      I0 => \hcounter[9]_i_3_n_0\,
-      I1 => \^q\(3),
-      I2 => \^q\(1),
-      I3 => \^q\(0),
-      I4 => \^q\(2),
-      O => hcounter(3)
-    );
-\hcounter[4]_i_1\: unisim.vcomponents.LUT6
-    generic map(
-      INIT => X"2888888888888888"
-    )
-        port map (
-      I0 => \hcounter[9]_i_3_n_0\,
-      I1 => \^q\(4),
-      I2 => \^q\(2),
-      I3 => \^q\(0),
-      I4 => \^q\(1),
-      I5 => \^q\(3),
-      O => hcounter(4)
-    );
-\hcounter[5]_i_1\: unisim.vcomponents.LUT3
-    generic map(
-      INIT => X"82"
-    )
-        port map (
-      I0 => \hcounter[9]_i_3_n_0\,
-      I1 => \^q\(5),
-      I2 => \hcounter[5]_i_2_n_0\,
-      O => hcounter(5)
-    );
-\hcounter[5]_i_2\: unisim.vcomponents.LUT5
-    generic map(
-      INIT => X"7FFFFFFF"
+      INIT => X"6AAA"
     )
         port map (
       I0 => \^q\(3),
-      I1 => \^q\(1),
-      I2 => \^q\(0),
+      I1 => \^q\(0),
+      I2 => \^q\(1),
       I3 => \^q\(2),
-      I4 => \^q\(4),
-      O => \hcounter[5]_i_2_n_0\
+      O => hcounter(3)
+    );
+\hcounter[4]_i_1\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"6AAAAAAA"
+    )
+        port map (
+      I0 => \^q\(4),
+      I1 => \^q\(3),
+      I2 => \^q\(0),
+      I3 => \^q\(1),
+      I4 => \^q\(2),
+      O => \hcounter[4]_i_1_n_0\
+    );
+\hcounter[5]_i_1\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"0000FFFFFFDF0000"
+    )
+        port map (
+      I0 => \^q\(9),
+      I1 => \^q\(7),
+      I2 => \^q\(8),
+      I3 => \^q\(6),
+      I4 => \hcounter[9]_i_3_n_0\,
+      I5 => \^q\(5),
+      O => hcounter(5)
     );
 \hcounter[6]_i_1\: unisim.vcomponents.LUT3
     generic map(
-      INIT => X"82"
+      INIT => X"6A"
     )
         port map (
-      I0 => \hcounter[9]_i_3_n_0\,
-      I1 => \^q\(6),
-      I2 => ven_INST_0_i_2_n_0,
+      I0 => \^q\(6),
+      I1 => \hcounter[9]_i_3_n_0\,
+      I2 => \^q\(5),
       O => hcounter(6)
     );
 \hcounter[7]_i_1\: unisim.vcomponents.LUT4
     generic map(
-      INIT => X"8828"
+      INIT => X"6AAA"
     )
         port map (
-      I0 => \hcounter[9]_i_3_n_0\,
-      I1 => \^q\(7),
-      I2 => \^q\(6),
-      I3 => ven_INST_0_i_2_n_0,
+      I0 => \^q\(7),
+      I1 => \^q\(6),
+      I2 => \^q\(5),
+      I3 => \hcounter[9]_i_3_n_0\,
       O => hcounter(7)
     );
-\hcounter[8]_i_1\: unisim.vcomponents.LUT5
+\hcounter[8]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"88882888"
+      INIT => X"7FFD80007FFF8000"
     )
         port map (
       I0 => \hcounter[9]_i_3_n_0\,
-      I1 => \^q\(8),
-      I2 => \^q\(7),
-      I3 => \^q\(6),
-      I4 => ven_INST_0_i_2_n_0,
+      I1 => \^q\(5),
+      I2 => \^q\(6),
+      I3 => \^q\(7),
+      I4 => \^q\(8),
+      I5 => \^q\(9),
       O => hcounter(8)
     );
 \hcounter[9]_i_1\: unisim.vcomponents.LUT1
@@ -214,28 +183,27 @@ begin
     );
 \hcounter[9]_i_2\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"8888888828888888"
+      INIT => X"6AAAAAAAAA8AAAAA"
     )
         port map (
-      I0 => \hcounter[9]_i_3_n_0\,
-      I1 => \^q\(9),
-      I2 => \^q\(6),
+      I0 => \^q\(9),
+      I1 => \^q\(6),
+      I2 => \^q\(8),
       I3 => \^q\(7),
-      I4 => \^q\(8),
-      I5 => ven_INST_0_i_2_n_0,
+      I4 => \hcounter[9]_i_3_n_0\,
+      I5 => \^q\(5),
       O => hcounter(9)
     );
-\hcounter[9]_i_3\: unisim.vcomponents.LUT6
+\hcounter[9]_i_3\: unisim.vcomponents.LUT5
     generic map(
-      INIT => X"FFFFFFFFFFFFFFFB"
+      INIT => X"80000000"
     )
         port map (
-      I0 => \hcounter[0]_i_2_n_0\,
-      I1 => \^q\(8),
-      I2 => \^q\(4),
-      I3 => \^q\(7),
-      I4 => \^q\(6),
-      I5 => \^q\(0),
+      I0 => \^q\(4),
+      I1 => \^q\(3),
+      I2 => \^q\(0),
+      I3 => \^q\(1),
+      I4 => \^q\(2),
       O => \hcounter[9]_i_3_n_0\
     );
 \hcounter_reg[0]\: unisim.vcomponents.FDRE
@@ -289,7 +257,7 @@ begin
         port map (
       C => clk,
       CE => '1',
-      D => hcounter(4),
+      D => \hcounter[4]_i_1_n_0\,
       Q => \^q\(4),
       R => p_0_in
     );
@@ -350,202 +318,140 @@ begin
     );
 hsync_INST_0: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"AAAAAAAAABAFAAAA"
+      INIT => X"BFBFBFFFFFBFBFBF"
     )
         port map (
-      I0 => hsync_INST_0_i_1_n_0,
-      I1 => \^q\(0),
-      I2 => hsync_INST_0_i_2_n_0,
-      I3 => \^q\(1),
-      I4 => \^q\(7),
-      I5 => \^q\(8),
+      I0 => \^q\(8),
+      I1 => \^q\(7),
+      I2 => \^q\(9),
+      I3 => \^q\(6),
+      I4 => \^q\(5),
+      I5 => hsync_INST_0_i_1_n_0,
       O => hsync
     );
-hsync_INST_0_i_1: unisim.vcomponents.LUT6
+hsync_INST_0_i_1: unisim.vcomponents.LUT3
     generic map(
-      INIT => X"5FF8000000000000"
-    )
-        port map (
-      I0 => \^q\(4),
-      I1 => hsync_INST_0_i_3_n_0,
-      I2 => \^q\(6),
-      I3 => \^q\(5),
-      I4 => \^q\(9),
-      I5 => hsync_INST_0_i_4_n_0,
-      O => hsync_INST_0_i_1_n_0
-    );
-hsync_INST_0_i_2: unisim.vcomponents.LUT4
-    generic map(
-      INIT => X"FFF7"
-    )
-        port map (
-      I0 => \^q\(9),
-      I1 => \^q\(5),
-      I2 => \^q\(3),
-      I3 => \^q\(2),
-      O => hsync_INST_0_i_2_n_0
-    );
-hsync_INST_0_i_3: unisim.vcomponents.LUT2
-    generic map(
-      INIT => X"E"
+      INIT => X"1F"
     )
         port map (
       I0 => \^q\(2),
       I1 => \^q\(3),
-      O => hsync_INST_0_i_3_n_0
+      I2 => \^q\(4),
+      O => hsync_INST_0_i_1_n_0
     );
-hsync_INST_0_i_4: unisim.vcomponents.LUT2
+\vcounter[0]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"2"
-    )
-        port map (
-      I0 => \^q\(7),
-      I1 => \^q\(8),
-      O => hsync_INST_0_i_4_n_0
-    );
-\vcounter[0]_i_1\: unisim.vcomponents.LUT1
-    generic map(
-      INIT => X"1"
-    )
-        port map (
-      I0 => \^vcounter_reg[9]_0\(0),
-      O => \vcounter[0]_i_1_n_0\
-    );
-\vcounter[1]_i_1\: unisim.vcomponents.LUT3
-    generic map(
-      INIT => X"28"
-    )
-        port map (
-      I0 => \vcounter[9]_i_3_n_0\,
-      I1 => \^vcounter_reg[9]_0\(1),
-      I2 => \^vcounter_reg[9]_0\(0),
-      O => \vcounter[1]_i_1_n_0\
-    );
-\vcounter[2]_i_1\: unisim.vcomponents.LUT4
-    generic map(
-      INIT => X"2888"
-    )
-        port map (
-      I0 => \vcounter[9]_i_3_n_0\,
-      I1 => \^vcounter_reg[9]_0\(2),
-      I2 => \^vcounter_reg[9]_0\(0),
-      I3 => \^vcounter_reg[9]_0\(1),
-      O => \vcounter[2]_i_1_n_0\
-    );
-\vcounter[3]_i_1\: unisim.vcomponents.LUT5
-    generic map(
-      INIT => X"28888888"
-    )
-        port map (
-      I0 => \vcounter[9]_i_3_n_0\,
-      I1 => \^vcounter_reg[9]_0\(3),
-      I2 => \^vcounter_reg[9]_0\(1),
-      I3 => \^vcounter_reg[9]_0\(2),
-      I4 => \^vcounter_reg[9]_0\(0),
-      O => \vcounter[3]_i_1_n_0\
-    );
-\vcounter[4]_i_1\: unisim.vcomponents.LUT6
-    generic map(
-      INIT => X"2888888888888888"
-    )
-        port map (
-      I0 => \vcounter[9]_i_3_n_0\,
-      I1 => \^vcounter_reg[9]_0\(4),
-      I2 => \^vcounter_reg[9]_0\(3),
-      I3 => \^vcounter_reg[9]_0\(0),
-      I4 => \^vcounter_reg[9]_0\(2),
-      I5 => \^vcounter_reg[9]_0\(1),
-      O => \vcounter[4]_i_1_n_0\
-    );
-\vcounter[5]_i_1\: unisim.vcomponents.LUT3
-    generic map(
-      INIT => X"82"
-    )
-        port map (
-      I0 => \vcounter[9]_i_3_n_0\,
-      I1 => \^vcounter_reg[9]_0\(5),
-      I2 => \vcounter[5]_i_2_n_0\,
-      O => \vcounter[5]_i_1_n_0\
-    );
-\vcounter[5]_i_2\: unisim.vcomponents.LUT5
-    generic map(
-      INIT => X"7FFFFFFF"
-    )
-        port map (
-      I0 => \^vcounter_reg[9]_0\(1),
-      I1 => \^vcounter_reg[9]_0\(2),
-      I2 => \^vcounter_reg[9]_0\(0),
-      I3 => \^vcounter_reg[9]_0\(3),
-      I4 => \^vcounter_reg[9]_0\(4),
-      O => \vcounter[5]_i_2_n_0\
-    );
-\vcounter[6]_i_1\: unisim.vcomponents.LUT3
-    generic map(
-      INIT => X"28"
-    )
-        port map (
-      I0 => \vcounter[9]_i_3_n_0\,
-      I1 => \^vcounter_reg[9]_0\(6),
-      I2 => \vcounter[9]_i_4_n_0\,
-      O => \vcounter[6]_i_1_n_0\
-    );
-\vcounter[7]_i_1\: unisim.vcomponents.LUT4
-    generic map(
-      INIT => X"2888"
-    )
-        port map (
-      I0 => \vcounter[9]_i_3_n_0\,
-      I1 => \^vcounter_reg[9]_0\(7),
-      I2 => \vcounter[9]_i_4_n_0\,
-      I3 => \^vcounter_reg[9]_0\(6),
-      O => \vcounter[7]_i_1_n_0\
-    );
-\vcounter[8]_i_1\: unisim.vcomponents.LUT5
-    generic map(
-      INIT => X"28888888"
-    )
-        port map (
-      I0 => \vcounter[9]_i_3_n_0\,
-      I1 => \^vcounter_reg[9]_0\(8),
-      I2 => \vcounter[9]_i_4_n_0\,
-      I3 => \^vcounter_reg[9]_0\(7),
-      I4 => \^vcounter_reg[9]_0\(6),
-      O => \vcounter[8]_i_1_n_0\
-    );
-\vcounter[9]_i_1\: unisim.vcomponents.LUT1
-    generic map(
-      INIT => X"1"
-    )
-        port map (
-      I0 => \hcounter[9]_i_3_n_0\,
-      O => vcounter
-    );
-\vcounter[9]_i_2\: unisim.vcomponents.LUT6
-    generic map(
-      INIT => X"2888888888888888"
-    )
-        port map (
-      I0 => \vcounter[9]_i_3_n_0\,
-      I1 => \^vcounter_reg[9]_0\(9),
-      I2 => \^vcounter_reg[9]_0\(6),
-      I3 => \^vcounter_reg[9]_0\(7),
-      I4 => \^vcounter_reg[9]_0\(8),
-      I5 => \vcounter[9]_i_4_n_0\,
-      O => \vcounter[9]_i_2_n_0\
-    );
-\vcounter[9]_i_3\: unisim.vcomponents.LUT5
-    generic map(
-      INIT => X"FFFFFFFE"
+      INIT => X"00000000FFFFFFDF"
     )
         port map (
       I0 => \vcounter[9]_i_5_n_0\,
-      I1 => \^vcounter_reg[9]_0\(6),
-      I2 => \^vcounter_reg[9]_0\(7),
+      I1 => \^vcounter_reg[9]_0\(1),
+      I2 => \^vcounter_reg[9]_0\(3),
       I3 => \^vcounter_reg[9]_0\(4),
       I4 => \^vcounter_reg[9]_0\(5),
-      O => \vcounter[9]_i_3_n_0\
+      I5 => \^vcounter_reg[9]_0\(0),
+      O => \vcounter[0]_i_1_n_0\
     );
-\vcounter[9]_i_4\: unisim.vcomponents.LUT6
+\vcounter[1]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(1),
+      I1 => \^vcounter_reg[9]_0\(0),
+      O => \vcounter[1]_i_1_n_0\
+    );
+\vcounter[2]_i_1\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"6A6C6A6A"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(2),
+      I1 => \^vcounter_reg[9]_0\(0),
+      I2 => \^vcounter_reg[9]_0\(1),
+      I3 => \vcounter[3]_i_2_n_0\,
+      I4 => \vcounter[9]_i_5_n_0\,
+      O => \vcounter[2]_i_1_n_0\
+    );
+\vcounter[3]_i_1\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"66AAAFA066AAAAAA"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(3),
+      I1 => \^vcounter_reg[9]_0\(2),
+      I2 => \vcounter[3]_i_2_n_0\,
+      I3 => \^vcounter_reg[9]_0\(0),
+      I4 => \^vcounter_reg[9]_0\(1),
+      I5 => \vcounter[9]_i_5_n_0\,
+      O => \vcounter[3]_i_1_n_0\
+    );
+\vcounter[3]_i_2\: unisim.vcomponents.LUT3
+    generic map(
+      INIT => X"EF"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(5),
+      I1 => \^vcounter_reg[9]_0\(4),
+      I2 => \^vcounter_reg[9]_0\(3),
+      O => \vcounter[3]_i_2_n_0\
+    );
+\vcounter[4]_i_1\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"6AAAAAAA"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(4),
+      I1 => \^vcounter_reg[9]_0\(1),
+      I2 => \^vcounter_reg[9]_0\(0),
+      I3 => \^vcounter_reg[9]_0\(2),
+      I4 => \^vcounter_reg[9]_0\(3),
+      O => \vcounter[4]_i_1_n_0\
+    );
+\vcounter[5]_i_1\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"7FFFFFFF80000000"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(1),
+      I1 => \^vcounter_reg[9]_0\(0),
+      I2 => \^vcounter_reg[9]_0\(2),
+      I3 => \^vcounter_reg[9]_0\(3),
+      I4 => \^vcounter_reg[9]_0\(4),
+      I5 => \^vcounter_reg[9]_0\(5),
+      O => \vcounter[5]_i_1_n_0\
+    );
+\vcounter[6]_i_1\: unisim.vcomponents.LUT2
+    generic map(
+      INIT => X"6"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(6),
+      I1 => \vcounter[8]_i_2_n_0\,
+      O => \vcounter[6]_i_1_n_0\
+    );
+\vcounter[7]_i_1\: unisim.vcomponents.LUT3
+    generic map(
+      INIT => X"6A"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(7),
+      I1 => \vcounter[8]_i_2_n_0\,
+      I2 => \^vcounter_reg[9]_0\(6),
+      O => \vcounter[7]_i_1_n_0\
+    );
+\vcounter[8]_i_1\: unisim.vcomponents.LUT4
+    generic map(
+      INIT => X"6AAA"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(8),
+      I1 => \^vcounter_reg[9]_0\(6),
+      I2 => \vcounter[8]_i_2_n_0\,
+      I3 => \^vcounter_reg[9]_0\(7),
+      O => \vcounter[8]_i_1_n_0\
+    );
+\vcounter[8]_i_2\: unisim.vcomponents.LUT6
     generic map(
       INIT => X"8000000000000000"
     )
@@ -553,22 +459,70 @@ hsync_INST_0_i_4: unisim.vcomponents.LUT2
       I0 => \^vcounter_reg[9]_0\(5),
       I1 => \^vcounter_reg[9]_0\(4),
       I2 => \^vcounter_reg[9]_0\(3),
-      I3 => \^vcounter_reg[9]_0\(0),
-      I4 => \^vcounter_reg[9]_0\(2),
+      I3 => \^vcounter_reg[9]_0\(2),
+      I4 => \^vcounter_reg[9]_0\(0),
       I5 => \^vcounter_reg[9]_0\(1),
-      O => \vcounter[9]_i_4_n_0\
+      O => \vcounter[8]_i_2_n_0\
     );
-\vcounter[9]_i_5\: unisim.vcomponents.LUT6
+\vcounter[9]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EFFFFFFFFFFFFFFF"
+      INIT => X"0000040000000000"
+    )
+        port map (
+      I0 => \^q\(5),
+      I1 => \hcounter[9]_i_3_n_0\,
+      I2 => \^q\(6),
+      I3 => \^q\(8),
+      I4 => \^q\(7),
+      I5 => \^q\(9),
+      O => vcounter
+    );
+\vcounter[9]_i_2\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"D2D2D2D2D200D2D2"
+    )
+        port map (
+      I0 => vsync_INST_0_i_2_n_0,
+      I1 => \vcounter[9]_i_3_n_0\,
+      I2 => \^vcounter_reg[9]_0\(9),
+      I3 => \vcounter[9]_i_4_n_0\,
+      I4 => \vcounter[9]_i_5_n_0\,
+      I5 => \^vcounter_reg[9]_0\(0),
+      O => \vcounter[9]_i_2_n_0\
+    );
+\vcounter[9]_i_3\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"7FFFFFFF"
     )
         port map (
       I0 => \^vcounter_reg[9]_0\(1),
-      I1 => \^vcounter_reg[9]_0\(8),
-      I2 => \^vcounter_reg[9]_0\(9),
+      I1 => \^vcounter_reg[9]_0\(0),
+      I2 => \^vcounter_reg[9]_0\(2),
       I3 => \^vcounter_reg[9]_0\(3),
-      I4 => \^vcounter_reg[9]_0\(0),
-      I5 => \^vcounter_reg[9]_0\(2),
+      I4 => \^vcounter_reg[9]_0\(4),
+      O => \vcounter[9]_i_3_n_0\
+    );
+\vcounter[9]_i_4\: unisim.vcomponents.LUT4
+    generic map(
+      INIT => X"FFFB"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(1),
+      I1 => \^vcounter_reg[9]_0\(3),
+      I2 => \^vcounter_reg[9]_0\(4),
+      I3 => \^vcounter_reg[9]_0\(5),
+      O => \vcounter[9]_i_4_n_0\
+    );
+\vcounter[9]_i_5\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"00040000"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(6),
+      I1 => \^vcounter_reg[9]_0\(9),
+      I2 => \^vcounter_reg[9]_0\(8),
+      I3 => \^vcounter_reg[9]_0\(7),
+      I4 => \^vcounter_reg[9]_0\(2),
       O => \vcounter[9]_i_5_n_0\
     );
 \vcounter_reg[0]\: unisim.vcomponents.FDRE
@@ -683,42 +637,49 @@ hsync_INST_0_i_4: unisim.vcomponents.LUT2
     );
 ven_INST_0: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"2222222222AA222A"
+      INIT => X"0000050000001500"
     )
         port map (
-      I0 => ven_INST_0_i_1_n_0,
-      I1 => \^q\(9),
-      I2 => \^q\(6),
-      I3 => \^q\(7),
-      I4 => ven_INST_0_i_2_n_0,
+      I0 => vsync_INST_0_i_2_n_0,
+      I1 => \^q\(7),
+      I2 => \^q\(9),
+      I3 => rst_n,
+      I4 => \^vcounter_reg[9]_0\(9),
       I5 => \^q\(8),
       O => ven
     );
-ven_INST_0_i_1: unisim.vcomponents.LUT6
+vsync_INST_0: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"000000004FFFFFFF"
+      INIT => X"FFFEFFFFFFFFFFFF"
     )
         port map (
-      I0 => \^vcounter_reg[9]_0\(5),
-      I1 => \vcounter[5]_i_2_n_0\,
-      I2 => \^vcounter_reg[9]_0\(8),
-      I3 => \^vcounter_reg[9]_0\(6),
-      I4 => \^vcounter_reg[9]_0\(7),
-      I5 => \^vcounter_reg[9]_0\(9),
-      O => ven_INST_0_i_1_n_0
+      I0 => vsync_INST_0_i_1_n_0,
+      I1 => \^vcounter_reg[9]_0\(4),
+      I2 => \^vcounter_reg[9]_0\(9),
+      I3 => \^vcounter_reg[9]_0\(0),
+      I4 => \^vcounter_reg[9]_0\(1),
+      I5 => vsync_INST_0_i_2_n_0,
+      O => vsync
     );
-ven_INST_0_i_2: unisim.vcomponents.LUT6
+vsync_INST_0_i_1: unisim.vcomponents.LUT2
     generic map(
-      INIT => X"7FFFFFFFFFFFFFFF"
+      INIT => X"7"
     )
         port map (
-      I0 => \^q\(4),
-      I1 => \^q\(2),
-      I2 => \^q\(0),
-      I3 => \^q\(1),
-      I4 => \^q\(3),
-      I5 => \^q\(5),
-      O => ven_INST_0_i_2_n_0
+      I0 => \^vcounter_reg[9]_0\(2),
+      I1 => \^vcounter_reg[9]_0\(3),
+      O => vsync_INST_0_i_1_n_0
+    );
+vsync_INST_0_i_2: unisim.vcomponents.LUT4
+    generic map(
+      INIT => X"8000"
+    )
+        port map (
+      I0 => \^vcounter_reg[9]_0\(6),
+      I1 => \^vcounter_reg[9]_0\(8),
+      I2 => \^vcounter_reg[9]_0\(5),
+      I3 => \^vcounter_reg[9]_0\(7),
+      O => vsync_INST_0_i_2_n_0
     );
 end STRUCTURE;
 library IEEE;
@@ -748,7 +709,6 @@ entity part_1_vga_timing_0_0 is
 end part_1_vga_timing_0_0;
 
 architecture STRUCTURE of part_1_vga_timing_0_0 is
-  signal \<const0>\ : STD_LOGIC;
   attribute x_interface_info : string;
   attribute x_interface_info of clk : signal is "xilinx.com:signal:clock:1.0 clk CLK";
   attribute x_interface_parameter : string;
@@ -756,11 +716,6 @@ architecture STRUCTURE of part_1_vga_timing_0_0 is
   attribute x_interface_info of rst_n : signal is "xilinx.com:signal:reset:1.0 rst_n RST";
   attribute x_interface_parameter of rst_n : signal is "XIL_INTERFACENAME rst_n, POLARITY ACTIVE_LOW, INSERT_VIP 0";
 begin
-  vsync <= \<const0>\;
-GND: unisim.vcomponents.GND
-     port map (
-      G => \<const0>\
-    );
 U0: entity work.part_1_vga_timing_0_0_vga_timing
      port map (
       Q(9 downto 0) => pixel_x(9 downto 0),
@@ -768,6 +723,7 @@ U0: entity work.part_1_vga_timing_0_0_vga_timing
       hsync => hsync,
       rst_n => rst_n,
       \vcounter_reg[9]_0\(9 downto 0) => pixel_y(9 downto 0),
-      ven => ven
+      ven => ven,
+      vsync => vsync
     );
 end STRUCTURE;

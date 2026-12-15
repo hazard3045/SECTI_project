@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-| Date             : Wed Dec  9 15:55:08 2026
+| Date             : Tue Dec 15 17:22:09 2026
 | Host             : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 | Command          : report_power -file part_1_wrapper_power_routed.rpt -pb part_1_wrapper_power_summary_routed.pb -rpx part_1_wrapper_power_routed.rpx
 | Design           : part_1_wrapper
@@ -30,15 +30,15 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.235        |
+| Total On-Chip Power (W)  | 1.817        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.126        |
-| Device Static (W)        | 0.109        |
+| Dynamic (W)              | 1.667        |
+| Device Static (W)        | 0.150        |
 | Effective TJA (C/W)      | 11.5         |
-| Max Ambient (C)          | 82.3         |
-| Junction Temperature (C) | 27.7         |
-| Confidence Level         | Medium       |
+| Max Ambient (C)          | 64.0         |
+| Junction Temperature (C) | 46.0         |
+| Confidence Level         | Low          |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
 | Design Nets Matched      | NA           |
@@ -52,19 +52,21 @@ Table of Contents
 +-------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                 | Power (W) | Used     | Available | Utilization (%) |
 +-------------------------+-----------+----------+-----------+-----------------+
-| Clocks                  |     0.001 |        5 |       --- |             --- |
-| Slice Logic             |    <0.001 |      580 |       --- |             --- |
-|   LUT as Logic          |    <0.001 |      239 |     53200 |            0.45 |
-|   Register              |    <0.001 |      237 |    106400 |            0.22 |
-|   CARRY4                |    <0.001 |       12 |     13300 |            0.09 |
-|   LUT as Shift Register |    <0.001 |        3 |     17400 |            0.02 |
-|   Others                |     0.000 |       30 |       --- |             --- |
-| Signals                 |    <0.001 |      458 |       --- |             --- |
-| Block RAM               |     0.007 |       24 |       140 |           17.14 |
+| Clocks                  |     0.007 |        6 |       --- |             --- |
+| Slice Logic             |     0.001 |     3867 |       --- |             --- |
+|   LUT as Logic          |     0.001 |     1173 |     53200 |            2.20 |
+|   Register              |    <0.001 |     1978 |    106400 |            1.86 |
+|   CARRY4                |    <0.001 |       30 |     13300 |            0.23 |
+|   LUT as Shift Register |    <0.001 |       64 |     17400 |            0.37 |
+|   Others                |     0.000 |      233 |       --- |             --- |
+|   F7/F8 Muxes           |     0.000 |       93 |     53200 |            0.17 |
+| Signals                 |     0.003 |     2964 |       --- |             --- |
+| Block RAM               |     0.011 |       24 |       140 |           17.14 |
 | MMCM                    |     0.116 |        1 |         4 |           25.00 |
-| I/O                     |     0.001 |       16 |       200 |            8.00 |
-| Static Power            |     0.109 |          |           |                 |
-| Total                   |     0.235 |          |           |                 |
+| I/O                     |    <0.001 |       28 |       200 |           14.00 |
+| PS7                     |     1.529 |        1 |       --- |             --- |
+| Static Power            |     0.150 |          |           |                 |
+| Total                   |     1.817 |          |           |                 |
 +-------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -74,8 +76,8 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.016 |       0.008 |      0.008 |       NA    | Unspecified | NA         |
-| Vccaux    |       1.800 |     0.075 |       0.064 |      0.011 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.038 |       0.021 |      0.017 |       NA    | Unspecified | NA         |
+| Vccaux    |       1.800 |     0.080 |       0.064 |      0.016 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.001 |       0.000 |      0.001 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -83,16 +85,16 @@ Table of Contents
 | Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vccbram   |       1.000 |     0.002 |       0.001 |      0.001 |       NA    | Unspecified | NA         |
+| Vccbram   |       1.000 |     0.004 |       0.001 |      0.003 |       NA    | Unspecified | NA         |
 | MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | MGTVccaux |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vccpint   |       1.000 |     0.017 |       0.000 |      0.017 |       NA    | Unspecified | NA         |
-| Vccpaux   |       1.800 |     0.010 |       0.000 |      0.010 |       NA    | Unspecified | NA         |
-| Vccpll    |       1.800 |     0.003 |       0.000 |      0.003 |       NA    | Unspecified | NA         |
-| Vcco_ddr  |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco_mio0 |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco_mio1 |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccpint   |       1.000 |     0.750 |       0.718 |      0.032 |       NA    | Unspecified | NA         |
+| Vccpaux   |       1.800 |     0.061 |       0.051 |      0.010 |       NA    | Unspecified | NA         |
+| Vccpll    |       1.800 |     0.017 |       0.014 |      0.003 |       NA    | Unspecified | NA         |
+| Vcco_ddr  |       1.500 |     0.459 |       0.457 |      0.002 |       NA    | Unspecified | NA         |
+| Vcco_mio0 |       3.300 |     0.003 |       0.002 |      0.001 |       NA    | Unspecified | NA         |
+| Vcco_mio1 |       1.800 |     0.003 |       0.002 |      0.001 |       NA    | Unspecified | NA         |
 | Vccadc    |       1.800 |     0.020 |       0.000 |      0.020 |       NA    | Unspecified | NA         |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 
@@ -100,17 +102,17 @@ Table of Contents
 1.3 Confidence Level
 --------------------
 
-+-----------------------------+------------+-------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
-| User Input Data             | Confidence | Details                                               | Action                                                                                                     |
-+-----------------------------+------------+-------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
-| Design implementation state | High       | Design is routed                                      |                                                                                                            |
-| Clock nodes activity        | High       | User specified more than 95% of clocks                |                                                                                                            |
-| I/O nodes activity          | Medium     | More than 5% of inputs are missing user specification | Provide missing input activity with simulation results or by editing the "By Resource Type -> I/Os" view   |
-| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes        | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views |
-| Device models               | High       | Device models are Production                          |                                                                                                            |
-|                             |            |                                                       |                                                                                                            |
-| Overall confidence level    | Medium     |                                                       |                                                                                                            |
-+-----------------------------+------------+-------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                                | Action                                                                                                     |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                                       |                                                                                                            |
+| Clock nodes activity        | High       | User specified more than 95% of clocks                 |                                                                                                            |
+| I/O nodes activity          | Low        | More than 75% of inputs are missing user specification | Provide missing input activity with simulation results or by editing the "By Resource Type -> I/Os" view   |
+| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes         | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views |
+| Device models               | High       | Device models are Production                           |                                                                                                            |
+|                             |            |                                                        |                                                                                                            |
+| Overall confidence level    | Low        |                                                        |                                                                                                            |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
 
 
 2. Settings
@@ -134,13 +136,14 @@ Table of Contents
 2.2 Clock Constraints
 ---------------------
 
-+-----------------------------+-----------------------------------------------------+-----------------+
-| Clock                       | Domain                                              | Constraint (ns) |
-+-----------------------------+-----------------------------------------------------+-----------------+
-| clk_out1_part_1_clk_wiz_0_0 | part_1_i/clk_wiz_0/inst/clk_out1_part_1_clk_wiz_0_0 |            40.0 |
-| clkfbout_part_1_clk_wiz_0_0 | part_1_i/clk_wiz_0/inst/clkfbout_part_1_clk_wiz_0_0 |            10.0 |
-| sys_clock                   | sys_clock                                           |            10.0 |
-+-----------------------------+-----------------------------------------------------+-----------------+
++-----------------------------+-----------------------------------------------------------+-----------------+
+| Clock                       | Domain                                                    | Constraint (ns) |
++-----------------------------+-----------------------------------------------------------+-----------------+
+| clk_fpga_0                  | part_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0] |            10.0 |
+| clk_out1_part_1_clk_wiz_0_0 | part_1_i/clk_wiz_0/inst/clk_out1_part_1_clk_wiz_0_0       |            40.0 |
+| clkfbout_part_1_clk_wiz_0_0 | part_1_i/clk_wiz_0/inst/clkfbout_part_1_clk_wiz_0_0       |            10.0 |
+| sys_clock                   | sys_clock                                                 |            10.0 |
++-----------------------------+-----------------------------------------------------------+-----------------+
 
 
 3. Detailed Reports
@@ -149,15 +152,21 @@ Table of Contents
 3.1 By Hierarchy
 ----------------
 
-+-------------------------+-----------+
-| Name                    | Power (W) |
-+-------------------------+-----------+
-| part_1_wrapper          |     0.126 |
-|   part_1_i              |     0.124 |
-|     clk_wiz_0           |     0.117 |
-|       inst              |     0.117 |
-|     frame_composition_0 |     0.007 |
-|       U0                |     0.007 |
-+-------------------------+-----------+
++--------------------------+-----------+
+| Name                     | Power (W) |
++--------------------------+-----------+
+| part_1_wrapper           |     1.667 |
+|   part_1_i               |     1.667 |
+|     clk_wiz_0            |     0.117 |
+|       inst               |     0.117 |
+|     data_processing_0    |     0.003 |
+|       U0                 |     0.003 |
+|     frame_composition_0  |     0.011 |
+|       U0                 |     0.011 |
+|     processing_system7_0 |     1.530 |
+|       inst               |     1.530 |
+|     ps7_0_axi_periph     |     0.004 |
+|       s00_couplers       |     0.003 |
++--------------------------+-----------+
 
 

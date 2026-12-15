@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-// Date        : Wed Dec  9 14:47:44 2026
+// Date        : Tue Dec 15 16:31:54 2026
 // Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode synth_stub -rename_top decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix -prefix
 //               decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_ part_1_reg3_gen_0_0_stub.v
@@ -15,8 +15,9 @@
 // Please paste the declaration into a Verilog source file or add the file as an additional source.
 (* x_core_info = "reg3_gen,Vivado 2020.2" *)
 module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix(clk, rst_n, module_x, module_y, n, VGA_R, VGA_G, VGA_B, 
-  reserved, out_module_x, out_module_y, out_n, out_VGA_R, out_VGA_G, out_VGA_B, out_reserved)
-/* synthesis syn_black_box black_box_pad_pin="clk,rst_n,module_x[4:0],module_y[4:0],n[2:0],VGA_R[3:0],VGA_G[3:0],VGA_B[3:0],reserved,out_module_x[4:0],out_module_y[4:0],out_n[2:0],out_VGA_R[3:0],out_VGA_G[3:0],out_VGA_B[3:0],out_reserved" */;
+  reserved, out_module_x, out_module_y, out_n, out_VGA_R, out_VGA_G, out_VGA_B, out_reserved, 
+  mask_id)
+/* synthesis syn_black_box black_box_pad_pin="clk,rst_n,module_x[4:0],module_y[4:0],n[2:0],VGA_R[3:0],VGA_G[3:0],VGA_B[3:0],reserved,out_module_x[4:0],out_module_y[4:0],out_n[2:0],out_VGA_R[3:0],out_VGA_G[3:0],out_VGA_B[3:0],out_reserved,mask_id[2:0]" */;
   input clk;
   input rst_n;
   input [4:0]module_x;
@@ -33,4 +34,5 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix(clk, rst_n, module_x, module_y,
   output [3:0]out_VGA_G;
   output [3:0]out_VGA_B;
   output out_reserved;
+  input [2:0]mask_id;
 endmodule

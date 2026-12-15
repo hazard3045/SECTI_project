@@ -103,7 +103,7 @@ ARCHITECTURE part_1_prime_0_0_arch OF part_1_prime_0_0 IS
 BEGIN
   U0 : prime
     GENERIC MAP (
-      delay => 3
+      delay => 6
     )
     PORT MAP (
       clk => clk,

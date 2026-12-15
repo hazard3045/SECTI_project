@@ -1,0 +1,69 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
+| Date         : Tue Dec 15 15:03:42 2026
+| Host         : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
+| Command      : upgrade_ip
+| Device       : xc7z020clg484-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'part_1_data_processing_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of part_1_data_processing_0_0 (user.org:user:data_processing:1.0) from (Rev. 3) to (Rev. 4)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'part_1_data_processing_0_0'. These changes may impact your design.
+
+
+-Upgrade has removed port 'addr'
+
+-Upgrade has added port 'addrx'
+
+-Upgrade has added port 'addry'
+
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
+| Date         : Tue Dec 15 11:18:08 2026
+| Host         : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
+| Command      : upgrade_ip
+| Device       : xc7z020clg484-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'part_1_data_processing_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of part_1_data_processing_0_0 (user.org:user:data_processing:1.0) from (Rev. 1) to (Rev. 3)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'part_1_data_processing_0_0'. These changes may impact your design.
+
+
+-Upgrade has added port 'addr'
+
+-Upgrade has added port 'data'
+
+-Upgrade has added port 'mask'
+
+-Upgrade has added port 'ready'
+
+

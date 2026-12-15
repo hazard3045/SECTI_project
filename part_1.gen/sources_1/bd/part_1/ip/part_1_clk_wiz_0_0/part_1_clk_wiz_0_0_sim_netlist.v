@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-// Date        : Wed Nov 25 16:43:44 2026
+// Date        : Tue Dec 15 17:19:37 2026
 // Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode funcsim
 //               /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_clk_wiz_0_0/part_1_clk_wiz_0_0_sim_netlist.v
@@ -15,23 +15,29 @@
 (* NotValidForBitStream *)
 module part_1_clk_wiz_0_0
    (clk_out1,
+    locked,
     clk_in1);
   output clk_out1;
+  output locked;
   input clk_in1;
 
   (* IBUF_LOW_PWR *) (* RTL_KEEP = "yes" *) wire clk_in1;
   wire clk_out1;
+  wire locked;
 
   part_1_clk_wiz_0_0_part_1_clk_wiz_0_0_clk_wiz inst
        (.clk_in1(clk_in1),
-        .clk_out1(clk_out1));
+        .clk_out1(clk_out1),
+        .locked(locked));
 endmodule
 
 (* ORIG_REF_NAME = "part_1_clk_wiz_0_0_clk_wiz" *) 
 module part_1_clk_wiz_0_0_part_1_clk_wiz_0_0_clk_wiz
    (clk_out1,
+    locked,
     clk_in1);
   output clk_out1;
+  output locked;
   input clk_in1;
 
   wire clk_in1;
@@ -40,6 +46,7 @@ module part_1_clk_wiz_0_0_part_1_clk_wiz_0_0_clk_wiz
   wire clk_out1_part_1_clk_wiz_0_0;
   wire clkfbout_buf_part_1_clk_wiz_0_0;
   wire clkfbout_part_1_clk_wiz_0_0;
+  wire locked;
   wire NLW_mmcm_adv_inst_CLKFBOUTB_UNCONNECTED;
   wire NLW_mmcm_adv_inst_CLKFBSTOPPED_UNCONNECTED;
   wire NLW_mmcm_adv_inst_CLKINSTOPPED_UNCONNECTED;
@@ -54,7 +61,6 @@ module part_1_clk_wiz_0_0_part_1_clk_wiz_0_0_clk_wiz
   wire NLW_mmcm_adv_inst_CLKOUT5_UNCONNECTED;
   wire NLW_mmcm_adv_inst_CLKOUT6_UNCONNECTED;
   wire NLW_mmcm_adv_inst_DRDY_UNCONNECTED;
-  wire NLW_mmcm_adv_inst_LOCKED_UNCONNECTED;
   wire NLW_mmcm_adv_inst_PSDONE_UNCONNECTED;
   wire [15:0]NLW_mmcm_adv_inst_DO_UNCONNECTED;
 
@@ -152,7 +158,7 @@ module part_1_clk_wiz_0_0_part_1_clk_wiz_0_0_clk_wiz
         .DO(NLW_mmcm_adv_inst_DO_UNCONNECTED[15:0]),
         .DRDY(NLW_mmcm_adv_inst_DRDY_UNCONNECTED),
         .DWE(1'b0),
-        .LOCKED(NLW_mmcm_adv_inst_LOCKED_UNCONNECTED),
+        .LOCKED(locked),
         .PSCLK(1'b0),
         .PSDONE(NLW_mmcm_adv_inst_PSDONE_UNCONNECTED),
         .PSEN(1'b0),

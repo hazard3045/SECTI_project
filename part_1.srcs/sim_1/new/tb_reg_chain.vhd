@@ -10,21 +10,20 @@ entity tb_reg_chain is
         --   2 -> reg0 -> ... -> reg2       (latence 3 cycles)
         --   3 -> reg0 -> ... -> reg3       (latence 4 cycles)
         --   4 -> reg0 -> ... -> reg4       (latence 5 cycles)
-        --   5 -> reg0 -> ... -> reg5       (latence 6 cycles, sorties VGA uniquement)
-        G_LAST_REG      : integer range 1 to 5 := 4;
+        --   5 -> reg0 -> ... -> reg5       (latence 6 cycles avec reg5_gen corrigé à 1 cycle)
+        G_LAST_REG      : integer range 1 to 5 := 5;
 
         -- true  : vérifie toutes les régions de 0 à G_LAST_REG
         -- false : vérifie uniquement la région G_LAST_REG
         G_TEST_ALL_REGS : boolean := true;
-        
-        mask : integer range 0 to 7 := 5
+
+        mask            : integer range 0 to 7 := 5
     );
 end tb_reg_chain;
 
 architecture Behavioral of tb_reg_chain is
 
     constant G_REF_PREFIX : string := "/users/local/SECTI/part_1_student_2026/tests/qr_code_" & integer'image(mask) & "_reg";
-
 
     component reg0_gen is
         Port (
@@ -89,9 +88,6 @@ architecture Behavioral of tb_reg_chain is
     end component;
 
     component reg3_gen is
-        Generic (
-            mask : integer range 0 to 7 := mask
-        );
         Port (
             clk          : in  STD_LOGIC;
             rst_n        : in  STD_LOGIC;
@@ -102,6 +98,7 @@ architecture Behavioral of tb_reg_chain is
             VGA_G        : in  STD_LOGIC_VECTOR (3 downto 0);
             VGA_B        : in  STD_LOGIC_VECTOR (3 downto 0);
             reserved     : in  STD_LOGIC;
+            mask_id      : in  STD_LOGIC_VECTOR (2 downto 0);
             out_module_x : out STD_LOGIC_VECTOR (4 downto 0);
             out_module_y : out STD_LOGIC_VECTOR (4 downto 0);
             out_n        : out STD_LOGIC_VECTOR (2 downto 0);
@@ -113,9 +110,6 @@ architecture Behavioral of tb_reg_chain is
     end component;
 
     component reg4_gen is
-        Generic (
-            mask : integer range 0 to 7 := mask
-        );
         Port (
             clk          : in  STD_LOGIC;
             rst_n        : in  STD_LOGIC;
@@ -126,6 +120,7 @@ architecture Behavioral of tb_reg_chain is
             VGA_G        : in  STD_LOGIC_VECTOR (3 downto 0);
             VGA_B        : in  STD_LOGIC_VECTOR (3 downto 0);
             reserved     : in  STD_LOGIC;
+            mask_id      : in  STD_LOGIC_VECTOR (2 downto 0);
             out_module_x : out STD_LOGIC_VECTOR (4 downto 0);
             out_module_y : out STD_LOGIC_VECTOR (4 downto 0);
             out_n        : out STD_LOGIC_VECTOR (2 downto 0);
@@ -147,9 +142,13 @@ architecture Behavioral of tb_reg_chain is
             VGA_G     : in  STD_LOGIC_VECTOR (3 downto 0);
             VGA_B     : in  STD_LOGIC_VECTOR (3 downto 0);
             reserved  : in  STD_LOGIC;
+            data      : in  STD_LOGIC;
+            ready     : in  STD_LOGIC;
             out_VGA_R : out STD_LOGIC_VECTOR (3 downto 0);
             out_VGA_G : out STD_LOGIC_VECTOR (3 downto 0);
-            out_VGA_B : out STD_LOGIC_VECTOR (3 downto 0)
+            out_VGA_B : out STD_LOGIC_VECTOR (3 downto 0);
+            addrx     : out STD_LOGIC_VECTOR (4 downto 0);
+            addry     : out STD_LOGIC_VECTOR (4 downto 0)
         );
     end component;
 
@@ -158,11 +157,15 @@ architecture Behavioral of tb_reg_chain is
     constant LATENCY          : integer := G_LAST_REG + 1;
     constant MAX_LOGS_PER_REG : integer := 15;
 
-    type mod_arr_t  is array (0 to 5) of std_logic_vector(4 downto 0);
-    type n_arr_t    is array (0 to 5) of std_logic_vector(2 downto 0);
-    type vga_arr_t  is array (0 to 5) of std_logic_vector(3 downto 0);
-    type int_pipe_t is array (1 to LATENCY) of integer range 0 to IMG_SIZE - 1;
-    type reg_pipe_t is array (1 to LATENCY) of integer range 0 to 5;
+    type mod_arr_t       is array (0 to 5) of std_logic_vector(4 downto 0);
+    type n_arr_t         is array (0 to 5) of std_logic_vector(2 downto 0);
+    type vga_arr_t       is array (0 to 5) of std_logic_vector(3 downto 0);
+    type int_pipe_t      is array (1 to LATENCY) of integer range 0 to IMG_SIZE - 1;
+    type reg_pipe_t      is array (1 to LATENCY) of integer range 0 to 5;
+    type t_matrice_25x25 is array (0 to 24) of std_logic_vector(24 downto 0);
+
+    -- Matrice de données simulée pour reg5 (remplacer par les 25 lignes de votre QR code)
+    constant DATA_MAT : t_matrice_25x25 := (others => (others => '0'));
 
     -- Entrées de la chaîne (reg0_gen)
     signal clk          : std_logic := '0';
@@ -173,6 +176,13 @@ architecture Behavioral of tb_reg_chain is
     signal VGA_R        : std_logic_vector(3 downto 0) := (others => '0');
     signal VGA_G        : std_logic_vector(3 downto 0) := (others => '0');
     signal VGA_B        : std_logic_vector(3 downto 0) := (others => '0');
+
+    -- Signaux fournis par data_processing_0 sur le schéma
+    signal s_mask_id    : std_logic_vector(2 downto 0) := std_logic_vector(to_unsigned(mask, 3));
+    signal s_ready      : std_logic := '1'; -- actif à 1
+    signal s_data       : std_logic := '0';
+    signal s_addrx      : std_logic_vector(4 downto 0) := (others => '0');
+    signal s_addry      : std_logic_vector(4 downto 0) := (others => '0');
 
     -- Signaux inter-étages (indice k = sortie de regk_gen)
     signal s_mod_x      : mod_arr_t := (others => (others => '0'));
@@ -208,6 +218,10 @@ architecture Behavioral of tb_reg_chain is
     signal sim_done     : boolean := false;
 
 begin
+
+    -- Lecture simulée de la matrice de données (émule data_processing_0)
+    s_data <= DATA_MAT(to_integer(unsigned(s_addry)))(24 - to_integer(unsigned(s_addrx)))
+              when (unsigned(s_addrx) <= 24 and unsigned(s_addry) <= 24) else '0';
 
     ---------------------------------------------------------------------------
     -- Instanciation en chaîne : reg0_gen -> ... -> reg<G_LAST_REG>_gen
@@ -287,6 +301,7 @@ begin
                 VGA_G        => s_VGA_G(2),
                 VGA_B        => s_VGA_B(2),
                 reserved     => s_reserved(2),
+                mask_id      => s_mask_id,
                 out_module_x => s_mod_x(3),
                 out_module_y => s_mod_y(3),
                 out_n        => s_n(3),
@@ -309,6 +324,7 @@ begin
                 VGA_G        => s_VGA_G(3),
                 VGA_B        => s_VGA_B(3),
                 reserved     => s_reserved(3),
+                mask_id      => s_mask_id,
                 out_module_x => s_mod_x(4),
                 out_module_y => s_mod_y(4),
                 out_n        => s_n(4),
@@ -331,9 +347,13 @@ begin
                 VGA_G     => s_VGA_G(4),
                 VGA_B     => s_VGA_B(4),
                 reserved  => s_reserved(4),
+                data      => s_data,
+                ready     => s_ready,
                 out_VGA_R => s_VGA_R(5),
                 out_VGA_G => s_VGA_G(5),
-                out_VGA_B => s_VGA_B(5)
+                out_VGA_B => s_VGA_B(5),
+                addrx     => s_addrx,
+                addry     => s_addry
             );
     end generate;
 
@@ -402,14 +422,16 @@ begin
 
         -- 1. Test du reset (rst_n = '0')
         wait until falling_edge(clk);
-        rst_n    <= '0';
-        in_valid <= '0';
-        n        <= std_logic_vector(to_unsigned(G_LAST_REG, 3));
-        module_x <= "00000";
-        module_y <= "00000";
-        VGA_R    <= "1010";
-        VGA_G    <= "0101";
-        VGA_B    <= "1100";
+        rst_n     <= '0';
+        s_ready   <= '1';
+        s_mask_id <= std_logic_vector(to_unsigned(mask, 3));
+        in_valid  <= '0';
+        n         <= std_logic_vector(to_unsigned(G_LAST_REG, 3));
+        module_x  <= "00000";
+        module_y  <= "00000";
+        VGA_R     <= "1010";
+        VGA_G     <= "0101";
+        VGA_B     <= "1100";
 
         for i in 1 to LATENCY loop
             wait until rising_edge(clk);
@@ -478,7 +500,7 @@ begin
     end process;
 
     ---------------------------------------------------------------------------
-    -- Vérification pixel par pixel contre qr_code_ref_reg<r>.txt
+    -- Vérification pixel par pixel contre qr_code_<mask>_reg<r>.txt
     ---------------------------------------------------------------------------
     check_proc : process
         type ref_img_t  is array (0 to IMG_SIZE - 1) of string(1 to IMG_SIZE);
@@ -540,6 +562,16 @@ begin
         while not stim_done loop
             wait until rising_edge(clk);
             wait for 1 ns;
+
+            -- Vérification combinatoire de addrx / addry sur reg5_gen (étage 5)
+            if G_LAST_REG = 5 and valid_pipe(LATENCY - 1) = '1' then
+                if to_integer(unsigned(s_addrx)) /= (px_pipe(LATENCY - 1) / 8) or
+                   to_integer(unsigned(s_addry)) /= (py_pipe(LATENCY - 1) / 8) then
+                    err_pipe(reg_pipe(LATENCY - 1)) := err_pipe(reg_pipe(LATENCY - 1)) + 1;
+                    log_reg_error(reg_pipe(LATENCY - 1),
+                                  "ERREUR addrx/addry en sortie de reg5_gen");
+                end if;
+            end if;
 
             if valid_pipe(LATENCY) = '1' then
                 r  := reg_pipe(LATENCY);

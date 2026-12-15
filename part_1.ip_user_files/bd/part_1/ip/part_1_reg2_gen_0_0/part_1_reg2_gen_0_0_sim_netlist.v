@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-// Date        : Wed Dec  9 09:50:01 2026
+// Date        : Wed Dec  9 10:23:05 2026
 // Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode funcsim
 //               /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg2_gen_0_0/part_1_reg2_gen_0_0_sim_netlist.v
@@ -63,6 +63,7 @@ module part_1_reg2_gen_0_0
   wire [4:0]out_module_y;
   wire [2:0]out_n;
   wire out_reserved;
+  wire reserved;
   wire rst_n;
 
   part_1_reg2_gen_0_0_reg2_gen U0
@@ -80,6 +81,7 @@ module part_1_reg2_gen_0_0
         .out_module_y(out_module_y),
         .out_n(out_n),
         .out_reserved(out_reserved),
+        .reserved(reserved),
         .rst_n(rst_n));
 endmodule
 
@@ -96,6 +98,7 @@ module part_1_reg2_gen_0_0_reg2_gen
     clk,
     module_y,
     n,
+    reserved,
     VGA_B,
     VGA_G,
     VGA_R,
@@ -111,6 +114,7 @@ module part_1_reg2_gen_0_0_reg2_gen
   input clk;
   input [4:0]module_y;
   input [2:0]n;
+  input reserved;
   input [3:0]VGA_B;
   input [3:0]VGA_G;
   input [3:0]VGA_R;
@@ -147,8 +151,9 @@ module part_1_reg2_gen_0_0_reg2_gen
   wire [4:0]out_module_y;
   wire [2:0]out_n;
   wire out_reserved;
-  wire out_reserved1_out;
+  wire out_reserved_i_1_n_0;
   wire p_0_in;
+  wire reserved;
   wire rst_n;
 
   LUT6 #(
@@ -472,18 +477,19 @@ module part_1_reg2_gen_0_0_reg2_gen
         .Q(out_n[2]),
         .S(p_0_in));
   (* SOFT_HLUTNM = "soft_lutpair0" *) 
-  LUT4 #(
-    .INIT(16'h6660)) 
+  LUT5 #(
+    .INIT(32'hAAFEFEAA)) 
     out_reserved_i_1
-       (.I0(n[1]),
-        .I1(n[2]),
+       (.I0(reserved),
+        .I1(out_VGA_R16_out),
         .I2(out_VGA_R1__9),
-        .I3(out_VGA_R16_out),
-        .O(out_reserved1_out));
+        .I3(n[2]),
+        .I4(n[1]),
+        .O(out_reserved_i_1_n_0));
   FDRE out_reserved_reg
        (.C(clk),
         .CE(1'b1),
-        .D(out_reserved1_out),
+        .D(out_reserved_i_1_n_0),
         .Q(out_reserved),
         .R(p_0_in));
 endmodule

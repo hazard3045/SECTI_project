@@ -1,7 +1,7 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
--- Date        : Wed Dec  9 09:50:01 2026
+-- Date        : Tue Dec 15 17:19:37 2026
 -- Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 -- Command     : write_vhdl -force -mode synth_stub -rename_top decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix -prefix
 --               decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_ part_1_reg5_gen_0_0_stub.vhdl
@@ -23,9 +23,13 @@ entity decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix is
     VGA_G : in STD_LOGIC_VECTOR ( 3 downto 0 );
     VGA_B : in STD_LOGIC_VECTOR ( 3 downto 0 );
     reserved : in STD_LOGIC;
+    data : in STD_LOGIC;
+    ready : in STD_LOGIC;
     out_VGA_R : out STD_LOGIC_VECTOR ( 3 downto 0 );
     out_VGA_G : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    out_VGA_B : out STD_LOGIC_VECTOR ( 3 downto 0 )
+    out_VGA_B : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    addrx : out STD_LOGIC_VECTOR ( 4 downto 0 );
+    addry : out STD_LOGIC_VECTOR ( 4 downto 0 )
   );
 
 end decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix;
@@ -34,7 +38,7 @@ architecture stub of decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix is
 attribute syn_black_box : boolean;
 attribute black_box_pad_pin : string;
 attribute syn_black_box of stub : architecture is true;
-attribute black_box_pad_pin of stub : architecture is "clk,rst_n,module_x[4:0],module_y[4:0],n[2:0],VGA_R[3:0],VGA_G[3:0],VGA_B[3:0],reserved,out_VGA_R[3:0],out_VGA_G[3:0],out_VGA_B[3:0]";
+attribute black_box_pad_pin of stub : architecture is "clk,rst_n,module_x[4:0],module_y[4:0],n[2:0],VGA_R[3:0],VGA_G[3:0],VGA_B[3:0],reserved,data,ready,out_VGA_R[3:0],out_VGA_G[3:0],out_VGA_B[3:0],addrx[4:0],addry[4:0]";
 attribute x_core_info : string;
 attribute x_core_info of stub : architecture is "reg5_gen,Vivado 2020.2";
 begin

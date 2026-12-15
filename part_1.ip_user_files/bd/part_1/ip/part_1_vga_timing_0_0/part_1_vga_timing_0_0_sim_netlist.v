@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-// Date        : Wed Nov 25 16:43:44 2026
+// Date        : Tue Dec  1 16:14:10 2026
 // Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode funcsim
 //               /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_vga_timing_0_0/part_1_vga_timing_0_0_sim_netlist.v
@@ -31,52 +31,48 @@ module part_1_vga_timing_0_0
   output [9:0]pixel_y;
   output ven;
 
-  wire \<const0> ;
   wire clk;
   wire hsync;
   wire [9:0]pixel_x;
   wire [9:0]pixel_y;
   wire rst_n;
   wire ven;
+  wire vsync;
 
-  assign vsync = \<const0> ;
-  GND GND
-       (.G(\<const0> ));
   part_1_vga_timing_0_0_vga_timing U0
        (.Q(pixel_x),
         .clk(clk),
         .hsync(hsync),
         .rst_n(rst_n),
         .\vcounter_reg[9]_0 (pixel_y),
-        .ven(ven));
+        .ven(ven),
+        .vsync(vsync));
 endmodule
 
 (* ORIG_REF_NAME = "vga_timing" *) 
 module part_1_vga_timing_0_0_vga_timing
    (Q,
-    \vcounter_reg[9]_0 ,
     ven,
+    \vcounter_reg[9]_0 ,
+    vsync,
     hsync,
-    clk,
-    rst_n);
+    rst_n,
+    clk);
   output [9:0]Q;
-  output [9:0]\vcounter_reg[9]_0 ;
   output ven;
+  output [9:0]\vcounter_reg[9]_0 ;
+  output vsync;
   output hsync;
-  input clk;
   input rst_n;
+  input clk;
 
   wire [9:0]Q;
   wire clk;
   wire [9:0]hcounter;
-  wire \hcounter[0]_i_2_n_0 ;
-  wire \hcounter[5]_i_2_n_0 ;
+  wire \hcounter[4]_i_1_n_0 ;
   wire \hcounter[9]_i_3_n_0 ;
   wire hsync;
   wire hsync_INST_0_i_1_n_0;
-  wire hsync_INST_0_i_2_n_0;
-  wire hsync_INST_0_i_3_n_0;
-  wire hsync_INST_0_i_4_n_0;
   wire p_0_in;
   wire rst_n;
   wire vcounter;
@@ -84,121 +80,99 @@ module part_1_vga_timing_0_0_vga_timing
   wire \vcounter[1]_i_1_n_0 ;
   wire \vcounter[2]_i_1_n_0 ;
   wire \vcounter[3]_i_1_n_0 ;
+  wire \vcounter[3]_i_2_n_0 ;
   wire \vcounter[4]_i_1_n_0 ;
   wire \vcounter[5]_i_1_n_0 ;
-  wire \vcounter[5]_i_2_n_0 ;
   wire \vcounter[6]_i_1_n_0 ;
   wire \vcounter[7]_i_1_n_0 ;
   wire \vcounter[8]_i_1_n_0 ;
+  wire \vcounter[8]_i_2_n_0 ;
   wire \vcounter[9]_i_2_n_0 ;
   wire \vcounter[9]_i_3_n_0 ;
   wire \vcounter[9]_i_4_n_0 ;
   wire \vcounter[9]_i_5_n_0 ;
   wire [9:0]\vcounter_reg[9]_0 ;
   wire ven;
-  wire ven_INST_0_i_1_n_0;
-  wire ven_INST_0_i_2_n_0;
+  wire vsync;
+  wire vsync_INST_0_i_1_n_0;
+  wire vsync_INST_0_i_2_n_0;
 
-  LUT6 #(
-    .INIT(64'h00000000FFFFFFFB)) 
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  LUT1 #(
+    .INIT(2'h1)) 
     \hcounter[0]_i_1 
-       (.I0(\hcounter[0]_i_2_n_0 ),
-        .I1(Q[8]),
-        .I2(Q[4]),
-        .I3(Q[7]),
-        .I4(Q[6]),
-        .I5(Q[0]),
+       (.I0(Q[0]),
         .O(hcounter[0]));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
-  LUT5 #(
-    .INIT(32'hFFFFEFFF)) 
-    \hcounter[0]_i_2 
-       (.I0(Q[2]),
-        .I1(Q[3]),
-        .I2(Q[5]),
-        .I3(Q[9]),
-        .I4(Q[1]),
-        .O(\hcounter[0]_i_2_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
-  LUT3 #(
-    .INIT(8'h28)) 
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  LUT2 #(
+    .INIT(4'h6)) 
     \hcounter[1]_i_1 
-       (.I0(\hcounter[9]_i_3_n_0 ),
+       (.I0(Q[1]),
+        .I1(Q[0]),
+        .O(hcounter[1]));
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  LUT3 #(
+    .INIT(8'h6A)) 
+    \hcounter[2]_i_1 
+       (.I0(Q[2]),
         .I1(Q[1]),
         .I2(Q[0]),
-        .O(hcounter[1]));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+        .O(hcounter[2]));
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
   LUT4 #(
-    .INIT(16'h2888)) 
-    \hcounter[2]_i_1 
-       (.I0(\hcounter[9]_i_3_n_0 ),
-        .I1(Q[2]),
+    .INIT(16'h6AAA)) 
+    \hcounter[3]_i_1 
+       (.I0(Q[3]),
+        .I1(Q[0]),
+        .I2(Q[1]),
+        .I3(Q[2]),
+        .O(hcounter[3]));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT5 #(
+    .INIT(32'h6AAAAAAA)) 
+    \hcounter[4]_i_1 
+       (.I0(Q[4]),
+        .I1(Q[3]),
         .I2(Q[0]),
         .I3(Q[1]),
-        .O(hcounter[2]));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
-  LUT5 #(
-    .INIT(32'h28888888)) 
-    \hcounter[3]_i_1 
-       (.I0(\hcounter[9]_i_3_n_0 ),
-        .I1(Q[3]),
-        .I2(Q[1]),
-        .I3(Q[0]),
         .I4(Q[2]),
-        .O(hcounter[3]));
+        .O(\hcounter[4]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'h2888888888888888)) 
-    \hcounter[4]_i_1 
-       (.I0(\hcounter[9]_i_3_n_0 ),
-        .I1(Q[4]),
-        .I2(Q[2]),
-        .I3(Q[0]),
-        .I4(Q[1]),
-        .I5(Q[3]),
-        .O(hcounter[4]));
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
-  LUT3 #(
-    .INIT(8'h82)) 
+    .INIT(64'h0000FFFFFFDF0000)) 
     \hcounter[5]_i_1 
-       (.I0(\hcounter[9]_i_3_n_0 ),
-        .I1(Q[5]),
-        .I2(\hcounter[5]_i_2_n_0 ),
-        .O(hcounter[5]));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
-  LUT5 #(
-    .INIT(32'h7FFFFFFF)) 
-    \hcounter[5]_i_2 
-       (.I0(Q[3]),
-        .I1(Q[1]),
-        .I2(Q[0]),
-        .I3(Q[2]),
-        .I4(Q[4]),
-        .O(\hcounter[5]_i_2_n_0 ));
-  LUT3 #(
-    .INIT(8'h82)) 
-    \hcounter[6]_i_1 
-       (.I0(\hcounter[9]_i_3_n_0 ),
-        .I1(Q[6]),
-        .I2(ven_INST_0_i_2_n_0),
-        .O(hcounter[6]));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
-  LUT4 #(
-    .INIT(16'h8828)) 
-    \hcounter[7]_i_1 
-       (.I0(\hcounter[9]_i_3_n_0 ),
+       (.I0(Q[9]),
         .I1(Q[7]),
-        .I2(Q[6]),
-        .I3(ven_INST_0_i_2_n_0),
+        .I2(Q[8]),
+        .I3(Q[6]),
+        .I4(\hcounter[9]_i_3_n_0 ),
+        .I5(Q[5]),
+        .O(hcounter[5]));
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  LUT3 #(
+    .INIT(8'h6A)) 
+    \hcounter[6]_i_1 
+       (.I0(Q[6]),
+        .I1(\hcounter[9]_i_3_n_0 ),
+        .I2(Q[5]),
+        .O(hcounter[6]));
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  LUT4 #(
+    .INIT(16'h6AAA)) 
+    \hcounter[7]_i_1 
+       (.I0(Q[7]),
+        .I1(Q[6]),
+        .I2(Q[5]),
+        .I3(\hcounter[9]_i_3_n_0 ),
         .O(hcounter[7]));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
-  LUT5 #(
-    .INIT(32'h88882888)) 
+  LUT6 #(
+    .INIT(64'h7FFD80007FFF8000)) 
     \hcounter[8]_i_1 
        (.I0(\hcounter[9]_i_3_n_0 ),
-        .I1(Q[8]),
-        .I2(Q[7]),
-        .I3(Q[6]),
-        .I4(ven_INST_0_i_2_n_0),
+        .I1(Q[5]),
+        .I2(Q[6]),
+        .I3(Q[7]),
+        .I4(Q[8]),
+        .I5(Q[9]),
         .O(hcounter[8]));
   LUT1 #(
     .INIT(2'h1)) 
@@ -206,24 +180,24 @@ module part_1_vga_timing_0_0_vga_timing
        (.I0(rst_n),
         .O(p_0_in));
   LUT6 #(
-    .INIT(64'h8888888828888888)) 
+    .INIT(64'h6AAAAAAAAA8AAAAA)) 
     \hcounter[9]_i_2 
-       (.I0(\hcounter[9]_i_3_n_0 ),
-        .I1(Q[9]),
-        .I2(Q[6]),
+       (.I0(Q[9]),
+        .I1(Q[6]),
+        .I2(Q[8]),
         .I3(Q[7]),
-        .I4(Q[8]),
-        .I5(ven_INST_0_i_2_n_0),
+        .I4(\hcounter[9]_i_3_n_0 ),
+        .I5(Q[5]),
         .O(hcounter[9]));
-  LUT6 #(
-    .INIT(64'hFFFFFFFFFFFFFFFB)) 
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT5 #(
+    .INIT(32'h80000000)) 
     \hcounter[9]_i_3 
-       (.I0(\hcounter[0]_i_2_n_0 ),
-        .I1(Q[8]),
-        .I2(Q[4]),
-        .I3(Q[7]),
-        .I4(Q[6]),
-        .I5(Q[0]),
+       (.I0(Q[4]),
+        .I1(Q[3]),
+        .I2(Q[0]),
+        .I3(Q[1]),
+        .I4(Q[2]),
         .O(\hcounter[9]_i_3_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
@@ -262,7 +236,7 @@ module part_1_vga_timing_0_0_vga_timing
     \hcounter_reg[4] 
        (.C(clk),
         .CE(1'b1),
-        .D(hcounter[4]),
+        .D(\hcounter[4]_i_1_n_0 ),
         .Q(Q[4]),
         .R(p_0_in));
   FDRE #(
@@ -306,177 +280,168 @@ module part_1_vga_timing_0_0_vga_timing
         .Q(Q[9]),
         .R(p_0_in));
   LUT6 #(
-    .INIT(64'hAAAAAAAAABAFAAAA)) 
+    .INIT(64'hBFBFBFFFFFBFBFBF)) 
     hsync_INST_0
-       (.I0(hsync_INST_0_i_1_n_0),
-        .I1(Q[0]),
-        .I2(hsync_INST_0_i_2_n_0),
-        .I3(Q[1]),
-        .I4(Q[7]),
-        .I5(Q[8]),
+       (.I0(Q[8]),
+        .I1(Q[7]),
+        .I2(Q[9]),
+        .I3(Q[6]),
+        .I4(Q[5]),
+        .I5(hsync_INST_0_i_1_n_0),
         .O(hsync));
-  LUT6 #(
-    .INIT(64'h5FF8000000000000)) 
+  LUT3 #(
+    .INIT(8'h1F)) 
     hsync_INST_0_i_1
-       (.I0(Q[4]),
-        .I1(hsync_INST_0_i_3_n_0),
-        .I2(Q[6]),
-        .I3(Q[5]),
-        .I4(Q[9]),
-        .I5(hsync_INST_0_i_4_n_0),
-        .O(hsync_INST_0_i_1_n_0));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
-  LUT4 #(
-    .INIT(16'hFFF7)) 
-    hsync_INST_0_i_2
-       (.I0(Q[9]),
-        .I1(Q[5]),
-        .I2(Q[3]),
-        .I3(Q[2]),
-        .O(hsync_INST_0_i_2_n_0));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    hsync_INST_0_i_3
        (.I0(Q[2]),
         .I1(Q[3]),
-        .O(hsync_INST_0_i_3_n_0));
-  LUT2 #(
-    .INIT(4'h2)) 
-    hsync_INST_0_i_4
-       (.I0(Q[7]),
-        .I1(Q[8]),
-        .O(hsync_INST_0_i_4_n_0));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
-  LUT1 #(
-    .INIT(2'h1)) 
+        .I2(Q[4]),
+        .O(hsync_INST_0_i_1_n_0));
+  LUT6 #(
+    .INIT(64'h00000000FFFFFFDF)) 
     \vcounter[0]_i_1 
-       (.I0(\vcounter_reg[9]_0 [0]),
-        .O(\vcounter[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair8" *) 
-  LUT3 #(
-    .INIT(8'h28)) 
-    \vcounter[1]_i_1 
-       (.I0(\vcounter[9]_i_3_n_0 ),
-        .I1(\vcounter_reg[9]_0 [1]),
-        .I2(\vcounter_reg[9]_0 [0]),
-        .O(\vcounter[1]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
-  LUT4 #(
-    .INIT(16'h2888)) 
-    \vcounter[2]_i_1 
-       (.I0(\vcounter[9]_i_3_n_0 ),
-        .I1(\vcounter_reg[9]_0 [2]),
-        .I2(\vcounter_reg[9]_0 [0]),
-        .I3(\vcounter_reg[9]_0 [1]),
-        .O(\vcounter[2]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
-  LUT5 #(
-    .INIT(32'h28888888)) 
-    \vcounter[3]_i_1 
-       (.I0(\vcounter[9]_i_3_n_0 ),
-        .I1(\vcounter_reg[9]_0 [3]),
-        .I2(\vcounter_reg[9]_0 [1]),
-        .I3(\vcounter_reg[9]_0 [2]),
-        .I4(\vcounter_reg[9]_0 [0]),
-        .O(\vcounter[3]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h2888888888888888)) 
-    \vcounter[4]_i_1 
-       (.I0(\vcounter[9]_i_3_n_0 ),
-        .I1(\vcounter_reg[9]_0 [4]),
-        .I2(\vcounter_reg[9]_0 [3]),
-        .I3(\vcounter_reg[9]_0 [0]),
-        .I4(\vcounter_reg[9]_0 [2]),
-        .I5(\vcounter_reg[9]_0 [1]),
-        .O(\vcounter[4]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair8" *) 
-  LUT3 #(
-    .INIT(8'h82)) 
-    \vcounter[5]_i_1 
-       (.I0(\vcounter[9]_i_3_n_0 ),
-        .I1(\vcounter_reg[9]_0 [5]),
-        .I2(\vcounter[5]_i_2_n_0 ),
-        .O(\vcounter[5]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
-  LUT5 #(
-    .INIT(32'h7FFFFFFF)) 
-    \vcounter[5]_i_2 
-       (.I0(\vcounter_reg[9]_0 [1]),
-        .I1(\vcounter_reg[9]_0 [2]),
-        .I2(\vcounter_reg[9]_0 [0]),
-        .I3(\vcounter_reg[9]_0 [3]),
-        .I4(\vcounter_reg[9]_0 [4]),
-        .O(\vcounter[5]_i_2_n_0 ));
-  LUT3 #(
-    .INIT(8'h28)) 
-    \vcounter[6]_i_1 
-       (.I0(\vcounter[9]_i_3_n_0 ),
-        .I1(\vcounter_reg[9]_0 [6]),
-        .I2(\vcounter[9]_i_4_n_0 ),
-        .O(\vcounter[6]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
-  LUT4 #(
-    .INIT(16'h2888)) 
-    \vcounter[7]_i_1 
-       (.I0(\vcounter[9]_i_3_n_0 ),
-        .I1(\vcounter_reg[9]_0 [7]),
-        .I2(\vcounter[9]_i_4_n_0 ),
-        .I3(\vcounter_reg[9]_0 [6]),
-        .O(\vcounter[7]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
-  LUT5 #(
-    .INIT(32'h28888888)) 
-    \vcounter[8]_i_1 
-       (.I0(\vcounter[9]_i_3_n_0 ),
-        .I1(\vcounter_reg[9]_0 [8]),
-        .I2(\vcounter[9]_i_4_n_0 ),
-        .I3(\vcounter_reg[9]_0 [7]),
-        .I4(\vcounter_reg[9]_0 [6]),
-        .O(\vcounter[8]_i_1_n_0 ));
-  LUT1 #(
-    .INIT(2'h1)) 
-    \vcounter[9]_i_1 
-       (.I0(\hcounter[9]_i_3_n_0 ),
-        .O(vcounter));
-  LUT6 #(
-    .INIT(64'h2888888888888888)) 
-    \vcounter[9]_i_2 
-       (.I0(\vcounter[9]_i_3_n_0 ),
-        .I1(\vcounter_reg[9]_0 [9]),
-        .I2(\vcounter_reg[9]_0 [6]),
-        .I3(\vcounter_reg[9]_0 [7]),
-        .I4(\vcounter_reg[9]_0 [8]),
-        .I5(\vcounter[9]_i_4_n_0 ),
-        .O(\vcounter[9]_i_2_n_0 ));
-  LUT5 #(
-    .INIT(32'hFFFFFFFE)) 
-    \vcounter[9]_i_3 
        (.I0(\vcounter[9]_i_5_n_0 ),
-        .I1(\vcounter_reg[9]_0 [6]),
-        .I2(\vcounter_reg[9]_0 [7]),
+        .I1(\vcounter_reg[9]_0 [1]),
+        .I2(\vcounter_reg[9]_0 [3]),
         .I3(\vcounter_reg[9]_0 [4]),
         .I4(\vcounter_reg[9]_0 [5]),
-        .O(\vcounter[9]_i_3_n_0 ));
+        .I5(\vcounter_reg[9]_0 [0]),
+        .O(\vcounter[0]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT2 #(
+    .INIT(4'h6)) 
+    \vcounter[1]_i_1 
+       (.I0(\vcounter_reg[9]_0 [1]),
+        .I1(\vcounter_reg[9]_0 [0]),
+        .O(\vcounter[1]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT5 #(
+    .INIT(32'h6A6C6A6A)) 
+    \vcounter[2]_i_1 
+       (.I0(\vcounter_reg[9]_0 [2]),
+        .I1(\vcounter_reg[9]_0 [0]),
+        .I2(\vcounter_reg[9]_0 [1]),
+        .I3(\vcounter[3]_i_2_n_0 ),
+        .I4(\vcounter[9]_i_5_n_0 ),
+        .O(\vcounter[2]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'h8000000000000000)) 
-    \vcounter[9]_i_4 
+    .INIT(64'h66AAAFA066AAAAAA)) 
+    \vcounter[3]_i_1 
+       (.I0(\vcounter_reg[9]_0 [3]),
+        .I1(\vcounter_reg[9]_0 [2]),
+        .I2(\vcounter[3]_i_2_n_0 ),
+        .I3(\vcounter_reg[9]_0 [0]),
+        .I4(\vcounter_reg[9]_0 [1]),
+        .I5(\vcounter[9]_i_5_n_0 ),
+        .O(\vcounter[3]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  LUT3 #(
+    .INIT(8'hEF)) 
+    \vcounter[3]_i_2 
        (.I0(\vcounter_reg[9]_0 [5]),
         .I1(\vcounter_reg[9]_0 [4]),
         .I2(\vcounter_reg[9]_0 [3]),
-        .I3(\vcounter_reg[9]_0 [0]),
-        .I4(\vcounter_reg[9]_0 [2]),
-        .I5(\vcounter_reg[9]_0 [1]),
-        .O(\vcounter[9]_i_4_n_0 ));
+        .O(\vcounter[3]_i_2_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT5 #(
+    .INIT(32'h6AAAAAAA)) 
+    \vcounter[4]_i_1 
+       (.I0(\vcounter_reg[9]_0 [4]),
+        .I1(\vcounter_reg[9]_0 [1]),
+        .I2(\vcounter_reg[9]_0 [0]),
+        .I3(\vcounter_reg[9]_0 [2]),
+        .I4(\vcounter_reg[9]_0 [3]),
+        .O(\vcounter[4]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEFFFFFFFFFFFFFFF)) 
-    \vcounter[9]_i_5 
+    .INIT(64'h7FFFFFFF80000000)) 
+    \vcounter[5]_i_1 
        (.I0(\vcounter_reg[9]_0 [1]),
-        .I1(\vcounter_reg[9]_0 [8]),
-        .I2(\vcounter_reg[9]_0 [9]),
+        .I1(\vcounter_reg[9]_0 [0]),
+        .I2(\vcounter_reg[9]_0 [2]),
         .I3(\vcounter_reg[9]_0 [3]),
+        .I4(\vcounter_reg[9]_0 [4]),
+        .I5(\vcounter_reg[9]_0 [5]),
+        .O(\vcounter[5]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT2 #(
+    .INIT(4'h6)) 
+    \vcounter[6]_i_1 
+       (.I0(\vcounter_reg[9]_0 [6]),
+        .I1(\vcounter[8]_i_2_n_0 ),
+        .O(\vcounter[6]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT3 #(
+    .INIT(8'h6A)) 
+    \vcounter[7]_i_1 
+       (.I0(\vcounter_reg[9]_0 [7]),
+        .I1(\vcounter[8]_i_2_n_0 ),
+        .I2(\vcounter_reg[9]_0 [6]),
+        .O(\vcounter[7]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT4 #(
+    .INIT(16'h6AAA)) 
+    \vcounter[8]_i_1 
+       (.I0(\vcounter_reg[9]_0 [8]),
+        .I1(\vcounter_reg[9]_0 [6]),
+        .I2(\vcounter[8]_i_2_n_0 ),
+        .I3(\vcounter_reg[9]_0 [7]),
+        .O(\vcounter[8]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'h8000000000000000)) 
+    \vcounter[8]_i_2 
+       (.I0(\vcounter_reg[9]_0 [5]),
+        .I1(\vcounter_reg[9]_0 [4]),
+        .I2(\vcounter_reg[9]_0 [3]),
+        .I3(\vcounter_reg[9]_0 [2]),
         .I4(\vcounter_reg[9]_0 [0]),
-        .I5(\vcounter_reg[9]_0 [2]),
+        .I5(\vcounter_reg[9]_0 [1]),
+        .O(\vcounter[8]_i_2_n_0 ));
+  LUT6 #(
+    .INIT(64'h0000040000000000)) 
+    \vcounter[9]_i_1 
+       (.I0(Q[5]),
+        .I1(\hcounter[9]_i_3_n_0 ),
+        .I2(Q[6]),
+        .I3(Q[8]),
+        .I4(Q[7]),
+        .I5(Q[9]),
+        .O(vcounter));
+  LUT6 #(
+    .INIT(64'hD2D2D2D2D200D2D2)) 
+    \vcounter[9]_i_2 
+       (.I0(vsync_INST_0_i_2_n_0),
+        .I1(\vcounter[9]_i_3_n_0 ),
+        .I2(\vcounter_reg[9]_0 [9]),
+        .I3(\vcounter[9]_i_4_n_0 ),
+        .I4(\vcounter[9]_i_5_n_0 ),
+        .I5(\vcounter_reg[9]_0 [0]),
+        .O(\vcounter[9]_i_2_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT5 #(
+    .INIT(32'h7FFFFFFF)) 
+    \vcounter[9]_i_3 
+       (.I0(\vcounter_reg[9]_0 [1]),
+        .I1(\vcounter_reg[9]_0 [0]),
+        .I2(\vcounter_reg[9]_0 [2]),
+        .I3(\vcounter_reg[9]_0 [3]),
+        .I4(\vcounter_reg[9]_0 [4]),
+        .O(\vcounter[9]_i_3_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  LUT4 #(
+    .INIT(16'hFFFB)) 
+    \vcounter[9]_i_4 
+       (.I0(\vcounter_reg[9]_0 [1]),
+        .I1(\vcounter_reg[9]_0 [3]),
+        .I2(\vcounter_reg[9]_0 [4]),
+        .I3(\vcounter_reg[9]_0 [5]),
+        .O(\vcounter[9]_i_4_n_0 ));
+  LUT5 #(
+    .INIT(32'h00040000)) 
+    \vcounter[9]_i_5 
+       (.I0(\vcounter_reg[9]_0 [6]),
+        .I1(\vcounter_reg[9]_0 [9]),
+        .I2(\vcounter_reg[9]_0 [8]),
+        .I3(\vcounter_reg[9]_0 [7]),
+        .I4(\vcounter_reg[9]_0 [2]),
         .O(\vcounter[9]_i_5_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
@@ -559,35 +524,40 @@ module part_1_vga_timing_0_0_vga_timing
         .Q(\vcounter_reg[9]_0 [9]),
         .R(p_0_in));
   LUT6 #(
-    .INIT(64'h2222222222AA222A)) 
+    .INIT(64'h0000050000001500)) 
     ven_INST_0
-       (.I0(ven_INST_0_i_1_n_0),
-        .I1(Q[9]),
-        .I2(Q[6]),
-        .I3(Q[7]),
-        .I4(ven_INST_0_i_2_n_0),
+       (.I0(vsync_INST_0_i_2_n_0),
+        .I1(Q[7]),
+        .I2(Q[9]),
+        .I3(rst_n),
+        .I4(\vcounter_reg[9]_0 [9]),
         .I5(Q[8]),
         .O(ven));
   LUT6 #(
-    .INIT(64'h000000004FFFFFFF)) 
-    ven_INST_0_i_1
-       (.I0(\vcounter_reg[9]_0 [5]),
-        .I1(\vcounter[5]_i_2_n_0 ),
-        .I2(\vcounter_reg[9]_0 [8]),
-        .I3(\vcounter_reg[9]_0 [6]),
-        .I4(\vcounter_reg[9]_0 [7]),
-        .I5(\vcounter_reg[9]_0 [9]),
-        .O(ven_INST_0_i_1_n_0));
-  LUT6 #(
-    .INIT(64'h7FFFFFFFFFFFFFFF)) 
-    ven_INST_0_i_2
-       (.I0(Q[4]),
-        .I1(Q[2]),
-        .I2(Q[0]),
-        .I3(Q[1]),
-        .I4(Q[3]),
-        .I5(Q[5]),
-        .O(ven_INST_0_i_2_n_0));
+    .INIT(64'hFFFEFFFFFFFFFFFF)) 
+    vsync_INST_0
+       (.I0(vsync_INST_0_i_1_n_0),
+        .I1(\vcounter_reg[9]_0 [4]),
+        .I2(\vcounter_reg[9]_0 [9]),
+        .I3(\vcounter_reg[9]_0 [0]),
+        .I4(\vcounter_reg[9]_0 [1]),
+        .I5(vsync_INST_0_i_2_n_0),
+        .O(vsync));
+  LUT2 #(
+    .INIT(4'h7)) 
+    vsync_INST_0_i_1
+       (.I0(\vcounter_reg[9]_0 [2]),
+        .I1(\vcounter_reg[9]_0 [3]),
+        .O(vsync_INST_0_i_1_n_0));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT4 #(
+    .INIT(16'h8000)) 
+    vsync_INST_0_i_2
+       (.I0(\vcounter_reg[9]_0 [6]),
+        .I1(\vcounter_reg[9]_0 [8]),
+        .I2(\vcounter_reg[9]_0 [5]),
+        .I3(\vcounter_reg[9]_0 [7]),
+        .O(vsync_INST_0_i_2_n_0));
 endmodule
 `ifndef GLBL
 `define GLBL

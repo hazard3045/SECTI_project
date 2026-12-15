@@ -70,7 +70,8 @@ ENTITY part_1_reg3_gen_0_0 IS
     out_VGA_R : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
     out_VGA_G : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
     out_VGA_B : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
-    out_reserved : OUT STD_LOGIC
+    out_reserved : OUT STD_LOGIC;
+    mask_id : IN STD_LOGIC_VECTOR(2 DOWNTO 0)
   );
 END part_1_reg3_gen_0_0;
 
@@ -78,9 +79,6 @@ ARCHITECTURE part_1_reg3_gen_0_0_arch OF part_1_reg3_gen_0_0 IS
   ATTRIBUTE DowngradeIPIdentifiedWarnings : STRING;
   ATTRIBUTE DowngradeIPIdentifiedWarnings OF part_1_reg3_gen_0_0_arch: ARCHITECTURE IS "yes";
   COMPONENT reg3_gen IS
-    GENERIC (
-      mask : INTEGER
-    );
     PORT (
       clk : IN STD_LOGIC;
       rst_n : IN STD_LOGIC;
@@ -97,7 +95,8 @@ ARCHITECTURE part_1_reg3_gen_0_0_arch OF part_1_reg3_gen_0_0 IS
       out_VGA_R : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
       out_VGA_G : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
       out_VGA_B : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
-      out_reserved : OUT STD_LOGIC
+      out_reserved : OUT STD_LOGIC;
+      mask_id : IN STD_LOGIC_VECTOR(2 DOWNTO 0)
     );
   END COMPONENT reg3_gen;
   ATTRIBUTE IP_DEFINITION_SOURCE : STRING;
@@ -110,9 +109,6 @@ ARCHITECTURE part_1_reg3_gen_0_0_arch OF part_1_reg3_gen_0_0 IS
   ATTRIBUTE X_INTERFACE_INFO OF clk: SIGNAL IS "xilinx.com:signal:clock:1.0 clk CLK";
 BEGIN
   U0 : reg3_gen
-    GENERIC MAP (
-      mask => 5
-    )
     PORT MAP (
       clk => clk,
       rst_n => rst_n,
@@ -129,6 +125,7 @@ BEGIN
       out_VGA_R => out_VGA_R,
       out_VGA_G => out_VGA_G,
       out_VGA_B => out_VGA_B,
-      out_reserved => out_reserved
+      out_reserved => out_reserved,
+      mask_id => mask_id
     );
 END part_1_reg3_gen_0_0_arch;

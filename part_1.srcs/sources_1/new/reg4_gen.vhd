@@ -33,9 +33,6 @@ use IEEE.numeric_std.all;
 --use UNISIM.VComponents.all;
 
 entity reg4_gen is
-    generic(
-        mask : integer range 0 to 7 := 5
-    );
     Port ( clk : in STD_LOGIC;
            rst_n : in STD_LOGIC;
            module_x : in STD_LOGIC_VECTOR (4 downto 0);
@@ -45,6 +42,7 @@ entity reg4_gen is
            VGA_G : in STD_LOGIC_VECTOR (3 downto 0);
            VGA_B : in STD_LOGIC_VECTOR (3 downto 0);
            reserved : in STD_LOGIC;
+           mask_id : in STD_LOGIC_VECTOR(2 downto 0);
            out_module_x : out STD_LOGIC_VECTOR (4 downto 0);
            out_module_y : out STD_LOGIC_VECTOR (4 downto 0);
            out_n : out STD_LOGIC_VECTOR (2 downto 0);
@@ -58,11 +56,14 @@ architecture Behavioral of reg4_gen is
 
    signal x : natural range 0 to 31;
    signal y : natural range 0 to 31;
+   signal mask : natural range 0 to 7 := 5;
     
    begin
         -- Assignations concurrentes (combinatoires, 0 cycle de retard)
+        
         x <= to_integer(unsigned(module_x));
         y <= to_integer(unsigned(module_y)); 
+        mask <= to_integer(unsigned(mask_id));
 
 
     process(clk)

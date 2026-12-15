@@ -1,7 +1,7 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
--- Date        : Wed Dec  9 14:47:44 2026
+-- Date        : Tue Dec 15 16:31:54 2026
 -- Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 -- Command     : write_vhdl -force -mode funcsim
 --               /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg3_gen_0_0/part_1_reg3_gen_0_0_sim_netlist.vhdl
@@ -29,8 +29,9 @@ entity part_1_reg3_gen_0_0_reg3_gen is
     n : in STD_LOGIC_VECTOR ( 2 downto 0 );
     reserved : in STD_LOGIC;
     VGA_B : in STD_LOGIC_VECTOR ( 3 downto 0 );
-    VGA_G : in STD_LOGIC_VECTOR ( 3 downto 0 );
     VGA_R : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    VGA_G : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    mask_id : in STD_LOGIC_VECTOR ( 2 downto 0 );
     rst_n : in STD_LOGIC
   );
   attribute ORIG_REF_NAME : string;
@@ -52,69 +53,92 @@ architecture STRUCTURE of part_1_reg3_gen_0_0_reg3_gen is
   signal \out_VGA_R[0]_i_1_n_0\ : STD_LOGIC;
   signal \out_VGA_R[1]_i_1_n_0\ : STD_LOGIC;
   signal \out_VGA_R[2]_i_1_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_10_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_11_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_12_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_13_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_14_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_15_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_16_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_17_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_18_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_19_n_0\ : STD_LOGIC;
   signal \out_VGA_R[3]_i_1_n_0\ : STD_LOGIC;
-  signal \out_VGA_R[3]_i_3_n_0\ : STD_LOGIC;
-  signal \out_VGA_R[3]_i_6_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_20_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_21_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_22_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_23_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_2_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_4_n_0\ : STD_LOGIC;
   signal \out_VGA_R[3]_i_7_n_0\ : STD_LOGIC;
   signal \out_VGA_R[3]_i_8_n_0\ : STD_LOGIC;
+  signal \out_VGA_R[3]_i_9_n_0\ : STD_LOGIC;
   signal \out_module_x[4]_i_1_n_0\ : STD_LOGIC;
   signal out_reserved_i_1_n_0 : STD_LOGIC;
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_3\ : label is "soft_lutpair0";
-  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_6\ : label is "soft_lutpair1";
-  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_7\ : label is "soft_lutpair1";
-  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_8\ : label is "soft_lutpair0";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_10\ : label is "soft_lutpair3";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_11\ : label is "soft_lutpair5";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_12\ : label is "soft_lutpair3";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_13\ : label is "soft_lutpair4";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_15\ : label is "soft_lutpair0";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_17\ : label is "soft_lutpair4";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_18\ : label is "soft_lutpair5";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_20\ : label is "soft_lutpair2";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_21\ : label is "soft_lutpair0";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_22\ : label is "soft_lutpair1";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_23\ : label is "soft_lutpair1";
+  attribute SOFT_HLUTNM of \out_VGA_R[3]_i_8\ : label is "soft_lutpair2";
 begin
 \out_VGA_B[0]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_B(0),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_B(0),
       O => \out_VGA_B[0]_i_1_n_0\
     );
 \out_VGA_B[1]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_B(1),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_B(1),
       O => \out_VGA_B[1]_i_1_n_0\
     );
 \out_VGA_B[2]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_B(2),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_B(2),
       O => \out_VGA_B[2]_i_1_n_0\
     );
 \out_VGA_B[3]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_B(3),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_B(3),
       O => \out_VGA_B[3]_i_1_n_0\
     );
 \out_VGA_B_reg[0]\: unisim.vcomponents.FDRE
@@ -151,54 +175,54 @@ begin
     );
 \out_VGA_G[0]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_G(0),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_G(0),
       O => \out_VGA_G[0]_i_1_n_0\
     );
 \out_VGA_G[1]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_G(1),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_G(1),
       O => \out_VGA_G[1]_i_1_n_0\
     );
 \out_VGA_G[2]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_G(2),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_G(2),
       O => \out_VGA_G[2]_i_1_n_0\
     );
 \out_VGA_G[3]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_G(3),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_G(3),
       O => \out_VGA_G[3]_i_1_n_0\
     );
 \out_VGA_G_reg[0]\: unisim.vcomponents.FDRE
@@ -235,139 +259,318 @@ begin
     );
 \out_VGA_R[0]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_R(0),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_R(0),
       O => \out_VGA_R[0]_i_1_n_0\
     );
 \out_VGA_R[1]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_R(1),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_R(1),
       O => \out_VGA_R[1]_i_1_n_0\
     );
 \out_VGA_R[2]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_R(2),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_R(2),
       O => \out_VGA_R[2]_i_1_n_0\
     );
 \out_VGA_R[3]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"EEEEE2AA2222E2AA"
+      INIT => X"B8BBFFFFB8880000"
     )
         port map (
-      I0 => VGA_R(3),
-      I1 => out_VGA_R110_out,
-      I2 => \out_VGA_R[3]_i_3_n_0\,
+      I0 => \out_VGA_R[3]_i_2_n_0\,
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R[3]_i_4_n_0\,
       I3 => \out_VGA_R1__9\,
-      I4 => out_VGA_R17_out,
-      I5 => \out_VGA_R[3]_i_6_n_0\,
+      I4 => out_VGA_R110_out,
+      I5 => VGA_R(3),
       O => \out_VGA_R[3]_i_1_n_0\
     );
-\out_VGA_R[3]_i_2\: unisim.vcomponents.LUT3
+\out_VGA_R[3]_i_10\: unisim.vcomponents.LUT5
     generic map(
-      INIT => X"38"
+      INIT => X"EF00EE18"
     )
         port map (
-      I0 => n(0),
-      I1 => n(1),
-      I2 => n(2),
-      O => out_VGA_R110_out
+      I0 => module_y(1),
+      I1 => module_y(2),
+      I2 => module_y(4),
+      I3 => module_y(3),
+      I4 => module_y(0),
+      O => \out_VGA_R[3]_i_10_n_0\
     );
-\out_VGA_R[3]_i_3\: unisim.vcomponents.LUT5
+\out_VGA_R[3]_i_11\: unisim.vcomponents.LUT4
     generic map(
-      INIT => X"EFFFB2BE"
-    )
-        port map (
-      I0 => module_x(1),
-      I1 => module_x(2),
-      I2 => module_x(4),
-      I3 => module_x(0),
-      I4 => module_x(3),
-      O => \out_VGA_R[3]_i_3_n_0\
-    );
-\out_VGA_R[3]_i_4\: unisim.vcomponents.LUT6
-    generic map(
-      INIT => X"8A8A8A8A888A8A82"
-    )
-        port map (
-      I0 => \out_VGA_R[3]_i_7_n_0\,
-      I1 => module_x(4),
-      I2 => module_x(3),
-      I3 => module_x(2),
-      I4 => module_x(1),
-      I5 => module_x(0),
-      O => \out_VGA_R1__9\
-    );
-\out_VGA_R[3]_i_5\: unisim.vcomponents.LUT6
-    generic map(
-      INIT => X"AA08AA0AAA0AA82A"
-    )
-        port map (
-      I0 => \out_VGA_R[3]_i_8_n_0\,
-      I1 => module_y(0),
-      I2 => module_y(3),
-      I3 => module_y(4),
-      I4 => module_y(2),
-      I5 => module_y(1),
-      O => out_VGA_R17_out
-    );
-\out_VGA_R[3]_i_6\: unisim.vcomponents.LUT5
-    generic map(
-      INIT => X"EEFF2BBD"
-    )
-        port map (
-      I0 => module_y(2),
-      I1 => module_y(1),
-      I2 => module_y(0),
-      I3 => module_y(4),
-      I4 => module_y(3),
-      O => \out_VGA_R[3]_i_6_n_0\
-    );
-\out_VGA_R[3]_i_7\: unisim.vcomponents.LUT5
-    generic map(
-      INIT => X"00000004"
+      INIT => X"FFF7"
     )
         port map (
       I0 => module_y(0),
-      I1 => module_y(3),
-      I2 => module_y(4),
+      I1 => module_y(4),
+      I2 => module_y(2),
       I3 => module_y(1),
-      I4 => module_y(2),
-      O => \out_VGA_R[3]_i_7_n_0\
+      O => \out_VGA_R[3]_i_11_n_0\
     );
-\out_VGA_R[3]_i_8\: unisim.vcomponents.LUT5
+\out_VGA_R[3]_i_12\: unisim.vcomponents.LUT5
     generic map(
-      INIT => X"00000004"
+      INIT => X"FF31FE37"
+    )
+        port map (
+      I0 => module_y(1),
+      I1 => module_y(3),
+      I2 => module_y(0),
+      I3 => module_y(4),
+      I4 => module_y(2),
+      O => \out_VGA_R[3]_i_12_n_0\
+    );
+\out_VGA_R[3]_i_13\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"CCC4DCC6"
     )
         port map (
       I0 => module_x(4),
       I1 => module_x(3),
+      I2 => module_x(1),
+      I3 => module_x(2),
+      I4 => module_x(0),
+      O => \out_VGA_R[3]_i_13_n_0\
+    );
+\out_VGA_R[3]_i_14\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"5F5FC03FAFAF3F3F"
+    )
+        port map (
+      I0 => mask_id(1),
+      I1 => mask_id(0),
+      I2 => \out_VGA_R[3]_i_21_n_0\,
+      I3 => mask_id(2),
+      I4 => \out_VGA_R[3]_i_22_n_0\,
+      I5 => \out_VGA_R[3]_i_23_n_0\,
+      O => \out_VGA_R[3]_i_14_n_0\
+    );
+\out_VGA_R[3]_i_15\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"01FE0000"
+    )
+        port map (
+      I0 => module_x(0),
+      I1 => module_x(2),
+      I2 => module_x(1),
+      I3 => module_x(3),
+      I4 => module_x(4),
+      O => \out_VGA_R[3]_i_15_n_0\
+    );
+\out_VGA_R[3]_i_16\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"C06D3A623FC8C5C7"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_21_n_0\,
+      I1 => mask_id(0),
+      I2 => \out_VGA_R[3]_i_23_n_0\,
+      I3 => \out_VGA_R[3]_i_22_n_0\,
+      I4 => mask_id(1),
+      I5 => mask_id(2),
+      O => \out_VGA_R[3]_i_16_n_0\
+    );
+\out_VGA_R[3]_i_17\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"FF31FE33"
+    )
+        port map (
+      I0 => module_x(1),
+      I1 => module_x(3),
       I2 => module_x(0),
-      I3 => module_x(1),
+      I3 => module_x(4),
       I4 => module_x(2),
+      O => \out_VGA_R[3]_i_17_n_0\
+    );
+\out_VGA_R[3]_i_18\: unisim.vcomponents.LUT4
+    generic map(
+      INIT => X"9F9C"
+    )
+        port map (
+      I0 => module_y(1),
+      I1 => module_y(2),
+      I2 => module_y(4),
+      I3 => module_y(3),
+      O => \out_VGA_R[3]_i_18_n_0\
+    );
+\out_VGA_R[3]_i_19\: unisim.vcomponents.LUT3
+    generic map(
+      INIT => X"76"
+    )
+        port map (
+      I0 => module_y(1),
+      I1 => module_y(4),
+      I2 => module_y(3),
+      O => \out_VGA_R[3]_i_19_n_0\
+    );
+\out_VGA_R[3]_i_2\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"FF470000"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_7_n_0\,
+      I1 => \out_VGA_R[3]_i_8_n_0\,
+      I2 => \out_VGA_R[3]_i_9_n_0\,
+      I3 => \out_VGA_R[3]_i_10_n_0\,
+      I4 => \out_VGA_R[3]_i_11_n_0\,
+      O => \out_VGA_R[3]_i_2_n_0\
+    );
+\out_VGA_R[3]_i_20\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"FFF70F18"
+    )
+        port map (
+      I0 => module_y(1),
+      I1 => module_y(2),
+      I2 => module_y(4),
+      I3 => module_y(3),
+      I4 => module_y(0),
+      O => \out_VGA_R[3]_i_20_n_0\
+    );
+\out_VGA_R[3]_i_21\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"C9C800AC"
+    )
+        port map (
+      I0 => module_x(0),
+      I1 => module_x(2),
+      I2 => module_x(1),
+      I3 => module_x(3),
+      I4 => module_x(4),
+      O => \out_VGA_R[3]_i_21_n_0\
+    );
+\out_VGA_R[3]_i_22\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"EFFF5446"
+    )
+        port map (
+      I0 => module_x(4),
+      I1 => module_x(3),
+      I2 => module_x(1),
+      I3 => module_x(2),
+      I4 => module_x(0),
+      O => \out_VGA_R[3]_i_22_n_0\
+    );
+\out_VGA_R[3]_i_23\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"A5A4009A"
+    )
+        port map (
+      I0 => module_x(0),
+      I1 => module_x(2),
+      I2 => module_x(1),
+      I3 => module_x(3),
+      I4 => module_x(4),
+      O => \out_VGA_R[3]_i_23_n_0\
+    );
+\out_VGA_R[3]_i_3\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"0001000000000000"
+    )
+        port map (
+      I0 => module_x(4),
+      I1 => module_x(0),
+      I2 => module_x(1),
+      I3 => module_x(2),
+      I4 => module_x(3),
+      I5 => \out_VGA_R[3]_i_12_n_0\,
+      O => out_VGA_R17_out
+    );
+\out_VGA_R[3]_i_4\: unisim.vcomponents.LUT4
+    generic map(
+      INIT => X"ABFB"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_13_n_0\,
+      I1 => \out_VGA_R[3]_i_14_n_0\,
+      I2 => \out_VGA_R[3]_i_15_n_0\,
+      I3 => \out_VGA_R[3]_i_16_n_0\,
+      O => \out_VGA_R[3]_i_4_n_0\
+    );
+\out_VGA_R[3]_i_5\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"0001000000000000"
+    )
+        port map (
+      I0 => module_y(4),
+      I1 => module_y(0),
+      I2 => module_y(1),
+      I3 => module_y(2),
+      I4 => module_y(3),
+      I5 => \out_VGA_R[3]_i_17_n_0\,
+      O => \out_VGA_R1__9\
+    );
+\out_VGA_R[3]_i_6\: unisim.vcomponents.LUT3
+    generic map(
+      INIT => X"2C"
+    )
+        port map (
+      I0 => n(0),
+      I1 => n(2),
+      I2 => n(1),
+      O => out_VGA_R110_out
+    );
+\out_VGA_R[3]_i_7\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"EB99EBCCEBAAEBFF"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_18_n_0\,
+      I1 => \out_VGA_R[3]_i_19_n_0\,
+      I2 => mask_id(1),
+      I3 => \out_VGA_R[3]_i_20_n_0\,
+      I4 => mask_id(0),
+      I5 => mask_id(2),
+      O => \out_VGA_R[3]_i_7_n_0\
+    );
+\out_VGA_R[3]_i_8\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"1FF01EF8"
+    )
+        port map (
+      I0 => module_y(1),
+      I1 => module_y(2),
+      I2 => module_y(4),
+      I3 => module_y(3),
+      I4 => module_y(0),
       O => \out_VGA_R[3]_i_8_n_0\
+    );
+\out_VGA_R[3]_i_9\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"34E2CB7B0795F80C"
+    )
+        port map (
+      I0 => \out_VGA_R[3]_i_18_n_0\,
+      I1 => \out_VGA_R[3]_i_19_n_0\,
+      I2 => mask_id(1),
+      I3 => \out_VGA_R[3]_i_20_n_0\,
+      I4 => mask_id(2),
+      I5 => mask_id(0),
+      O => \out_VGA_R[3]_i_9_n_0\
     );
 \out_VGA_R_reg[0]\: unisim.vcomponents.FDRE
      port map (
@@ -515,15 +718,15 @@ begin
     );
 out_reserved_i_1: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"BEAEBEAEBEAEAAAA"
+      INIT => X"AAAAFEAAFEFEAAAA"
     )
         port map (
       I0 => reserved,
-      I1 => n(2),
-      I2 => n(1),
+      I1 => out_VGA_R17_out,
+      I2 => \out_VGA_R1__9\,
       I3 => n(0),
-      I4 => \out_VGA_R1__9\,
-      I5 => out_VGA_R17_out,
+      I4 => n(2),
+      I5 => n(1),
       O => out_reserved_i_1_n_0
     );
 out_reserved_reg: unisim.vcomponents.FDRE
@@ -556,7 +759,8 @@ entity part_1_reg3_gen_0_0 is
     out_VGA_R : out STD_LOGIC_VECTOR ( 3 downto 0 );
     out_VGA_G : out STD_LOGIC_VECTOR ( 3 downto 0 );
     out_VGA_B : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    out_reserved : out STD_LOGIC
+    out_reserved : out STD_LOGIC;
+    mask_id : in STD_LOGIC_VECTOR ( 2 downto 0 )
   );
   attribute NotValidForBitStream : boolean;
   attribute NotValidForBitStream of part_1_reg3_gen_0_0 : entity is true;
@@ -584,6 +788,7 @@ U0: entity work.part_1_reg3_gen_0_0_reg3_gen
       VGA_G(3 downto 0) => VGA_G(3 downto 0),
       VGA_R(3 downto 0) => VGA_R(3 downto 0),
       clk => clk,
+      mask_id(2 downto 0) => mask_id(2 downto 0),
       module_x(4 downto 0) => module_x(4 downto 0),
       module_y(4 downto 0) => module_y(4 downto 0),
       n(2 downto 0) => n(2 downto 0),

@@ -1,7 +1,7 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
--- Date        : Wed Dec  9 09:50:01 2026
+-- Date        : Wed Dec  9 10:23:05 2026
 -- Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 -- Command     : write_vhdl -force -mode funcsim
 --               /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg2_gen_0_0/part_1_reg2_gen_0_0_sim_netlist.vhdl
@@ -27,6 +27,7 @@ entity part_1_reg2_gen_0_0_reg2_gen is
     clk : in STD_LOGIC;
     module_y : in STD_LOGIC_VECTOR ( 4 downto 0 );
     n : in STD_LOGIC_VECTOR ( 2 downto 0 );
+    reserved : in STD_LOGIC;
     VGA_B : in STD_LOGIC_VECTOR ( 3 downto 0 );
     VGA_G : in STD_LOGIC_VECTOR ( 3 downto 0 );
     VGA_R : in STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -54,7 +55,7 @@ architecture STRUCTURE of part_1_reg2_gen_0_0_reg2_gen is
   signal \out_VGA_R[3]_i_1_n_0\ : STD_LOGIC;
   signal \out_VGA_R[3]_i_5_n_0\ : STD_LOGIC;
   signal \out_VGA_R[3]_i_6_n_0\ : STD_LOGIC;
-  signal out_reserved1_out : STD_LOGIC;
+  signal out_reserved_i_1_n_0 : STD_LOGIC;
   signal p_0_in : STD_LOGIC;
   attribute SOFT_HLUTNM : string;
   attribute SOFT_HLUTNM of \out_VGA_R[3]_i_4\ : label is "soft_lutpair0";
@@ -483,22 +484,23 @@ begin
       Q => out_n(2),
       S => p_0_in
     );
-out_reserved_i_1: unisim.vcomponents.LUT4
+out_reserved_i_1: unisim.vcomponents.LUT5
     generic map(
-      INIT => X"6660"
+      INIT => X"AAFEFEAA"
     )
         port map (
-      I0 => n(1),
-      I1 => n(2),
+      I0 => reserved,
+      I1 => out_VGA_R16_out,
       I2 => \out_VGA_R1__9\,
-      I3 => out_VGA_R16_out,
-      O => out_reserved1_out
+      I3 => n(2),
+      I4 => n(1),
+      O => out_reserved_i_1_n_0
     );
 out_reserved_reg: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => '1',
-      D => out_reserved1_out,
+      D => out_reserved_i_1_n_0,
       Q => out_reserved,
       R => p_0_in
     );
@@ -562,6 +564,7 @@ U0: entity work.part_1_reg2_gen_0_0_reg2_gen
       out_module_y(4 downto 0) => out_module_y(4 downto 0),
       out_n(2 downto 0) => out_n(2 downto 0),
       out_reserved => out_reserved,
+      reserved => reserved,
       rst_n => rst_n
     );
 end STRUCTURE;

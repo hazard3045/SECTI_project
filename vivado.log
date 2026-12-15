@@ -2,8 +2,8 @@
 # Vivado v2020.2 (64-bit)
 # SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
 # IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
-# Start of session at: Wed Dec  9 16:01:26 2026
-# Process ID: 217071
+# Start of session at: Tue Dec 15 15:15:40 2026
+# Process ID: 99121
 # Current directory: /users/local/SECTI/part_1_student_2026
 # Command line: vivado
 # Log file: /users/local/SECTI/part_1_student_2026/vivado.log
@@ -14,11 +14,576 @@ open_project /users/local/SECTI/part_1_student_2026/part_1.xpr
 Scanning sources...
 Finished scanning sources
 INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/users/local/SECTI/ip_repo/data_processing_1.0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'.
+WARNING: [IP_Flow 19-3664] IP 'part_1_processing_system7_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_processing_system7_0_0/part_1_processing_system7_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_processing_system7_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_processing_system7_0_0/part_1_processing_system7_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_processing_system7_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_processing_system7_0_0/part_1_processing_system7_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_processing_system7_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_processing_system7_0_0/part_1_processing_system7_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_processing_system7_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_processing_system7_0_0/part_1_processing_system7_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_axi_gpio_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_axi_gpio_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_axi_gpio_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_axi_gpio_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_axi_gpio_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_axi_gpio_1_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_axi_gpio_1_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_axi_gpio_1_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_axi_gpio_1_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_axi_gpio_1_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_xbar_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_xbar_0/part_1_xbar_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_xbar_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_xbar_0/part_1_xbar_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_xbar_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_xbar_0/part_1_xbar_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_xbar_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_xbar_0/part_1_xbar_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_xbar_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_xbar_0/part_1_xbar_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_auto_pc_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_auto_pc_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_auto_pc_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_auto_pc_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_auto_pc_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_rst_ps7_0_100M_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_rst_ps7_0_100M_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_rst_ps7_0_100M_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_rst_ps7_0_100M_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_rst_ps7_0_100M_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_reg4_gen_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg4_gen_0_0/part_1_reg4_gen_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_reg4_gen_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg4_gen_0_0/part_1_reg4_gen_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_reg4_gen_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg4_gen_0_0/part_1_reg4_gen_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_reg4_gen_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg4_gen_0_0/part_1_reg4_gen_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_reg4_gen_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg4_gen_0_0/part_1_reg4_gen_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_data_processing_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_data_processing_0_0/part_1_data_processing_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_data_processing_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_data_processing_0_0/part_1_data_processing_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_data_processing_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_data_processing_0_0/part_1_data_processing_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_data_processing_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_data_processing_0_0/part_1_data_processing_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_data_processing_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_data_processing_0_0/part_1_data_processing_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_reg5_gen_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg5_gen_0_0/part_1_reg5_gen_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_reg5_gen_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg5_gen_0_0/part_1_reg5_gen_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_reg5_gen_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg5_gen_0_0/part_1_reg5_gen_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_reg5_gen_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg5_gen_0_0/part_1_reg5_gen_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'part_1_reg5_gen_0_0' generated file not found '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg5_gen_0_0/part_1_reg5_gen_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+INFO: [IP_Flow 19-3899] Cannot get the environment domain name variable for the component vendor name. Setting the vendor name to 'user.org'.
+open_project: Time (s): cpu = 00:00:19 ; elapsed = 00:00:31 . Memory (MB): peak = 7317.645 ; gain = 152.262 ; free physical = 9502 ; free virtual = 15316
+update_compile_order -fileset sources_1
+open_bd_design {/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd}
+Reading block design file </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd>...
+Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - proc_sys_reset_0
+Adding component instance block -- xilinx.com:module_ref:vga_timing:1.0 - vga_timing_0
+Adding component instance block -- xilinx.com:module_ref:prime:1.0 - Sync
+Adding component instance block -- xilinx.com:module_ref:optimus:1.0 - Transformer
+Adding component instance block -- xilinx.com:module_ref:frame_composition:1.0 - frame_composition_0
+Adding component instance block -- xilinx.com:module_ref:reg0_gen:1.0 - reg0_gen_0
+Adding component instance block -- xilinx.com:module_ref:reg2_gen:1.0 - reg2_gen_0
+Adding component instance block -- xilinx.com:module_ref:reg3_gen:1.0 - reg3_gen_0
+Adding component instance block -- xilinx.com:module_ref:reg1_gen:1.0 - reg1_gen_0
+Adding component instance block -- xilinx.com:ip:processing_system7:5.5 - processing_system7_0
+Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - switch
+Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - btns
+Adding component instance block -- xilinx.com:ip:axi_interconnect:2.1 - ps7_0_axi_periph
+Adding component instance block -- xilinx.com:ip:axi_crossbar:2.1 - xbar
+Adding component instance block -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_ps7_0_100M
+Adding component instance block -- xilinx.com:ip:xlconcat:2.1 - xlconcat_0
+Adding component instance block -- xilinx.com:module_ref:reg4_gen:1.0 - reg4_gen_0
+Adding component instance block -- user.org:user:data_processing:1.0 - data_processing_0
+Adding component instance block -- xilinx.com:module_ref:reg5_gen:1.0 - reg5_gen_0
+Successfully read diagram <part_1> from block design file </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd>
+open_bd_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:25 . Memory (MB): peak = 7737.855 ; gain = 0.000 ; free physical = 8998 ; free virtual = 15021
+startgroup
+set_property -dict [list CONFIG.delay {7}] [get_bd_cells Sync]
+endgroup
+ipx::edit_ip_in_project -upgrade true -name data_processing_v1_0_project -directory /users/local/SECTI/part_1_student_2026/part_1.tmp/data_processing_v1_0_project /users/local/SECTI/ip_repo/data_processing_1.0/component.xml
+INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'.
-INFO: [IP_Flow 19-3899] Cannot get the environment domain name variable for the component vendor name. Setting the vendor name to 'user.org'.
-open_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:10 . Memory (MB): peak = 7431.684 ; gain = 113.305 ; free physical = 6094 ; free virtual = 14224
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/users/local/SECTI/ip_repo/data_processing_1.0'.
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+ipx::edit_ip_in_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 9132.562 ; gain = 0.000 ; free physical = 8770 ; free virtual = 15062
 update_compile_order -fileset sources_1
+close_project
+update_module_reference part_1_reg5_gen_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/users/local/SECTI/ip_repo/data_processing_1.0'.
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to kill process with pid <96995> on the remote host No such file or directory
+
+INFO: [IP_Flow 19-1972] Upgraded part_1_reg5_gen_0_0 from reg5_gen_v1_0 1.0 to reg5_gen_v1_0 1.0
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+update_module_reference: Time (s): cpu = 00:00:27 ; elapsed = 00:00:12 . Memory (MB): peak = 9132.562 ; gain = 0.000 ; free physical = 8687 ; free virtual = 14955
+reset_run synth_1
+reset_run part_1_prime_0_0_synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd
+INFO: [BD 41-1029] Generation completed for the IP Integrator block Sync .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block reg5_gen_0 .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/s00_couplers/auto_pc .
+Exporting to file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1.hwh
+Generated Block Design Tcl file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1_bd.tcl
+Generated Hardware Definition File /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.hwdef
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_auto_pc_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_axi_gpio_0_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_axi_gpio_1_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_data_processing_0_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_processing_system7_0_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_rst_ps7_0_100M_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_xbar_0
+[Tue Dec 15 15:30:47 2026] Launched part_1_prime_0_0_synth_1, part_1_reg4_gen_0_0_synth_1, part_1_axi_gpio_0_0_synth_1, part_1_axi_gpio_1_0_synth_1, part_1_rst_ps7_0_100M_0_synth_1, part_1_data_processing_0_0_synth_1, part_1_processing_system7_0_0_synth_1, part_1_xbar_0_synth_1, part_1_reg5_gen_0_0_synth_1, part_1_auto_pc_0_synth_1, synth_1...
+Run output will be captured here:
+part_1_prime_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_prime_0_0_synth_1/runme.log
+part_1_reg4_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg4_gen_0_0_synth_1/runme.log
+part_1_axi_gpio_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_axi_gpio_0_0_synth_1/runme.log
+part_1_axi_gpio_1_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_axi_gpio_1_0_synth_1/runme.log
+part_1_rst_ps7_0_100M_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_rst_ps7_0_100M_0_synth_1/runme.log
+part_1_data_processing_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_data_processing_0_0_synth_1/runme.log
+part_1_processing_system7_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_processing_system7_0_0_synth_1/runme.log
+part_1_xbar_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_xbar_0_synth_1/runme.log
+part_1_reg5_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg5_gen_0_0_synth_1/runme.log
+part_1_auto_pc_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_auto_pc_0_synth_1/runme.log
+synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/runme.log
+[Tue Dec 15 15:30:48 2026] Launched impl_1...
+Run output will be captured here: /users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:01:02 ; elapsed = 00:00:52 . Memory (MB): peak = 9168.172 ; gain = 0.000 ; free physical = 8448 ; free virtual = 14722
+reset_run synth_1
+reset_run part_1_prime_0_0_synth_1
+reset_run part_1_reg4_gen_0_0_synth_1
+reset_run part_1_axi_gpio_0_0_synth_1
+reset_run part_1_axi_gpio_1_0_synth_1
+reset_run part_1_rst_ps7_0_100M_0_synth_1
+reset_run part_1_data_processing_0_0_synth_1
+reset_run part_1_processing_system7_0_0_synth_1
+reset_run part_1_xbar_0_synth_1
+reset_run part_1_reg5_gen_0_0_synth_1
+reset_run part_1_auto_pc_0_synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_auto_pc_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_axi_gpio_0_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_axi_gpio_1_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_data_processing_0_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_processing_system7_0_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_rst_ps7_0_100M_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_xbar_0
+[Tue Dec 15 15:33:26 2026] Launched part_1_prime_0_0_synth_1, part_1_reg4_gen_0_0_synth_1, part_1_axi_gpio_0_0_synth_1, part_1_axi_gpio_1_0_synth_1, part_1_rst_ps7_0_100M_0_synth_1, part_1_data_processing_0_0_synth_1, part_1_processing_system7_0_0_synth_1, part_1_xbar_0_synth_1, part_1_reg5_gen_0_0_synth_1, part_1_auto_pc_0_synth_1, synth_1...
+Run output will be captured here:
+part_1_prime_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_prime_0_0_synth_1/runme.log
+part_1_reg4_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg4_gen_0_0_synth_1/runme.log
+part_1_axi_gpio_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_axi_gpio_0_0_synth_1/runme.log
+part_1_axi_gpio_1_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_axi_gpio_1_0_synth_1/runme.log
+part_1_rst_ps7_0_100M_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_rst_ps7_0_100M_0_synth_1/runme.log
+part_1_data_processing_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_data_processing_0_0_synth_1/runme.log
+part_1_processing_system7_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_processing_system7_0_0_synth_1/runme.log
+part_1_xbar_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_xbar_0_synth_1/runme.log
+part_1_reg5_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg5_gen_0_0_synth_1/runme.log
+part_1_auto_pc_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_auto_pc_0_synth_1/runme.log
+synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/runme.log
+[Tue Dec 15 15:33:27 2026] Launched impl_1...
+Run output will be captured here: /users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 9168.172 ; gain = 0.000 ; free physical = 11828 ; free virtual = 14557
+open_run impl_1
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 9299.129 ; gain = 0.000 ; free physical = 10125 ; free virtual = 14211
+INFO: [Netlist 29-17] Analyzing 148 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00.21 ; elapsed = 00:00:00.23 . Memory (MB): peak = 9579.895 ; gain = 0.000 ; free physical = 9629 ; free virtual = 13730
+Restored from archive | CPU: 0.210000 secs | Memory: 4.507225 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.21 ; elapsed = 00:00:00.23 . Memory (MB): peak = 9579.895 ; gain = 0.000 ; free physical = 9629 ; free virtual = 13730
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 9579.895 ; gain = 0.000 ; free physical = 9629 ; free virtual = 13731
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 9837.211 ; gain = 538.082 ; free physical = 9455 ; free virtual = 13537
+close_design
+delete_bd_objs [get_bd_nets reset_rtl_1] [get_bd_ports reset_rtl]
+connect_bd_net [get_bd_pins proc_sys_reset_0/ext_reset_in] [get_bd_pins proc_sys_reset_0/peripheral_aresetn]
+regenerate_bd_layout
+validate_bd_design
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+validate_bd_design: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 10066.414 ; gain = 0.000 ; free physical = 9588 ; free virtual = 13744
+regenerate_bd_layout
+validate_bd_design -force
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+save_bd_design
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+reset_run synth_1
+reset_run part_1_proc_sys_reset_0_0_synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+INFO: [BD 41-1662] The design 'part_1.bd' is already validated. Therefore parameter propagation will not be re-run.
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd
+INFO: [BD 41-1029] Generation completed for the IP Integrator block proc_sys_reset_0 .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/s00_couplers/auto_pc .
+Exporting to file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1.hwh
+Generated Block Design Tcl file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1_bd.tcl
+Generated Hardware Definition File /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.hwdef
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_auto_pc_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_proc_sys_reset_0_0
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP part_1_auto_pc_0, cache-ID = db7e160575667fbe; cache size = 4.799 MB.
+[Tue Dec 15 15:47:39 2026] Launched part_1_proc_sys_reset_0_0_synth_1, synth_1...
+Run output will be captured here:
+part_1_proc_sys_reset_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_proc_sys_reset_0_0_synth_1/runme.log
+synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/runme.log
+[Tue Dec 15 15:47:39 2026] Launched impl_1...
+Run output will be captured here: /users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:01:35 ; elapsed = 00:00:42 . Memory (MB): peak = 10280.371 ; gain = 211.012 ; free physical = 9394 ; free virtual = 13540
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2020.2
+  **** Build date : Nov 18 2020 at 09:50:49
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 03 2020-22:02:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 10280.371 ; gain = 0.000 ; free physical = 8976 ; free virtual = 13647
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210248B189E1
+open_hw_target: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 11099.227 ; gain = 818.855 ; free physical = 7461 ; free virtual = 12176
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+current_hw_device [get_hw_devices xc7z020_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1435] Device xc7z020 (JTAG device index = 1) is not programmed (DONE status = 0).
+set_property PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+program_hw_devices [get_hw_devices xc7z020_1]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+program_hw_devices [get_hw_devices xc7z020_1]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it.
+close_hw_manager
+create_ip_run [get_files -of_objects [get_fileset sources_1] /users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd]
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+Command: synth_design -rtl -rtl_skip_mlo -name rtl_1
+Starting synth_design
+Using part: xc7z020clg484-1
+Top: part_1_wrapper
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 11351.922 ; gain = 193.461 ; free physical = 7014 ; free virtual = 11937
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'part_1_wrapper' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd:48]
+INFO: [Synth 8-3491] module 'part_1' declared at '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:1330' bound to instance 'part_1_i' of component 'part_1' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd:83]
+INFO: [Synth 8-638] synthesizing module 'part_1' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:1368]
+INFO: [Synth 8-3491] module 'part_1_prime_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_prime_0_0_stub.vhdl:5' bound to instance 'Sync' of component 'part_1_prime_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:1967]
+INFO: [Synth 8-638] synthesizing module 'part_1_prime_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_prime_0_0_stub.vhdl:23]
+INFO: [Synth 8-3491] module 'part_1_optimus_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_optimus_0_0_stub.vhdl:5' bound to instance 'Transformer' of component 'part_1_optimus_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:1982]
+INFO: [Synth 8-638] synthesizing module 'part_1_optimus_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_optimus_0_0_stub.vhdl:19]
+INFO: [Synth 8-3491] module 'part_1_axi_gpio_1_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_axi_gpio_1_0_stub.vhdl:5' bound to instance 'btns' of component 'part_1_axi_gpio_1_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:1993]
+INFO: [Synth 8-638] synthesizing module 'part_1_axi_gpio_1_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_axi_gpio_1_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'part_1_clk_wiz_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_clk_wiz_0_0_stub.vhdl:5' bound to instance 'clk_wiz_0' of component 'part_1_clk_wiz_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2017]
+INFO: [Synth 8-638] synthesizing module 'part_1_clk_wiz_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_clk_wiz_0_0_stub.vhdl:13]
+INFO: [Synth 8-3491] module 'part_1_data_processing_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_data_processing_0_0_stub.vhdl:5' bound to instance 'data_processing_0' of component 'part_1_data_processing_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2022]
+INFO: [Synth 8-638] synthesizing module 'part_1_data_processing_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_data_processing_0_0_stub.vhdl:37]
+INFO: [Synth 8-3491] module 'part_1_frame_composition_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_frame_composition_0_0_stub.vhdl:5' bound to instance 'frame_composition_0' of component 'part_1_frame_composition_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2051]
+INFO: [Synth 8-638] synthesizing module 'part_1_frame_composition_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_frame_composition_0_0_stub.vhdl:19]
+INFO: [Synth 8-3491] module 'part_1_proc_sys_reset_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_proc_sys_reset_0_0_stub.vhdl:5' bound to instance 'proc_sys_reset_0' of component 'part_1_proc_sys_reset_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2062]
+INFO: [Synth 8-638] synthesizing module 'part_1_proc_sys_reset_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_proc_sys_reset_0_0_stub.vhdl:21]
+INFO: [Synth 8-3491] module 'part_1_processing_system7_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_processing_system7_0_0_stub.vhdl:5' bound to instance 'processing_system7_0' of component 'part_1_processing_system7_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2075]
+INFO: [Synth 8-638] synthesizing module 'part_1_processing_system7_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_processing_system7_0_0_stub.vhdl:80]
+INFO: [Synth 8-638] synthesizing module 'part_1_ps7_0_axi_periph_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:749]
+INFO: [Synth 8-638] synthesizing module 'm00_couplers_imp_15QSSSV' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:57]
+INFO: [Synth 8-256] done synthesizing module 'm00_couplers_imp_15QSSSV' (1#1) [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:57]
+INFO: [Synth 8-638] synthesizing module 'm01_couplers_imp_FKFZ32' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:158]
+INFO: [Synth 8-256] done synthesizing module 'm01_couplers_imp_FKFZ32' (2#1) [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:158]
+INFO: [Synth 8-638] synthesizing module 'm02_couplers_imp_4Y1T4C' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:263]
+INFO: [Synth 8-256] done synthesizing module 'm02_couplers_imp_4Y1T4C' (3#1) [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:263]
+INFO: [Synth 8-638] synthesizing module 's00_couplers_imp_18Y2G66' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:393]
+INFO: [Synth 8-3491] module 'part_1_auto_pc_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_auto_pc_0_stub.vhdl:5' bound to instance 'auto_pc' of component 'part_1_auto_pc_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:576]
+INFO: [Synth 8-638] synthesizing module 'part_1_auto_pc_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_auto_pc_0_stub.vhdl:70]
+INFO: [Synth 8-256] done synthesizing module 's00_couplers_imp_18Y2G66' (4#1) [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:393]
+INFO: [Synth 8-3491] module 'part_1_xbar_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_xbar_0_stub.vhdl:5' bound to instance 'xbar' of component 'part_1_xbar_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:1246]
+INFO: [Synth 8-638] synthesizing module 'part_1_xbar_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_xbar_0_stub.vhdl:51]
+INFO: [Synth 8-256] done synthesizing module 'part_1_ps7_0_axi_periph_0' (5#1) [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:749]
+INFO: [Synth 8-3491] module 'part_1_reg0_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg0_gen_0_0_stub.vhdl:5' bound to instance 'reg0_gen_0' of component 'part_1_reg0_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2251]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg0_gen_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg0_gen_0_0_stub.vhdl:26]
+INFO: [Synth 8-3491] module 'part_1_reg1_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg1_gen_0_0_stub.vhdl:5' bound to instance 'reg1_gen_0' of component 'part_1_reg1_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2269]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg1_gen_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg1_gen_0_0_stub.vhdl:27]
+INFO: [Synth 8-3491] module 'part_1_reg2_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg2_gen_0_0_stub.vhdl:5' bound to instance 'reg2_gen_0' of component 'part_1_reg2_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2288]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg2_gen_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg2_gen_0_0_stub.vhdl:27]
+INFO: [Synth 8-3491] module 'part_1_reg3_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg3_gen_0_0_stub.vhdl:5' bound to instance 'reg3_gen_0' of component 'part_1_reg3_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2307]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg3_gen_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg3_gen_0_0_stub.vhdl:27]
+INFO: [Synth 8-3491] module 'part_1_reg4_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg4_gen_0_0_stub.vhdl:5' bound to instance 'reg4_gen_0' of component 'part_1_reg4_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2326]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg4_gen_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg4_gen_0_0_stub.vhdl:28]
+INFO: [Synth 8-3491] module 'part_1_reg5_gen_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg5_gen_0_0_stub.vhdl:5' bound to instance 'reg5_gen_0' of component 'part_1_reg5_gen_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2346]
+INFO: [Synth 8-638] synthesizing module 'part_1_reg5_gen_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_reg5_gen_0_0_stub.vhdl:27]
+INFO: [Synth 8-3491] module 'part_1_rst_ps7_0_100M_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_rst_ps7_0_100M_0_stub.vhdl:5' bound to instance 'rst_ps7_0_100M' of component 'part_1_rst_ps7_0_100M_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2365]
+INFO: [Synth 8-638] synthesizing module 'part_1_rst_ps7_0_100M_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_rst_ps7_0_100M_0_stub.vhdl:21]
+INFO: [Synth 8-3491] module 'part_1_axi_gpio_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_axi_gpio_0_0_stub.vhdl:5' bound to instance 'switch' of component 'part_1_axi_gpio_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2378]
+INFO: [Synth 8-638] synthesizing module 'part_1_axi_gpio_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_axi_gpio_0_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'part_1_vga_timing_0_0' declared at '/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_vga_timing_0_0_stub.vhdl:5' bound to instance 'vga_timing_0' of component 'part_1_vga_timing_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2402]
+INFO: [Synth 8-638] synthesizing module 'part_1_vga_timing_0_0' [/users/local/SECTI/part_1_student_2026/.Xil/Vivado-99121-fl-tp-br-521/realtime/part_1_vga_timing_0_0_stub.vhdl:18]
+INFO: [Synth 8-3491] module 'part_1_xlconcat_0_0' declared at '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_xlconcat_0_0/synth/part_1_xlconcat_0_0.v:60' bound to instance 'xlconcat_0' of component 'part_1_xlconcat_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:2412]
+INFO: [Synth 8-6157] synthesizing module 'part_1_xlconcat_0_0' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_xlconcat_0_0/synth/part_1_xlconcat_0_0.v:60]
+INFO: [Synth 8-6157] synthesizing module 'xlconcat_v2_1_4_xlconcat' [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ipshared/4b67/hdl/xlconcat_v2_1_vl_rfs.v:14]
+	Parameter IN0_WIDTH bound to: 1 - type: integer 
+	Parameter IN1_WIDTH bound to: 1 - type: integer 
+	Parameter IN2_WIDTH bound to: 1 - type: integer 
+	Parameter IN3_WIDTH bound to: 1 - type: integer 
+	Parameter IN4_WIDTH bound to: 1 - type: integer 
+	Parameter IN5_WIDTH bound to: 1 - type: integer 
+	Parameter IN6_WIDTH bound to: 1 - type: integer 
+	Parameter IN7_WIDTH bound to: 1 - type: integer 
+	Parameter IN8_WIDTH bound to: 1 - type: integer 
+	Parameter IN9_WIDTH bound to: 1 - type: integer 
+	Parameter IN10_WIDTH bound to: 1 - type: integer 
+	Parameter IN11_WIDTH bound to: 1 - type: integer 
+	Parameter IN12_WIDTH bound to: 1 - type: integer 
+	Parameter IN13_WIDTH bound to: 1 - type: integer 
+	Parameter IN14_WIDTH bound to: 1 - type: integer 
+	Parameter IN15_WIDTH bound to: 1 - type: integer 
+	Parameter IN16_WIDTH bound to: 1 - type: integer 
+	Parameter IN17_WIDTH bound to: 1 - type: integer 
+	Parameter IN18_WIDTH bound to: 1 - type: integer 
+	Parameter IN19_WIDTH bound to: 1 - type: integer 
+	Parameter IN20_WIDTH bound to: 1 - type: integer 
+	Parameter IN21_WIDTH bound to: 1 - type: integer 
+	Parameter IN22_WIDTH bound to: 1 - type: integer 
+	Parameter IN23_WIDTH bound to: 1 - type: integer 
+	Parameter IN24_WIDTH bound to: 1 - type: integer 
+	Parameter IN25_WIDTH bound to: 1 - type: integer 
+	Parameter IN26_WIDTH bound to: 1 - type: integer 
+	Parameter IN27_WIDTH bound to: 1 - type: integer 
+	Parameter IN28_WIDTH bound to: 1 - type: integer 
+	Parameter IN29_WIDTH bound to: 1 - type: integer 
+	Parameter IN30_WIDTH bound to: 1 - type: integer 
+	Parameter IN31_WIDTH bound to: 1 - type: integer 
+	Parameter IN32_WIDTH bound to: 1 - type: integer 
+	Parameter IN33_WIDTH bound to: 1 - type: integer 
+	Parameter IN34_WIDTH bound to: 1 - type: integer 
+	Parameter IN35_WIDTH bound to: 1 - type: integer 
+	Parameter IN36_WIDTH bound to: 1 - type: integer 
+	Parameter IN37_WIDTH bound to: 1 - type: integer 
+	Parameter IN38_WIDTH bound to: 1 - type: integer 
+	Parameter IN39_WIDTH bound to: 1 - type: integer 
+	Parameter IN40_WIDTH bound to: 1 - type: integer 
+	Parameter IN41_WIDTH bound to: 1 - type: integer 
+	Parameter IN42_WIDTH bound to: 1 - type: integer 
+	Parameter IN43_WIDTH bound to: 1 - type: integer 
+	Parameter IN44_WIDTH bound to: 1 - type: integer 
+	Parameter IN45_WIDTH bound to: 1 - type: integer 
+	Parameter IN46_WIDTH bound to: 1 - type: integer 
+	Parameter IN47_WIDTH bound to: 1 - type: integer 
+	Parameter IN48_WIDTH bound to: 1 - type: integer 
+	Parameter IN49_WIDTH bound to: 1 - type: integer 
+	Parameter IN50_WIDTH bound to: 1 - type: integer 
+	Parameter IN51_WIDTH bound to: 1 - type: integer 
+	Parameter IN52_WIDTH bound to: 1 - type: integer 
+	Parameter IN53_WIDTH bound to: 1 - type: integer 
+	Parameter IN54_WIDTH bound to: 1 - type: integer 
+	Parameter IN55_WIDTH bound to: 1 - type: integer 
+	Parameter IN56_WIDTH bound to: 1 - type: integer 
+	Parameter IN57_WIDTH bound to: 1 - type: integer 
+	Parameter IN58_WIDTH bound to: 1 - type: integer 
+	Parameter IN59_WIDTH bound to: 1 - type: integer 
+	Parameter IN60_WIDTH bound to: 1 - type: integer 
+	Parameter IN61_WIDTH bound to: 1 - type: integer 
+	Parameter IN62_WIDTH bound to: 1 - type: integer 
+	Parameter IN63_WIDTH bound to: 1 - type: integer 
+	Parameter IN64_WIDTH bound to: 1 - type: integer 
+	Parameter IN65_WIDTH bound to: 1 - type: integer 
+	Parameter IN66_WIDTH bound to: 1 - type: integer 
+	Parameter IN67_WIDTH bound to: 1 - type: integer 
+	Parameter IN68_WIDTH bound to: 1 - type: integer 
+	Parameter IN69_WIDTH bound to: 1 - type: integer 
+	Parameter IN70_WIDTH bound to: 1 - type: integer 
+	Parameter IN71_WIDTH bound to: 1 - type: integer 
+	Parameter IN72_WIDTH bound to: 1 - type: integer 
+	Parameter IN73_WIDTH bound to: 1 - type: integer 
+	Parameter IN74_WIDTH bound to: 1 - type: integer 
+	Parameter IN75_WIDTH bound to: 1 - type: integer 
+	Parameter IN76_WIDTH bound to: 1 - type: integer 
+	Parameter IN77_WIDTH bound to: 1 - type: integer 
+	Parameter IN78_WIDTH bound to: 1 - type: integer 
+	Parameter IN79_WIDTH bound to: 1 - type: integer 
+	Parameter IN80_WIDTH bound to: 1 - type: integer 
+	Parameter IN81_WIDTH bound to: 1 - type: integer 
+	Parameter IN82_WIDTH bound to: 1 - type: integer 
+	Parameter IN83_WIDTH bound to: 1 - type: integer 
+	Parameter IN84_WIDTH bound to: 1 - type: integer 
+	Parameter IN85_WIDTH bound to: 1 - type: integer 
+	Parameter IN86_WIDTH bound to: 1 - type: integer 
+	Parameter IN87_WIDTH bound to: 1 - type: integer 
+	Parameter IN88_WIDTH bound to: 1 - type: integer 
+	Parameter IN89_WIDTH bound to: 1 - type: integer 
+	Parameter IN90_WIDTH bound to: 1 - type: integer 
+	Parameter IN91_WIDTH bound to: 1 - type: integer 
+	Parameter IN92_WIDTH bound to: 1 - type: integer 
+	Parameter IN93_WIDTH bound to: 1 - type: integer 
+	Parameter IN94_WIDTH bound to: 1 - type: integer 
+	Parameter IN95_WIDTH bound to: 1 - type: integer 
+	Parameter IN96_WIDTH bound to: 1 - type: integer 
+	Parameter IN97_WIDTH bound to: 1 - type: integer 
+	Parameter IN98_WIDTH bound to: 1 - type: integer 
+	Parameter IN99_WIDTH bound to: 1 - type: integer 
+	Parameter IN100_WIDTH bound to: 1 - type: integer 
+	Parameter IN101_WIDTH bound to: 1 - type: integer 
+	Parameter IN102_WIDTH bound to: 1 - type: integer 
+	Parameter IN103_WIDTH bound to: 1 - type: integer 
+	Parameter IN104_WIDTH bound to: 1 - type: integer 
+	Parameter IN105_WIDTH bound to: 1 - type: integer 
+	Parameter IN106_WIDTH bound to: 1 - type: integer 
+	Parameter IN107_WIDTH bound to: 1 - type: integer 
+	Parameter IN108_WIDTH bound to: 1 - type: integer 
+	Parameter IN109_WIDTH bound to: 1 - type: integer 
+	Parameter IN110_WIDTH bound to: 1 - type: integer 
+	Parameter IN111_WIDTH bound to: 1 - type: integer 
+	Parameter IN112_WIDTH bound to: 1 - type: integer 
+	Parameter IN113_WIDTH bound to: 1 - type: integer 
+	Parameter IN114_WIDTH bound to: 1 - type: integer 
+	Parameter IN115_WIDTH bound to: 1 - type: integer 
+	Parameter IN116_WIDTH bound to: 1 - type: integer 
+	Parameter IN117_WIDTH bound to: 1 - type: integer 
+	Parameter IN118_WIDTH bound to: 1 - type: integer 
+	Parameter IN119_WIDTH bound to: 1 - type: integer 
+	Parameter IN120_WIDTH bound to: 1 - type: integer 
+	Parameter IN121_WIDTH bound to: 1 - type: integer 
+	Parameter IN122_WIDTH bound to: 1 - type: integer 
+	Parameter IN123_WIDTH bound to: 1 - type: integer 
+	Parameter IN124_WIDTH bound to: 1 - type: integer 
+	Parameter IN125_WIDTH bound to: 1 - type: integer 
+	Parameter IN126_WIDTH bound to: 1 - type: integer 
+	Parameter IN127_WIDTH bound to: 1 - type: integer 
+	Parameter dout_width bound to: 2 - type: integer 
+	Parameter NUM_PORTS bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlconcat_v2_1_4_xlconcat' (6#1) [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ipshared/4b67/hdl/xlconcat_v2_1_vl_rfs.v:14]
+INFO: [Synth 8-6155] done synthesizing module 'part_1_xlconcat_0_0' (7#1) [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_xlconcat_0_0/synth/part_1_xlconcat_0_0.v:60]
+INFO: [Synth 8-256] done synthesizing module 'part_1' (8#1) [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd:1368]
+INFO: [Synth 8-256] done synthesizing module 'part_1_wrapper' (9#1) [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd:48]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 11401.891 ; gain = 243.430 ; free physical = 6991 ; free virtual = 11915
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 11419.703 ; gain = 261.242 ; free physical = 6986 ; free virtual = 11910
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 11419.703 ; gain = 261.242 ; free physical = 6986 ; free virtual = 11910
+---------------------------------------------------------------------------------
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_prime_0_0/part_1_prime_0_0.dcp' for cell 'part_1_i/Sync'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_optimus_0_0/part_1_optimus_0_0.dcp' for cell 'part_1_i/Transformer'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0.dcp' for cell 'part_1_i/btns'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_clk_wiz_0_0/part_1_clk_wiz_0_0.dcp' for cell 'part_1_i/clk_wiz_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_data_processing_0_0/part_1_data_processing_0_0.dcp' for cell 'part_1_i/data_processing_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_frame_composition_0_0/part_1_frame_composition_0_0.dcp' for cell 'part_1_i/frame_composition_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_proc_sys_reset_0_0/part_1_proc_sys_reset_0_0.dcp' for cell 'part_1_i/proc_sys_reset_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_processing_system7_0_0/part_1_processing_system7_0_0.dcp' for cell 'part_1_i/processing_system7_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg0_gen_0_0/part_1_reg0_gen_0_0.dcp' for cell 'part_1_i/reg0_gen_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0.dcp' for cell 'part_1_i/reg1_gen_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg2_gen_0_0/part_1_reg2_gen_0_0.dcp' for cell 'part_1_i/reg2_gen_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg3_gen_0_0/part_1_reg3_gen_0_0.dcp' for cell 'part_1_i/reg3_gen_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg4_gen_0_0/part_1_reg4_gen_0_0.dcp' for cell 'part_1_i/reg4_gen_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_reg5_gen_0_0/part_1_reg5_gen_0_0.dcp' for cell 'part_1_i/reg5_gen_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0.dcp' for cell 'part_1_i/rst_ps7_0_100M'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0.dcp' for cell 'part_1_i/switch'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_vga_timing_0_0/part_1_vga_timing_0_0.dcp' for cell 'part_1_i/vga_timing_0'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_xbar_0/part_1_xbar_0.dcp' for cell 'part_1_i/ps7_0_axi_periph/xbar'
+INFO: [Project 1-454] Reading design checkpoint '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0.dcp' for cell 'part_1_i/ps7_0_axi_periph/s00_couplers/auto_pc'
+Netlist sorting complete. Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 11419.703 ; gain = 0.000 ; free physical = 7007 ; free virtual = 11931
+INFO: [Netlist 29-17] Analyzing 148 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_clk_wiz_0_0/part_1_clk_wiz_0_0_board.xdc] for cell 'part_1_i/clk_wiz_0/inst'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_clk_wiz_0_0/part_1_clk_wiz_0_0_board.xdc] for cell 'part_1_i/clk_wiz_0/inst'
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_clk_wiz_0_0/part_1_clk_wiz_0_0.xdc] for cell 'part_1_i/clk_wiz_0/inst'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_clk_wiz_0_0/part_1_clk_wiz_0_0.xdc] for cell 'part_1_i/clk_wiz_0/inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_clk_wiz_0_0/part_1_clk_wiz_0_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/part_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/part_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_proc_sys_reset_0_0/part_1_proc_sys_reset_0_0_board.xdc] for cell 'part_1_i/proc_sys_reset_0/U0'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_proc_sys_reset_0_0/part_1_proc_sys_reset_0_0_board.xdc] for cell 'part_1_i/proc_sys_reset_0/U0'
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_proc_sys_reset_0_0/part_1_proc_sys_reset_0_0.xdc] for cell 'part_1_i/proc_sys_reset_0/U0'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_proc_sys_reset_0_0/part_1_proc_sys_reset_0_0.xdc] for cell 'part_1_i/proc_sys_reset_0/U0'
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_processing_system7_0_0/part_1_processing_system7_0_0.xdc] for cell 'part_1_i/processing_system7_0/inst'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_processing_system7_0_0/part_1_processing_system7_0_0.xdc] for cell 'part_1_i/processing_system7_0/inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_processing_system7_0_0/part_1_processing_system7_0_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/part_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/part_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0_board.xdc] for cell 'part_1_i/switch/U0'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0_board.xdc] for cell 'part_1_i/switch/U0'
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0.xdc] for cell 'part_1_i/switch/U0'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0.xdc] for cell 'part_1_i/switch/U0'
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0_board.xdc] for cell 'part_1_i/btns/U0'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0_board.xdc] for cell 'part_1_i/btns/U0'
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0.xdc] for cell 'part_1_i/btns/U0'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0.xdc] for cell 'part_1_i/btns/U0'
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0_board.xdc] for cell 'part_1_i/rst_ps7_0_100M/U0'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0_board.xdc] for cell 'part_1_i/rst_ps7_0_100M/U0'
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0.xdc] for cell 'part_1_i/rst_ps7_0_100M/U0'
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0.xdc] for cell 'part_1_i/rst_ps7_0_100M/U0'
+INFO: [Timing 38-2] Deriving generated clocks
+Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.srcs/constrs_1/imports/part_1_student_2026/secti_constraints.xdc]
+Finished Parsing XDC File [/users/local/SECTI/part_1_student_2026/part_1.srcs/constrs_1/imports/part_1_student_2026/secti_constraints.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11613.465 ; gain = 0.000 ; free physical = 6974 ; free virtual = 11900
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:10 ; elapsed = 00:00:09 . Memory (MB): peak = 11746.492 ; gain = 588.031 ; free physical = 6884 ; free virtual = 11811
+85 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 11746.492 ; gain = 588.031 ; free physical = 6884 ; free virtual = 11811
+close_design
 launch_simulation
 Command: launch_simulation 
 INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
@@ -32,33 +597,111 @@ INFO: [USF-XSim-97] Finding global include files...
 INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
 INFO: [USF-XSim-2] XSim::Compile design
 INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-xvlog --incr --relax -prj tb_reg_chain_vlog.prj
+xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L xilinx_vip -prj tb_reg_chain_vlog.prj
+INFO: [VRFC 10-2263] Analyzing Verilog file "/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
 xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg4_gen.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg4_gen'
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg5_gen.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg5_gen'
 Waiting for jobs to finish...
 No pending jobs, compilation finished.
-INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+run_program: Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 11746.492 ; gain = 0.000 ; free physical = 7107 ; free virtual = 12081
+INFO: [USF-XSim-69] 'compile' step finished in '11' seconds
 INFO: [USF-XSim-3] XSim::Elaborate design
 INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
 Vivado Simulator 2020.2
 Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
-Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+ERROR: [VRFC 10-3146] binding entity 'reg4_gen' does not have generic 'mask' [/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd:117]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 11746.492 ; gain = 0.000 ; free physical = 7102 ; free virtual = 12102
+INFO: [USF-XSim-69] 'elaborate' step finished in '5' seconds
+INFO: [USF-XSim-99] Step results log file:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:21 . Memory (MB): peak = 11746.492 ; gain = 0.000 ; free physical = 7102 ; free virtual = 12102
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+update_module_reference part_1_reg4_gen_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/users/local/SECTI/ip_repo/data_processing_1.0'.
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+INFO: [IP_Flow 19-1972] Upgraded part_1_reg4_gen_0_0 from reg4_gen_v1_0 1.0 to reg4_gen_v1_0 1.0
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+update_module_reference: Time (s): cpu = 00:00:26 ; elapsed = 00:00:10 . Memory (MB): peak = 11979.293 ; gain = 232.801 ; free physical = 6881 ; free virtual = 11900
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L xilinx_vip -prj tb_reg_chain_vlog.prj
+xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg4_gen.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg4_gen'
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_reg_chain'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
 Using 8 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
 Completed static elaboration
-INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
-INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.reg1_gen [reg1_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg2_gen [reg2_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg3_gen [reg3_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg0_gen [reg0_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_reg_chain
+Built simulation snapshot tb_reg_chain_behav
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source /users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim/xsim.dir/tb_reg_chain_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Tue Dec 15 16:09:12 2026...
+run_program: Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 12048.215 ; gain = 0.000 ; free physical = 6955 ; free virtual = 11995
+INFO: [USF-XSim-69] 'elaborate' step finished in '9' seconds
 INFO: [USF-XSim-4] XSim::Simulate design
 INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
 INFO: [USF-XSim-98] *** Running xsim
-   with args "tb_reg_chain_behav -key {Behavioral:sim_1:Functional:tb_reg_chain} -tclbatch {tb_reg_chain.tcl} -protoinst "protoinst_files/part_1.protoinst" -log {simulate.log}"
+   with args "tb_reg_chain_behav -key {Behavioral:sim_1:Functional:tb_reg_chain} -tclbatch {tb_reg_chain.tcl} -log {simulate.log}"
 INFO: [USF-XSim-8] Loading simulator feature
 Vivado Simulator 2020.2
-INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/part_1.protoinst
-WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/part_1.protoinst for the following reason(s):
-There are no instances of module "part_1" in the design.
-
 Time resolution is 1 ps
 source tb_reg_chain.tcl
 # set curr_wave [current_wave_config]
@@ -71,56 +714,77 @@ source tb_reg_chain.tcl
 #   }
 # }
 # run 1000ns
-Error: ERREUR reset : sorties finales non reinitialisees.
-Time: 221 ns  Iteration: 0  Process: /tb_reg_chain/stim_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_reg_chain_behav' loaded.
 INFO: [USF-XSim-97] XSim simulation ran for 1000ns
-launch_simulation: Time (s): cpu = 00:00:15 ; elapsed = 00:00:13 . Memory (MB): peak = 7757.848 ; gain = 0.000 ; free physical = 5931 ; free virtual = 14079
+launch_simulation: Time (s): cpu = 00:00:08 ; elapsed = 00:00:16 . Memory (MB): peak = 12048.215 ; gain = 0.000 ; free physical = 6939 ; free virtual = 12018
 run all
-Error: [REG 4] ERREUR couleur pixel (144,128) / module (18,16) | ref='1'
-Time: 7430381 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (145,128) / module (18,16) | ref='1'
-Time: 7430421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (146,128) / module (18,16) | ref='1'
-Time: 7430461 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (147,128) / module (18,16) | ref='1'
-Time: 7430501 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (148,128) / module (18,16) | ref='1'
-Time: 7430541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (149,128) / module (18,16) | ref='1'
-Time: 7430581 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (150,128) / module (18,16) | ref='1'
-Time: 7430621 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (151,128) / module (18,16) | ref='1'
-Time: 7430661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (144,129) / module (18,16) | ref='1'
-Time: 7438381 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (145,129) / module (18,16) | ref='1'
-Time: 7438421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (146,129) / module (18,16) | ref='1'
-Time: 7438461 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (147,129) / module (18,16) | ref='1'
-Time: 7438501 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (148,129) / module (18,16) | ref='1'
-Time: 7438541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (149,129) / module (18,16) | ref='1'
-Time: 7438581 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (150,129) / module (18,16) | ref='1'
-Time: 7438621 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Time: 6400541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Time: 6400541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Time: 6400541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Warning: Bilan REG 4 : ECHEC (128 erreur(s) -> couleur=128, pipeline=0).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Warning: SIMULATION TERMINEE AVEC 129 ERREUR(S).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-relaunch_sim
-Command: launch_simulation -simset sim_1 -mode behavioral
+Time: 6400541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: SIMULATION REUSSIE : chaine reg0 -> reg3 validee (0 erreur).
+Time: 6400541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+CRITICAL WARNING: [HDL 9-806] Syntax error near ")". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:52]
+CRITICAL WARNING: [HDL 9-806] Syntax error near "begin". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:61]
+CRITICAL WARNING: [HDL 9-806] Syntax error near "begin". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:77]
+CRITICAL WARNING: [HDL 9-806] Syntax error near ")". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:52]
+CRITICAL WARNING: [HDL 9-806] Syntax error near "begin". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:61]
+CRITICAL WARNING: [HDL 9-806] Syntax error near "begin". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:77]
+CRITICAL WARNING: [HDL 9-3116] 'mask_id' is not a type [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:60]
+CRITICAL WARNING: [HDL 9-3116] 'mask_id' is not a type [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:60]
+CRITICAL WARNING: [HDL 9-806] Syntax error near ";". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:60]
+CRITICAL WARNING: [HDL 9-806] Syntax error near ")". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:66]
+CRITICAL WARNING: [HDL 9-806] Syntax error near ";". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:60]
+CRITICAL WARNING: [HDL 9-806] Syntax error near ")". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:66]
+CRITICAL WARNING: [HDL 9-806] Syntax error near ")". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:66]
+CRITICAL WARNING: [HDL 9-806] Syntax error near ")". [/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd:66]
+update_module_reference part_1_reg3_gen_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/users/local/SECTI/ip_repo/data_processing_1.0'.
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+delete_fileset: Time (s): cpu = 00:00:13 ; elapsed = 00:00:05 . Memory (MB): peak = 12108.441 ; gain = 0.000 ; free physical = 6721 ; free virtual = 11782
+delete_ip_run: Time (s): cpu = 00:00:13 ; elapsed = 00:00:06 . Memory (MB): peak = 12108.441 ; gain = 0.000 ; free physical = 6721 ; free virtual = 11782
+WARNING: [IP_Flow 19-4316] Parameter 'mask' is no longer present on the upgraded IP 'part_1_reg3_gen_0_0', and cannot be set to '5'
+WARNING: [IP_Flow 19-3501] Upgraded part_1_reg3_gen_0_0 from reg3_gen_v1_0 1.0 to reg3_gen_v1_0 1.0, with warnings. Please review the message log.
+WARNING: [IP_Flow 19-4698] Upgrade has added port 'mask_id'
+WARNING: [IP_Flow 19-3298] Detected external port differences while upgrading 'part_1_reg3_gen_0_0'. These changes may impact your design.
+CRITICAL WARNING: [Coretcl 2-1280] The upgrade of 'part_1_reg3_gen_0_0' has identified issues that may require user intervention. Please verify that the instance is correctly configured, and review any upgrade messages.
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+upgrade_ip: Time (s): cpu = 00:00:14 ; elapsed = 00:00:06 . Memory (MB): peak = 12108.441 ; gain = 0.000 ; free physical = 6722 ; free virtual = 11785
+update_module_reference: Time (s): cpu = 00:00:16 ; elapsed = 00:00:06 . Memory (MB): peak = 12108.441 ; gain = 0.000 ; free physical = 6722 ; free virtual = 11785
+connect_bd_net [get_bd_pins reg3_gen_0/mask_id] [get_bd_pins data_processing_0/mask]
+set_property location {9 2725 1126} [get_bd_cells processing_system7_0]
+save_bd_design
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+update_module_reference part_1_reg5_gen_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/users/local/SECTI/ip_repo/data_processing_1.0'.
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+INFO: [IP_Flow 19-1972] Upgraded part_1_reg5_gen_0_0 from reg5_gen_v1_0 1.0 to reg5_gen_v1_0 1.0
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+upgrade_ip: Time (s): cpu = 00:00:14 ; elapsed = 00:00:05 . Memory (MB): peak = 12119.496 ; gain = 0.000 ; free physical = 6292 ; free virtual = 11477
+update_module_reference: Time (s): cpu = 00:00:46 ; elapsed = 00:00:15 . Memory (MB): peak = 12119.496 ; gain = 11.055 ; free physical = 6292 ; free virtual = 11477
+launch_simulation
+Command: launch_simulation 
 INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
 INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
 INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
@@ -132,94 +796,72 @@ INFO: [USF-XSim-97] Finding global include files...
 INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
 INFO: [USF-XSim-2] XSim::Compile design
 INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-xvlog --incr --relax -prj tb_reg_chain_vlog.prj
+xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L xilinx_vip -prj tb_reg_chain_vlog.prj
 xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg3_gen.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg3_gen'
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/new/reg5_gen.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg5_gen'
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_reg_chain'
 Waiting for jobs to finish...
 No pending jobs, compilation finished.
 INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
-Command: launch_simulation -simset sim_1 -mode behavioral
-INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
-INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
 INFO: [USF-XSim-3] XSim::Elaborate design
 INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
 Vivado Simulator 2020.2
 Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
-Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
 Using 8 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
 Completed static elaboration
-INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.reg1_gen [reg1_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg2_gen [reg2_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg3_gen [reg3_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg4_gen [reg4_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg5_gen [reg5_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg0_gen [reg0_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_reg_chain
+Built simulation snapshot tb_reg_chain_behav
 INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_reg_chain_behav -key {Behavioral:sim_1:Functional:tb_reg_chain} -tclbatch {tb_reg_chain.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
 Vivado Simulator 2020.2
-INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/part_1.protoinst
-WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/part_1.protoinst for the following reason(s):
-There are no instances of module "part_1" in the design.
-
 Time resolution is 1 ps
-Error: ERREUR reset : sorties finales non reinitialisees.
-Time: 221 ns  Iteration: 0  Process: /tb_reg_chain/stim_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-relaunch_sim: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 7757.848 ; gain = 0.000 ; free physical = 6006 ; free virtual = 14167
-run all
-Error: [REG 4] ERREUR couleur pixel (128,0) / module (16,0) | ref='1'
-Time: 6405741 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (129,0) / module (16,0) | ref='1'
-Time: 6405781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (130,0) / module (16,0) | ref='1'
-Time: 6405821 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (131,0) / module (16,0) | ref='1'
-Time: 6405861 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (132,0) / module (16,0) | ref='1'
-Time: 6405901 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (133,0) / module (16,0) | ref='1'
-Time: 6405941 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (134,0) / module (16,0) | ref='1'
-Time: 6405981 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (135,0) / module (16,0) | ref='1'
-Time: 6406021 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (128,1) / module (16,0) | ref='1'
-Time: 6413741 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (129,1) / module (16,0) | ref='1'
-Time: 6413781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (130,1) / module (16,0) | ref='1'
-Time: 6413821 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (131,1) / module (16,0) | ref='1'
-Time: 6413861 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (132,1) / module (16,0) | ref='1'
-Time: 6413901 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (133,1) / module (16,0) | ref='1'
-Time: 6413941 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Error: [REG 4] ERREUR couleur pixel (134,1) / module (16,0) | ref='1'
-Time: 6413981 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Warning: Bilan REG 4 : ECHEC (256 erreur(s) -> couleur=256, pipeline=0).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Warning: SIMULATION TERMINEE AVEC 257 ERREUR(S).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-relaunch_sim
-Command: launch_simulation -simset sim_1 -mode behavioral
+source tb_reg_chain.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Failure: Impossible d'ouvrir le fichier : /users/local/SECTI/part_1_student_2026/tests/qr_code_5_reg5.txt
+Time: 0 ps  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+$finish called at time : 0 fs : File "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd" Line 547
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_reg_chain_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:31 ; elapsed = 00:00:22 . Memory (MB): peak = 12119.496 ; gain = 0.000 ; free physical = 6528 ; free virtual = 11727
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
 INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
 INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
 INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
@@ -231,80 +873,100 @@ INFO: [USF-XSim-97] Finding global include files...
 INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
 INFO: [USF-XSim-2] XSim::Compile design
 INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-xvlog --incr --relax -prj tb_reg_chain_vlog.prj
-xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
-Waiting for jobs to finish...
-No pending jobs, compilation finished.
-INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
-Command: launch_simulation -simset sim_1 -mode behavioral
-INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
-INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
-INFO: [USF-XSim-3] XSim::Elaborate design
-INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
-Vivado Simulator 2020.2
-Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
-Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
-Using 8 slave threads.
-Starting static elaboration
-Pass Through NonSizing Optimizer
-Completed static elaboration
-INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
-INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
-Vivado Simulator 2020.2
-INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/part_1.protoinst
-WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/part_1.protoinst for the following reason(s):
-There are no instances of module "part_1" in the design.
-
-Time resolution is 1 ps
-Error: ERREUR reset : sorties finales non reinitialisees.
-Time: 221 ns  Iteration: 0  Process: /tb_reg_chain/stim_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-relaunch_sim: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 7757.848 ; gain = 0.000 ; free physical = 5973 ; free virtual = 14080
-run all
-Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Note: Bilan REG 4 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Warning: SIMULATION TERMINEE AVEC 1 ERREUR(S).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-relaunch_sim
-Command: launch_simulation -simset sim_1 -mode behavioral
-INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
-INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
-INFO: [SIM-utils-51] Simulation object is 'sim_1'
-INFO: [USF-XSim-7] Finding pre-compiled libraries...
-INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
-INFO: [USF-XSim-97] Finding global include files...
-INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
-INFO: [USF-XSim-2] XSim::Compile design
-INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-xvlog --incr --relax -prj tb_reg_chain_vlog.prj
+xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L xilinx_vip -prj tb_reg_chain_vlog.prj
 xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
 INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd" into library xil_defaultlib
 INFO: [VRFC 10-3107] analyzing entity 'tb_reg_chain'
 Waiting for jobs to finish...
 No pending jobs, compilation finished.
 INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
-launch_simulation: Time (s): cpu = 00:00:32 ; elapsed = 00:00:14 . Memory (MB): peak = 7757.848 ; gain = 0.000 ; free physical = 5706 ; free virtual = 13820
-Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.reg1_gen [reg1_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg2_gen [reg2_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg3_gen [reg3_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg0_gen [reg0_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_reg_chain
+Built simulation snapshot tb_reg_chain_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_reg_chain_behav -key {Behavioral:sim_1:Functional:tb_reg_chain} -tclbatch {tb_reg_chain.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_reg_chain.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_reg_chain_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 12119.496 ; gain = 0.000 ; free physical = 6530 ; free virtual = 11801
+run all
+Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
+Time: 6400541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
+Time: 6400541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
+Time: 6400541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
+Time: 6400541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: SIMULATION REUSSIE : chaine reg0 -> reg3 validee (0 erreur).
+Time: 6400541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+run all
+run all
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
 INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
 INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
 INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L xilinx_vip -prj tb_reg_chain_vlog.prj
+xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_reg_chain'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
 INFO: [USF-XSim-3] XSim::Elaborate design
 INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
-xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
 Vivado Simulator 2020.2
 Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
-Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
 Using 8 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
@@ -325,13 +987,27 @@ Compiling architecture behavioral of entity xil_defaultlib.reg0_gen [reg0_gen_de
 Compiling architecture behavioral of entity xil_defaultlib.tb_reg_chain
 Built simulation snapshot tb_reg_chain_behav
 INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_reg_chain_behav -key {Behavioral:sim_1:Functional:tb_reg_chain} -tclbatch {tb_reg_chain.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
 Vivado Simulator 2020.2
-INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/part_1.protoinst
-WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/part_1.protoinst for the following reason(s):
-There are no instances of module "part_1" in the design.
-
 Time resolution is 1 ps
-relaunch_sim: Time (s): cpu = 00:00:35 ; elapsed = 00:00:18 . Memory (MB): peak = 7757.848 ; gain = 0.000 ; free physical = 5754 ; free virtual = 13868
+source tb_reg_chain.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_reg_chain_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 12119.496 ; gain = 0.000 ; free physical = 6619 ; free virtual = 11886
 run all
 Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
 Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
@@ -345,107 +1021,241 @@ Note: Bilan REG 4 : OK (40 000 pixels, 0 erreur).
 Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: SIMULATION REUSSIE : chaine reg0 -> reg4 validee (0 erreur).
 Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid217071.debug)
-INFO: [Common 17-14] Message 'Vivado 12-106' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+run all
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L xilinx_vip -prj tb_reg_chain_vlog.prj
+xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+INFO: [VRFC 10-163] Analyzing VHDL file "/users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_reg_chain'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.reg1_gen [reg1_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg2_gen [reg2_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg3_gen [reg3_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg4_gen [reg4_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg5_gen [reg5_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg0_gen [reg0_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_reg_chain
+Built simulation snapshot tb_reg_chain_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_reg_chain_behav -key {Behavioral:sim_1:Functional:tb_reg_chain} -tclbatch {tb_reg_chain.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_reg_chain.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_reg_chain_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 12119.496 ; gain = 0.000 ; free physical = 6416 ; free virtual = 11693
+run all
+Error: [REG 5] ERREUR couleur pixel (64,0) / module (8,0) | ref='0'
+Time: 8003301 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (65,0) / module (8,0) | ref='0'
+Time: 8003341 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (66,0) / module (8,0) | ref='0'
+Time: 8003381 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (67,0) / module (8,0) | ref='0'
+Time: 8003421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (68,0) / module (8,0) | ref='0'
+Time: 8003461 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (69,0) / module (8,0) | ref='0'
+Time: 8003501 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (70,0) / module (8,0) | ref='0'
+Time: 8003541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (71,0) / module (8,0) | ref='0'
+Time: 8003581 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (88,0) / module (11,0) | ref='1'
+Time: 8004261 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (89,0) / module (11,0) | ref='1'
+Time: 8004301 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (90,0) / module (11,0) | ref='1'
+Time: 8004341 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (91,0) / module (11,0) | ref='1'
+Time: 8004381 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (92,0) / module (11,0) | ref='1'
+Time: 8004421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (93,0) / module (11,0) | ref='1'
+Time: 8004461 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (94,0) / module (11,0) | ref='1'
+Time: 8004501 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 4 : OK (40 000 pixels, 0 erreur).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: Bilan REG 5 : ECHEC (12480 erreur(s) -> couleur=12480, pipeline=0).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: SIMULATION TERMINEE AVEC 12480 ERREUR(S).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_reg_chain' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L xilinx_vip -prj tb_reg_chain_vlog.prj
+xvhdl --incr --relax -prj tb_reg_chain_vhdl.prj
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/users/local/SECTI/part_1_student_2026/part_1.sim/sim_1/behav/xsim'
+xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab -wto e1b772abf19142f693ddf8aa97d8376d --incr --debug typical --relax --mt 8 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_reg_chain_behav xil_defaultlib.tb_reg_chain xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 12119.496 ; gain = 0.000 ; free physical = 6637 ; free virtual = 11910
+run all
+Error: [REG 5] ERREUR couleur pixel (64,0) / module (8,0) | ref='0'
+Time: 8003301 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (65,0) / module (8,0) | ref='0'
+Time: 8003341 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (66,0) / module (8,0) | ref='0'
+Time: 8003381 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (67,0) / module (8,0) | ref='0'
+Time: 8003421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (68,0) / module (8,0) | ref='0'
+Time: 8003461 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (69,0) / module (8,0) | ref='0'
+Time: 8003501 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (70,0) / module (8,0) | ref='0'
+Time: 8003541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (71,0) / module (8,0) | ref='0'
+Time: 8003581 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (88,0) / module (11,0) | ref='1'
+Time: 8004261 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (89,0) / module (11,0) | ref='1'
+Time: 8004301 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (90,0) / module (11,0) | ref='1'
+Time: 8004341 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (91,0) / module (11,0) | ref='1'
+Time: 8004381 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (92,0) / module (11,0) | ref='1'
+Time: 8004421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (93,0) / module (11,0) | ref='1'
+Time: 8004461 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (94,0) / module (11,0) | ref='1'
+Time: 8004501 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Note: Bilan REG 4 : OK (40 000 pixels, 0 erreur).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: Bilan REG 5 : ECHEC (12480 erreur(s) -> couleur=12480, pipeline=0).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: SIMULATION TERMINEE AVEC 12480 ERREUR(S).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd
+INFO: [BD 41-1029] Generation completed for the IP Integrator block reg3_gen_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block reg4_gen_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block reg5_gen_0 .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/s00_couplers/auto_pc .
+Exporting to file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1.hwh
+Generated Block Design Tcl file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1_bd.tcl
+Generated Hardware Definition File /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.hwdef
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP part_1_auto_pc_0, cache-ID = db7e160575667fbe; cache size = 4.886 MB.
+[Tue Dec 15 16:30:58 2026] Launched part_1_reg4_gen_0_0_synth_1, part_1_reg5_gen_0_0_synth_1, part_1_reg3_gen_0_0_synth_1, synth_1...
+Run output will be captured here:
+part_1_reg4_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg4_gen_0_0_synth_1/runme.log
+part_1_reg5_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg5_gen_0_0_synth_1/runme.log
+part_1_reg3_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg3_gen_0_0_synth_1/runme.log
+synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/runme.log
+[Tue Dec 15 16:30:59 2026] Launched impl_1...
+Run output will be captured here: /users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:59 ; elapsed = 00:00:30 . Memory (MB): peak = 12397.297 ; gain = 277.801 ; free physical = 6373 ; free virtual = 11640
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+ipx::edit_ip_in_project -upgrade true -name data_processing_v1_0_project -directory /users/local/SECTI/part_1_student_2026/part_1.tmp/data_processing_v1_0_project /users/local/SECTI/ip_repo/data_processing_1.0/component.xml
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/users/local/SECTI/ip_repo/data_processing_1.0'.
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+update_compile_order -fileset sources_1
+close_project
 open_hw_manager
 connect_hw_server -allow_non_jtag
 INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
@@ -470,8 +1280,7 @@ INFO: [Labtools 27-2221] Launch Output:
 
 
 open_hw_target
-INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210248BEB5D1
-open_hw_target: Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 8617.262 ; gain = 859.414 ; free physical = 4069 ; free virtual = 12489
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210248B189E1
 set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
 current_hw_device [get_hw_devices xc7z020_1]
 refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z020_1] 0]
@@ -483,8 +1292,380 @@ program_hw_devices [get_hw_devices xc7z020_1]
 INFO: [Labtools 27-3164] End of startup status: HIGH
 refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0]
 INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it.
-ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210248BEB5D1
-close_sim
-INFO: [Simtcl 6-16] Simulation closed
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+ERROR: [Vivado 12-106] *** Exception: java.lang.IllegalArgumentException: Width (0) and height (0) cannot be <= 0 (See /users/local/SECTI/part_1_student_2026/vivado_pid99121.debug)
+INFO: [Common 17-14] Message 'Vivado 12-106' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+close_hw_manager
+startgroup
+set_property -dict [list CONFIG.delay {6}] [get_bd_cells Sync]
+endgroup
+save_bd_design
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+reset_run synth_1
+reset_run part_1_prime_0_0_synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd
+INFO: [BD 41-1029] Generation completed for the IP Integrator block Sync .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/s00_couplers/auto_pc .
+Exporting to file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1.hwh
+Generated Block Design Tcl file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1_bd.tcl
+Generated Hardware Definition File /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.hwdef
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP part_1_auto_pc_0, cache-ID = db7e160575667fbe; cache size = 4.886 MB.
+[Tue Dec 15 16:37:20 2026] Launched part_1_prime_0_0_synth_1, synth_1...
+Run output will be captured here:
+part_1_prime_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_prime_0_0_synth_1/runme.log
+synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/runme.log
+[Tue Dec 15 16:37:20 2026] Launched impl_1...
+Run output will be captured here: /users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:01:23 ; elapsed = 00:00:30 . Memory (MB): peak = 12631.500 ; gain = 170.059 ; free physical = 6274 ; free virtual = 11562
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2020.2
+  **** Build date : Nov 18 2020 at 09:50:49
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 03 2020-22:02:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210248B189E1
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+current_hw_device [get_hw_devices xc7z020_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+program_hw_devices [get_hw_devices xc7z020_1]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it.
+write_hw_platform -fixed -include_bit -force -file /users/local/SECTI/part_1_student_2026/part_1_wrapper.xsa
+INFO: [Vivado 12-4895] Creating Hardware Platform: /users/local/SECTI/part_1_student_2026/part_1_wrapper.xsa ...
+INFO: [Hsi 55-2053] elapsed time for repository (/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/embeddedsw) loading 2 seconds
+INFO: [Vivado 12-12467] The Hardware Platform can be used for Hardware
+INFO: [Vivado 12-4896] Successfully created Hardware Platform: /users/local/SECTI/part_1_student_2026/part_1_wrapper.xsa
+write_hw_platform: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 12631.500 ; gain = 0.000 ; free physical = 6479 ; free virtual = 11823
+close_hw_manager
+ipx::edit_ip_in_project -upgrade true -name data_processing_v1_0_project -directory /users/local/SECTI/part_1_student_2026/part_1.tmp/data_processing_v1_0_project /users/local/SECTI/ip_repo/data_processing_1.0/component.xml
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/usr/home/enstb1/Xilinx/Vitis2020.2/Vivado/2020.2/data/ip'.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/users/local/SECTI/ip_repo/data_processing_1.0'.
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+update_compile_order -fileset sources_1
+current_project part_1
+current_project data_processing_v1_0_project
+current_project part_1
+open_bd_design {/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd}
+set_property location {10 3115 99} [get_bd_cells reg5_gen_0]
+set_property location {10 3129 138} [get_bd_cells reg5_gen_0]
+set_property location {10 3127 164} [get_bd_cells reg5_gen_0]
+update_module_reference part_1_reg5_gen_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/users/local/SECTI/ip_repo/data_processing_1.0'.
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+INFO: [IP_Flow 19-1972] Upgraded part_1_reg5_gen_0_0 from reg5_gen_v1_0 1.0 to reg5_gen_v1_0 1.0
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+update_module_reference: Time (s): cpu = 00:00:51 ; elapsed = 00:00:16 . Memory (MB): peak = 12754.469 ; gain = 122.969 ; free physical = 4368 ; free virtual = 10004
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd
+INFO: [BD 41-1029] Generation completed for the IP Integrator block reg5_gen_0 .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/s00_couplers/auto_pc .
+Exporting to file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1.hwh
+Generated Block Design Tcl file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1_bd.tcl
+Generated Hardware Definition File /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.hwdef
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP part_1_auto_pc_0, cache-ID = db7e160575667fbe; cache size = 4.886 MB.
+[Tue Dec 15 16:59:31 2026] Launched part_1_reg5_gen_0_0_synth_1, synth_1...
+Run output will be captured here:
+part_1_reg5_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg5_gen_0_0_synth_1/runme.log
+synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/runme.log
+[Tue Dec 15 16:59:31 2026] Launched impl_1...
+Run output will be captured here: /users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:01:08 ; elapsed = 00:00:29 . Memory (MB): peak = 13006.559 ; gain = 243.023 ; free physical = 4329 ; free virtual = 9927
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2020.2
+  **** Build date : Nov 18 2020 at 09:50:49
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 03 2020-22:02:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210248B189E1
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+current_hw_device [get_hw_devices xc7z020_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+program_hw_devices -disable_eos_check [get_hw_devices xc7z020_1]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+program_hw_devices [get_hw_devices xc7z020_1]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it.
+close_hw_manager
+update_module_reference part_1_reg5_gen_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/users/local/SECTI/ip_repo/data_processing_1.0'.
+Upgrading '/users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd'
+INFO: [IP_Flow 19-1972] Upgraded part_1_reg5_gen_0_0 from reg5_gen_v1_0 1.0 to reg5_gen_v1_0 1.0
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+update_module_reference: Time (s): cpu = 00:00:27 ; elapsed = 00:00:10 . Memory (MB): peak = 13033.520 ; gain = 0.000 ; free physical = 5883 ; free virtual = 11534
+current_project data_processing_v1_0_project
+close_project
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source /users/local/SECTI/part_1_student_2026/part_1.tmp/data_processing_v1_0_project/data_processing_v1_0_project.hw/webtalk/labtool_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Tue Dec 15 17:10:44 2026...
+delete_bd_objs [get_bd_nets proc_sys_reset_0_peripheral_aresetn]
+apply_bd_automation -rule xilinx.com:bd_rule:board -config { Manual_Source {Auto}}  [get_bd_pins proc_sys_reset_0/ext_reset_in]
+undo
+INFO: [Common 17-17] undo 'apply_bd_automation -rule xilinx.com:bd_rule:board -config { Manual_Source {Auto}}  [get_bd_pins proc_sys_reset_0/ext_reset_in]'
+undo
+INFO: [Common 17-17] undo 'delete_bd_objs [get_bd_nets proc_sys_reset_0_peripheral_aresetn]'
+disconnect_bd_net /proc_sys_reset_0_peripheral_aresetn [get_bd_pins proc_sys_reset_0/ext_reset_in]
+startgroup
+set_property -dict [list CONFIG.USE_LOCKED {true}] [get_bd_cells clk_wiz_0]
+endgroup
+connect_bd_net [get_bd_pins clk_wiz_0/locked] [get_bd_pins proc_sys_reset_0/dcm_locked]
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+delete_bd_objs [get_bd_nets clk_wiz_0_locked] [get_bd_cells proc_sys_reset_0]
+connect_bd_net [get_bd_pins clk_wiz_0/locked] [get_bd_pins vga_timing_0/rst_n]
+validate_bd_design
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+save_bd_design
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/ui/bd_8137f745.ui> 
+validate_bd_design -force
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+validate_bd_design: Time (s): cpu = 00:00:36 ; elapsed = 00:00:07 . Memory (MB): peak = 13033.520 ; gain = 0.000 ; free physical = 5899 ; free virtual = 11396
+save_bd_design
+Wrote  : </users/local/SECTI/part_1_student_2026/part_1.srcs/sources_1/bd/part_1/part_1.bd> 
+reset_run synth_1
+reset_run part_1_clk_wiz_0_0_synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+INFO: [BD 41-1662] The design 'part_1.bd' is already validated. Therefore parameter propagation will not be re-run.
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/sim/part_1.vhd
+VHDL Output written to : /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hdl/part_1_wrapper.vhd
+INFO: [BD 41-1029] Generation completed for the IP Integrator block clk_wiz_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block reg5_gen_0 .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file '/users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_auto_pc_0/part_1_auto_pc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/s00_couplers/auto_pc .
+Exporting to file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1.hwh
+Generated Block Design Tcl file /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/hw_handoff/part_1_bd.tcl
+Generated Hardware Definition File /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/synth/part_1.hwdef
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_auto_pc_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP part_1_clk_wiz_0_0
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP part_1_auto_pc_0, cache-ID = db7e160575667fbe; cache size = 4.886 MB.
+[Tue Dec 15 17:18:47 2026] Launched part_1_clk_wiz_0_0_synth_1, part_1_reg5_gen_0_0_synth_1, synth_1...
+Run output will be captured here:
+part_1_clk_wiz_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_clk_wiz_0_0_synth_1/runme.log
+part_1_reg5_gen_0_0_synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/part_1_reg5_gen_0_0_synth_1/runme.log
+synth_1: /users/local/SECTI/part_1_student_2026/part_1.runs/synth_1/runme.log
+[Tue Dec 15 17:18:47 2026] Launched impl_1...
+Run output will be captured here: /users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:01:22 ; elapsed = 00:00:38 . Memory (MB): peak = 13199.695 ; gain = 166.176 ; free physical = 5881 ; free virtual = 11357
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2020.2
+  **** Build date : Nov 18 2020 at 09:50:49
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 03 2020-22:02:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210248B189E1
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+current_hw_device [get_hw_devices xc7z020_1]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property PROGRAM.FILE {/users/local/SECTI/part_1_student_2026/part_1.runs/impl_1/part_1_wrapper.bit} [get_hw_devices xc7z020_1]
+program_hw_devices [get_hw_devices xc7z020_1]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210248B189E1
 exit
-INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 16:51:08 2026...
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 15 17:23:59 2026...

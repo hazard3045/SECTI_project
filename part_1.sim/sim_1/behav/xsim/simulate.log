@@ -1,14 +1,46 @@
 Vivado Simulator 2020.2
 Time resolution is 1 ps
+Error: [REG 5] ERREUR couleur pixel (64,0) / module (8,0) | ref='0'
+Time: 8003301 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (65,0) / module (8,0) | ref='0'
+Time: 8003341 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (66,0) / module (8,0) | ref='0'
+Time: 8003381 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (67,0) / module (8,0) | ref='0'
+Time: 8003421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (68,0) / module (8,0) | ref='0'
+Time: 8003461 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (69,0) / module (8,0) | ref='0'
+Time: 8003501 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (70,0) / module (8,0) | ref='0'
+Time: 8003541 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (71,0) / module (8,0) | ref='0'
+Time: 8003581 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (88,0) / module (11,0) | ref='1'
+Time: 8004261 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (89,0) / module (11,0) | ref='1'
+Time: 8004301 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (90,0) / module (11,0) | ref='1'
+Time: 8004341 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (91,0) / module (11,0) | ref='1'
+Time: 8004381 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (92,0) / module (11,0) | ref='1'
+Time: 8004421 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (93,0) / module (11,0) | ref='1'
+Time: 8004461 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Error: [REG 5] ERREUR couleur pixel (94,0) / module (11,0) | ref='1'
+Time: 8004501 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 0 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 1 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 2 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 3 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
 Note: Bilan REG 4 : OK (40 000 pixels, 0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
-Note: SIMULATION REUSSIE : chaine reg0 -> reg4 validee (0 erreur).
-Time: 8000661 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: Bilan REG 5 : ECHEC (12480 erreur(s) -> couleur=12480, pipeline=0).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd
+Warning: SIMULATION TERMINEE AVEC 12480 ERREUR(S).
+Time: 9600781 ns  Iteration: 0  Process: /tb_reg_chain/check_proc  File: /users/local/SECTI/part_1_student_2026/part_1.srcs/sim_1/new/tb_reg_chain.vhd

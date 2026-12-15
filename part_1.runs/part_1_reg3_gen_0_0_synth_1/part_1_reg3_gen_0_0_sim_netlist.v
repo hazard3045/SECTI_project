@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-// Date        : Wed Dec  9 14:47:44 2026
+// Date        : Tue Dec 15 16:31:54 2026
 // Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode funcsim -rename_top decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix -prefix
 //               decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_ part_1_reg3_gen_0_0_sim_netlist.v
@@ -31,7 +31,8 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix
     out_VGA_R,
     out_VGA_G,
     out_VGA_B,
-    out_reserved);
+    out_reserved,
+    mask_id);
   (* x_interface_info = "xilinx.com:signal:clock:1.0 clk CLK" *) (* x_interface_parameter = "XIL_INTERFACENAME clk, FREQ_HZ 25000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN /clk_wiz_0_clk_out1, INSERT_VIP 0" *) input clk;
   (* x_interface_info = "xilinx.com:signal:reset:1.0 rst_n RST" *) (* x_interface_parameter = "XIL_INTERFACENAME rst_n, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input rst_n;
   input [4:0]module_x;
@@ -48,11 +49,13 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix
   output [3:0]out_VGA_G;
   output [3:0]out_VGA_B;
   output out_reserved;
+  input [2:0]mask_id;
 
   wire [3:0]VGA_B;
   wire [3:0]VGA_G;
   wire [3:0]VGA_R;
   wire clk;
+  wire [2:0]mask_id;
   wire [4:0]module_x;
   wire [4:0]module_y;
   wire [2:0]n;
@@ -71,6 +74,7 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix
         .VGA_G(VGA_G),
         .VGA_R(VGA_R),
         .clk(clk),
+        .mask_id(mask_id),
         .module_x(module_x),
         .module_y(module_y),
         .n(n),
@@ -99,8 +103,9 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg3_gen
     n,
     reserved,
     VGA_B,
-    VGA_G,
     VGA_R,
+    VGA_G,
+    mask_id,
     rst_n);
   output [4:0]out_module_x;
   output [4:0]out_module_y;
@@ -115,14 +120,16 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg3_gen
   input [2:0]n;
   input reserved;
   input [3:0]VGA_B;
-  input [3:0]VGA_G;
   input [3:0]VGA_R;
+  input [3:0]VGA_G;
+  input [2:0]mask_id;
   input rst_n;
 
   wire [3:0]VGA_B;
   wire [3:0]VGA_G;
   wire [3:0]VGA_R;
   wire clk;
+  wire [2:0]mask_id;
   wire [4:0]module_x;
   wire [4:0]module_y;
   wire [2:0]n;
@@ -143,11 +150,26 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg3_gen
   wire \out_VGA_R[0]_i_1_n_0 ;
   wire \out_VGA_R[1]_i_1_n_0 ;
   wire \out_VGA_R[2]_i_1_n_0 ;
+  wire \out_VGA_R[3]_i_10_n_0 ;
+  wire \out_VGA_R[3]_i_11_n_0 ;
+  wire \out_VGA_R[3]_i_12_n_0 ;
+  wire \out_VGA_R[3]_i_13_n_0 ;
+  wire \out_VGA_R[3]_i_14_n_0 ;
+  wire \out_VGA_R[3]_i_15_n_0 ;
+  wire \out_VGA_R[3]_i_16_n_0 ;
+  wire \out_VGA_R[3]_i_17_n_0 ;
+  wire \out_VGA_R[3]_i_18_n_0 ;
+  wire \out_VGA_R[3]_i_19_n_0 ;
   wire \out_VGA_R[3]_i_1_n_0 ;
-  wire \out_VGA_R[3]_i_3_n_0 ;
-  wire \out_VGA_R[3]_i_6_n_0 ;
+  wire \out_VGA_R[3]_i_20_n_0 ;
+  wire \out_VGA_R[3]_i_21_n_0 ;
+  wire \out_VGA_R[3]_i_22_n_0 ;
+  wire \out_VGA_R[3]_i_23_n_0 ;
+  wire \out_VGA_R[3]_i_2_n_0 ;
+  wire \out_VGA_R[3]_i_4_n_0 ;
   wire \out_VGA_R[3]_i_7_n_0 ;
   wire \out_VGA_R[3]_i_8_n_0 ;
+  wire \out_VGA_R[3]_i_9_n_0 ;
   wire [4:0]out_module_x;
   wire \out_module_x[4]_i_1_n_0 ;
   wire [4:0]out_module_y;
@@ -158,44 +180,44 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg3_gen
   wire rst_n;
 
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_B[0]_i_1 
-       (.I0(VGA_B[0]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_B[0]),
         .O(\out_VGA_B[0]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_B[1]_i_1 
-       (.I0(VGA_B[1]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_B[1]),
         .O(\out_VGA_B[1]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_B[2]_i_1 
-       (.I0(VGA_B[2]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_B[2]),
         .O(\out_VGA_B[2]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_B[3]_i_1 
-       (.I0(VGA_B[3]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_B[3]),
         .O(\out_VGA_B[3]_i_1_n_0 ));
   FDRE \out_VGA_B_reg[0] 
        (.C(clk),
@@ -222,44 +244,44 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg3_gen
         .Q(out_VGA_B[3]),
         .R(\out_module_x[4]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_G[0]_i_1 
-       (.I0(VGA_G[0]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_G[0]),
         .O(\out_VGA_G[0]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_G[1]_i_1 
-       (.I0(VGA_G[1]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_G[1]),
         .O(\out_VGA_G[1]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_G[2]_i_1 
-       (.I0(VGA_G[2]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_G[2]),
         .O(\out_VGA_G[2]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_G[3]_i_1 
-       (.I0(VGA_G[3]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_G[3]),
         .O(\out_VGA_G[3]_i_1_n_0 ));
   FDRE \out_VGA_G_reg[0] 
        (.C(clk),
@@ -286,112 +308,254 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg3_gen
         .Q(out_VGA_G[3]),
         .R(\out_module_x[4]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_R[0]_i_1 
-       (.I0(VGA_R[0]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_R[0]),
         .O(\out_VGA_R[0]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_R[1]_i_1 
-       (.I0(VGA_R[1]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_R[1]),
         .O(\out_VGA_R[1]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_R[2]_i_1 
-       (.I0(VGA_R[2]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_R[2]),
         .O(\out_VGA_R[2]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hEEEEE2AA2222E2AA)) 
+    .INIT(64'hB8BBFFFFB8880000)) 
     \out_VGA_R[3]_i_1 
-       (.I0(VGA_R[3]),
-        .I1(out_VGA_R110_out),
-        .I2(\out_VGA_R[3]_i_3_n_0 ),
+       (.I0(\out_VGA_R[3]_i_2_n_0 ),
+        .I1(out_VGA_R17_out),
+        .I2(\out_VGA_R[3]_i_4_n_0 ),
         .I3(out_VGA_R1__9),
-        .I4(out_VGA_R17_out),
-        .I5(\out_VGA_R[3]_i_6_n_0 ),
+        .I4(out_VGA_R110_out),
+        .I5(VGA_R[3]),
         .O(\out_VGA_R[3]_i_1_n_0 ));
-  LUT3 #(
-    .INIT(8'h38)) 
-    \out_VGA_R[3]_i_2 
-       (.I0(n[0]),
-        .I1(n[1]),
-        .I2(n[2]),
-        .O(out_VGA_R110_out));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
   LUT5 #(
-    .INIT(32'hEFFFB2BE)) 
-    \out_VGA_R[3]_i_3 
-       (.I0(module_x[1]),
-        .I1(module_x[2]),
-        .I2(module_x[4]),
-        .I3(module_x[0]),
-        .I4(module_x[3]),
-        .O(\out_VGA_R[3]_i_3_n_0 ));
-  LUT6 #(
-    .INIT(64'h8A8A8A8A888A8A82)) 
-    \out_VGA_R[3]_i_4 
-       (.I0(\out_VGA_R[3]_i_7_n_0 ),
-        .I1(module_x[4]),
-        .I2(module_x[3]),
-        .I3(module_x[2]),
-        .I4(module_x[1]),
-        .I5(module_x[0]),
-        .O(out_VGA_R1__9));
-  LUT6 #(
-    .INIT(64'hAA08AA0AAA0AA82A)) 
-    \out_VGA_R[3]_i_5 
-       (.I0(\out_VGA_R[3]_i_8_n_0 ),
-        .I1(module_y[0]),
-        .I2(module_y[3]),
-        .I3(module_y[4]),
-        .I4(module_y[2]),
-        .I5(module_y[1]),
-        .O(out_VGA_R17_out));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+    .INIT(32'hEF00EE18)) 
+    \out_VGA_R[3]_i_10 
+       (.I0(module_y[1]),
+        .I1(module_y[2]),
+        .I2(module_y[4]),
+        .I3(module_y[3]),
+        .I4(module_y[0]),
+        .O(\out_VGA_R[3]_i_10_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT4 #(
+    .INIT(16'hFFF7)) 
+    \out_VGA_R[3]_i_11 
+       (.I0(module_y[0]),
+        .I1(module_y[4]),
+        .I2(module_y[2]),
+        .I3(module_y[1]),
+        .O(\out_VGA_R[3]_i_11_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
   LUT5 #(
-    .INIT(32'hEEFF2BBD)) 
-    \out_VGA_R[3]_i_6 
-       (.I0(module_y[2]),
-        .I1(module_y[1]),
+    .INIT(32'hFF31FE37)) 
+    \out_VGA_R[3]_i_12 
+       (.I0(module_y[1]),
+        .I1(module_y[3]),
         .I2(module_y[0]),
         .I3(module_y[4]),
-        .I4(module_y[3]),
-        .O(\out_VGA_R[3]_i_6_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
-  LUT5 #(
-    .INIT(32'h00000004)) 
-    \out_VGA_R[3]_i_7 
-       (.I0(module_y[0]),
-        .I1(module_y[3]),
-        .I2(module_y[4]),
-        .I3(module_y[1]),
         .I4(module_y[2]),
-        .O(\out_VGA_R[3]_i_7_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+        .O(\out_VGA_R[3]_i_12_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
   LUT5 #(
-    .INIT(32'h00000004)) 
-    \out_VGA_R[3]_i_8 
+    .INIT(32'hCCC4DCC6)) 
+    \out_VGA_R[3]_i_13 
        (.I0(module_x[4]),
         .I1(module_x[3]),
+        .I2(module_x[1]),
+        .I3(module_x[2]),
+        .I4(module_x[0]),
+        .O(\out_VGA_R[3]_i_13_n_0 ));
+  LUT6 #(
+    .INIT(64'h5F5FC03FAFAF3F3F)) 
+    \out_VGA_R[3]_i_14 
+       (.I0(mask_id[1]),
+        .I1(mask_id[0]),
+        .I2(\out_VGA_R[3]_i_21_n_0 ),
+        .I3(mask_id[2]),
+        .I4(\out_VGA_R[3]_i_22_n_0 ),
+        .I5(\out_VGA_R[3]_i_23_n_0 ),
+        .O(\out_VGA_R[3]_i_14_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT5 #(
+    .INIT(32'h01FE0000)) 
+    \out_VGA_R[3]_i_15 
+       (.I0(module_x[0]),
+        .I1(module_x[2]),
+        .I2(module_x[1]),
+        .I3(module_x[3]),
+        .I4(module_x[4]),
+        .O(\out_VGA_R[3]_i_15_n_0 ));
+  LUT6 #(
+    .INIT(64'hC06D3A623FC8C5C7)) 
+    \out_VGA_R[3]_i_16 
+       (.I0(\out_VGA_R[3]_i_21_n_0 ),
+        .I1(mask_id[0]),
+        .I2(\out_VGA_R[3]_i_23_n_0 ),
+        .I3(\out_VGA_R[3]_i_22_n_0 ),
+        .I4(mask_id[1]),
+        .I5(mask_id[2]),
+        .O(\out_VGA_R[3]_i_16_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT5 #(
+    .INIT(32'hFF31FE33)) 
+    \out_VGA_R[3]_i_17 
+       (.I0(module_x[1]),
+        .I1(module_x[3]),
         .I2(module_x[0]),
-        .I3(module_x[1]),
+        .I3(module_x[4]),
         .I4(module_x[2]),
+        .O(\out_VGA_R[3]_i_17_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT4 #(
+    .INIT(16'h9F9C)) 
+    \out_VGA_R[3]_i_18 
+       (.I0(module_y[1]),
+        .I1(module_y[2]),
+        .I2(module_y[4]),
+        .I3(module_y[3]),
+        .O(\out_VGA_R[3]_i_18_n_0 ));
+  LUT3 #(
+    .INIT(8'h76)) 
+    \out_VGA_R[3]_i_19 
+       (.I0(module_y[1]),
+        .I1(module_y[4]),
+        .I2(module_y[3]),
+        .O(\out_VGA_R[3]_i_19_n_0 ));
+  LUT5 #(
+    .INIT(32'hFF470000)) 
+    \out_VGA_R[3]_i_2 
+       (.I0(\out_VGA_R[3]_i_7_n_0 ),
+        .I1(\out_VGA_R[3]_i_8_n_0 ),
+        .I2(\out_VGA_R[3]_i_9_n_0 ),
+        .I3(\out_VGA_R[3]_i_10_n_0 ),
+        .I4(\out_VGA_R[3]_i_11_n_0 ),
+        .O(\out_VGA_R[3]_i_2_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT5 #(
+    .INIT(32'hFFF70F18)) 
+    \out_VGA_R[3]_i_20 
+       (.I0(module_y[1]),
+        .I1(module_y[2]),
+        .I2(module_y[4]),
+        .I3(module_y[3]),
+        .I4(module_y[0]),
+        .O(\out_VGA_R[3]_i_20_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT5 #(
+    .INIT(32'hC9C800AC)) 
+    \out_VGA_R[3]_i_21 
+       (.I0(module_x[0]),
+        .I1(module_x[2]),
+        .I2(module_x[1]),
+        .I3(module_x[3]),
+        .I4(module_x[4]),
+        .O(\out_VGA_R[3]_i_21_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT5 #(
+    .INIT(32'hEFFF5446)) 
+    \out_VGA_R[3]_i_22 
+       (.I0(module_x[4]),
+        .I1(module_x[3]),
+        .I2(module_x[1]),
+        .I3(module_x[2]),
+        .I4(module_x[0]),
+        .O(\out_VGA_R[3]_i_22_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT5 #(
+    .INIT(32'hA5A4009A)) 
+    \out_VGA_R[3]_i_23 
+       (.I0(module_x[0]),
+        .I1(module_x[2]),
+        .I2(module_x[1]),
+        .I3(module_x[3]),
+        .I4(module_x[4]),
+        .O(\out_VGA_R[3]_i_23_n_0 ));
+  LUT6 #(
+    .INIT(64'h0001000000000000)) 
+    \out_VGA_R[3]_i_3 
+       (.I0(module_x[4]),
+        .I1(module_x[0]),
+        .I2(module_x[1]),
+        .I3(module_x[2]),
+        .I4(module_x[3]),
+        .I5(\out_VGA_R[3]_i_12_n_0 ),
+        .O(out_VGA_R17_out));
+  LUT4 #(
+    .INIT(16'hABFB)) 
+    \out_VGA_R[3]_i_4 
+       (.I0(\out_VGA_R[3]_i_13_n_0 ),
+        .I1(\out_VGA_R[3]_i_14_n_0 ),
+        .I2(\out_VGA_R[3]_i_15_n_0 ),
+        .I3(\out_VGA_R[3]_i_16_n_0 ),
+        .O(\out_VGA_R[3]_i_4_n_0 ));
+  LUT6 #(
+    .INIT(64'h0001000000000000)) 
+    \out_VGA_R[3]_i_5 
+       (.I0(module_y[4]),
+        .I1(module_y[0]),
+        .I2(module_y[1]),
+        .I3(module_y[2]),
+        .I4(module_y[3]),
+        .I5(\out_VGA_R[3]_i_17_n_0 ),
+        .O(out_VGA_R1__9));
+  LUT3 #(
+    .INIT(8'h2C)) 
+    \out_VGA_R[3]_i_6 
+       (.I0(n[0]),
+        .I1(n[2]),
+        .I2(n[1]),
+        .O(out_VGA_R110_out));
+  LUT6 #(
+    .INIT(64'hEB99EBCCEBAAEBFF)) 
+    \out_VGA_R[3]_i_7 
+       (.I0(\out_VGA_R[3]_i_18_n_0 ),
+        .I1(\out_VGA_R[3]_i_19_n_0 ),
+        .I2(mask_id[1]),
+        .I3(\out_VGA_R[3]_i_20_n_0 ),
+        .I4(mask_id[0]),
+        .I5(mask_id[2]),
+        .O(\out_VGA_R[3]_i_7_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT5 #(
+    .INIT(32'h1FF01EF8)) 
+    \out_VGA_R[3]_i_8 
+       (.I0(module_y[1]),
+        .I1(module_y[2]),
+        .I2(module_y[4]),
+        .I3(module_y[3]),
+        .I4(module_y[0]),
         .O(\out_VGA_R[3]_i_8_n_0 ));
+  LUT6 #(
+    .INIT(64'h34E2CB7B0795F80C)) 
+    \out_VGA_R[3]_i_9 
+       (.I0(\out_VGA_R[3]_i_18_n_0 ),
+        .I1(\out_VGA_R[3]_i_19_n_0 ),
+        .I2(mask_id[1]),
+        .I3(\out_VGA_R[3]_i_20_n_0 ),
+        .I4(mask_id[2]),
+        .I5(mask_id[0]),
+        .O(\out_VGA_R[3]_i_9_n_0 ));
   FDRE \out_VGA_R_reg[0] 
        (.C(clk),
         .CE(1'b1),
@@ -500,14 +664,14 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg3_gen
         .Q(out_n[2]),
         .S(\out_module_x[4]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'hBEAEBEAEBEAEAAAA)) 
+    .INIT(64'hAAAAFEAAFEFEAAAA)) 
     out_reserved_i_1
        (.I0(reserved),
-        .I1(n[2]),
-        .I2(n[1]),
+        .I1(out_VGA_R17_out),
+        .I2(out_VGA_R1__9),
         .I3(n[0]),
-        .I4(out_VGA_R1__9),
-        .I5(out_VGA_R17_out),
+        .I4(n[2]),
+        .I5(n[1]),
         .O(out_reserved_i_1_n_0));
   FDRE out_reserved_reg
        (.C(clk),

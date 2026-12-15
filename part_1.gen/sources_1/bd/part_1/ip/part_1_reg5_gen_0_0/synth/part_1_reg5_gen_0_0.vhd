@@ -64,9 +64,13 @@ ENTITY part_1_reg5_gen_0_0 IS
     VGA_G : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
     VGA_B : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
     reserved : IN STD_LOGIC;
+    data : IN STD_LOGIC;
+    ready : IN STD_LOGIC;
     out_VGA_R : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
     out_VGA_G : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
-    out_VGA_B : OUT STD_LOGIC_VECTOR(3 DOWNTO 0)
+    out_VGA_B : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
+    addrx : OUT STD_LOGIC_VECTOR(4 DOWNTO 0);
+    addry : OUT STD_LOGIC_VECTOR(4 DOWNTO 0)
   );
 END part_1_reg5_gen_0_0;
 
@@ -84,9 +88,13 @@ ARCHITECTURE part_1_reg5_gen_0_0_arch OF part_1_reg5_gen_0_0 IS
       VGA_G : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
       VGA_B : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
       reserved : IN STD_LOGIC;
+      data : IN STD_LOGIC;
+      ready : IN STD_LOGIC;
       out_VGA_R : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
       out_VGA_G : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
-      out_VGA_B : OUT STD_LOGIC_VECTOR(3 DOWNTO 0)
+      out_VGA_B : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
+      addrx : OUT STD_LOGIC_VECTOR(4 DOWNTO 0);
+      addry : OUT STD_LOGIC_VECTOR(4 DOWNTO 0)
     );
   END COMPONENT reg5_gen;
   ATTRIBUTE X_CORE_INFO : STRING;
@@ -115,8 +123,12 @@ BEGIN
       VGA_G => VGA_G,
       VGA_B => VGA_B,
       reserved => reserved,
+      data => data,
+      ready => ready,
       out_VGA_R => out_VGA_R,
       out_VGA_G => out_VGA_G,
-      out_VGA_B => out_VGA_B
+      out_VGA_B => out_VGA_B,
+      addrx => addrx,
+      addry => addry
     );
 END part_1_reg5_gen_0_0_arch;

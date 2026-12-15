@@ -33,9 +33,6 @@ use IEEE.numeric_std.all;
 --use UNISIM.VComponents.all;
 
 entity reg3_gen is
-    generic( 
-        mask : integer range 0 to 7 := 5
-    );
     Port ( clk : in STD_LOGIC;
            rst_n : in STD_LOGIC;
            module_x : in STD_LOGIC_VECTOR (4 downto 0);
@@ -51,7 +48,8 @@ entity reg3_gen is
            out_VGA_R : out STD_LOGIC_VECTOR (3 downto 0);
            out_VGA_G : out STD_LOGIC_VECTOR (3 downto 0);
            out_VGA_B : out STD_LOGIC_VECTOR (3 downto 0);
-           out_reserved : out STD_LOGIC);
+           out_reserved : out STD_LOGIC;
+           mask_id : in STD_LOGIC_VECTOR(2 downto 0));
 end reg3_gen;
 
 architecture Behavioral of reg3_gen is
@@ -59,11 +57,13 @@ architecture Behavioral of reg3_gen is
    signal x : natural range 0 to 31;
    signal y : natural range 0 to 31;
    signal mask_val : std_logic_vector(14 downto 0);
+   signal mask : integer range 0 to 7;
    
    begin
         -- Assignations concurrentes (combinatoires, 0 cycle de retard)
         x <= to_integer(unsigned(module_x));
         y <= to_integer(unsigned(module_y));
+        mask <= to_integer(unsigned(mask_id));
         mask_val <= "111011111000100" when mask = 0 else 
                     "111001011110011" when mask = 1 else
                     "111110110101010" when mask = 2 else

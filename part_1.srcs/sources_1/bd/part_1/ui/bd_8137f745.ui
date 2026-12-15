@@ -1,92 +1,121 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.431898",
-   "Default View_TopLeft":"-211,-389",
+   "Default View_ScaleFactor":"0.537685",
+   "Default View_TopLeft":"-22,-6",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
 #  -string -flagsOSRD
-preplace port sys_clock -pg 1 -lvl 0 -x -100 -y 280 -defaultsOSRD
-preplace port reset_rtl -pg 1 -lvl 0 -x -100 -y 360 -defaultsOSRD
-preplace port hsync -pg 1 -lvl 12 -x 3560 -y 330 -defaultsOSRD
-preplace port vsync -pg 1 -lvl 12 -x 3560 -y 360 -defaultsOSRD
-preplace portBus VGA_R -pg 1 -lvl 12 -x 3560 -y 390 -defaultsOSRD
-preplace portBus VGA_G -pg 1 -lvl 12 -x 3560 -y 420 -defaultsOSRD
-preplace portBus VGA_B -pg 1 -lvl 12 -x 3560 -y 450 -defaultsOSRD
-preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 110 -y 280 -defaultsOSRD
-preplace inst proc_sys_reset_0 -pg 1 -lvl 2 -x 480 -y 380 -defaultsOSRD
-preplace inst vga_timing_0 -pg 1 -lvl 3 -x 780 -y 410 -defaultsOSRD
-preplace inst Sync -pg 1 -lvl 11 -x 3400 -y 390 -defaultsOSRD
-preplace inst Transformer -pg 1 -lvl 4 -x 1080 -y 490 -defaultsOSRD
-preplace inst frame_composition_0 -pg 1 -lvl 4 -x 1080 -y 280 -defaultsOSRD
-preplace inst reg5_gen_0 -pg 1 -lvl 10 -x 3070 -y 150 -defaultsOSRD
-preplace inst reg4_gen_0 -pg 1 -lvl 9 -x 2750 -y 170 -defaultsOSRD
-preplace inst reg0_gen_0 -pg 1 -lvl 5 -x 1430 -y 250 -defaultsOSRD
-preplace inst reg2_gen_0 -pg 1 -lvl 7 -x 2100 -y 210 -defaultsOSRD
-preplace inst reg3_gen_0 -pg 1 -lvl 8 -x 2430 -y 190 -defaultsOSRD
-preplace inst reg1_gen_0 -pg 1 -lvl 6 -x 1770 -y 230 -defaultsOSRD
-preplace netloc sys_clock_1 1 0 1 NJ 280
-preplace netloc clk_wiz_0_clk_out1 1 1 10 200 280 660 280 920 170 1270 110 1610 370 1930 350 2260 50 2590 30 2910 10 3260
-preplace netloc reset_rtl_1 1 0 2 NJ 360 NJ
-preplace netloc vga_timing_0_pixel_x 1 3 1 930 280n
-preplace netloc vga_timing_0_pixel_y 1 3 1 940 300n
-preplace netloc proc_sys_reset_0_peripheral_aresetn 1 2 9 660 510 890 180 1260 120 1600 380 1940 360 2270 330 2590 310 2910 350 NJ
-preplace netloc vga_timing_0_ven 1 3 1 900 320n
-preplace netloc optimus_0_module_x 1 4 1 1230 200n
-preplace netloc optimus_0_module_y 1 4 1 1250 220n
-preplace netloc optimus_0_region 1 4 1 1270 260n
-preplace netloc frame_composition_0_VGA_R 1 4 1 1260 260n
-preplace netloc frame_composition_0_VGA_G 1 4 1 1240 280n
-preplace netloc frame_composition_0_VGA_B 1 4 1 1220 300n
-preplace netloc vga_timing_0_hsync 1 3 8 910 380 NJ 380 1590J 390 NJ 390 NJ 390 NJ 390 NJ 390 3240J
-preplace netloc vga_timing_0_vsync 1 3 8 N 390 1220J 400 NJ 400 NJ 400 NJ 400 NJ 400 NJ 400 3260J
-preplace netloc prime_0_out_hsync 1 11 1 3540J 330n
-preplace netloc prime_0_out_vsync 1 11 1 3540J 360n
-preplace netloc Sync_out_VGA_R 1 11 1 NJ 390
-preplace netloc Sync_out_VGA_G 1 11 1 3540J 410n
-preplace netloc Sync_out_VGA_B 1 11 1 3540J 430n
-preplace netloc reg0_gen_0_reserved 1 5 1 N 310
-preplace netloc reg0_gen_0_out_VGA_B 1 5 1 N 290
-preplace netloc reg0_gen_0_out_VGA_G 1 5 1 N 270
-preplace netloc reg0_gen_0_out_VGA_R 1 5 1 N 250
-preplace netloc reg0_gen_0_out_n 1 5 1 N 230
-preplace netloc reg0_gen_0_out_module_y 1 5 1 N 210
-preplace netloc reg0_gen_0_out_module_x 1 5 1 N 190
-preplace netloc reg1_gen_0_out_module_x 1 6 1 N 170
-preplace netloc reg1_gen_0_out_module_y 1 6 1 N 190
-preplace netloc reg1_gen_0_out_n 1 6 1 N 210
-preplace netloc reg1_gen_0_out_VGA_R 1 6 1 N 230
-preplace netloc reg1_gen_0_out_VGA_G 1 6 1 N 250
-preplace netloc reg1_gen_0_out_VGA_B 1 6 1 N 270
-preplace netloc reg1_gen_0_out_reserved 1 6 1 N 290
-preplace netloc reg2_gen_0_out_module_x 1 7 1 N 150
-preplace netloc reg2_gen_0_out_module_y 1 7 1 N 170
-preplace netloc reg2_gen_0_out_n 1 7 1 N 190
-preplace netloc reg2_gen_0_out_VGA_R 1 7 1 N 210
-preplace netloc reg2_gen_0_out_VGA_G 1 7 1 N 230
-preplace netloc reg2_gen_0_out_VGA_B 1 7 1 N 250
-preplace netloc reg2_gen_0_out_reserved 1 7 1 N 270
-preplace netloc reg3_gen_0_out_reserved 1 8 1 N 250
-preplace netloc reg3_gen_0_out_VGA_B 1 8 1 N 230
-preplace netloc reg3_gen_0_out_VGA_G 1 8 1 N 210
-preplace netloc reg3_gen_0_out_VGA_R 1 8 1 N 190
-preplace netloc reg3_gen_0_out_n 1 8 1 N 170
-preplace netloc reg3_gen_0_out_module_y 1 8 1 N 150
-preplace netloc reg3_gen_0_out_module_x 1 8 1 N 130
-preplace netloc reg4_gen_0_out_VGA_B 1 9 1 N 210
-preplace netloc reg4_gen_0_out_VGA_G 1 9 1 N 190
-preplace netloc reg4_gen_0_out_VGA_R 1 9 1 N 170
-preplace netloc reg4_gen_0_out_n 1 9 1 N 150
-preplace netloc reg4_gen_0_out_module_y 1 9 1 N 130
-preplace netloc reg4_gen_0_out_module_x 1 9 1 N 110
-preplace netloc reg5_gen_0_out_VGA_B 1 10 1 3220 170n
-preplace netloc reg5_gen_0_out_VGA_G 1 10 1 3230 150n
-preplace netloc reg5_gen_0_out_VGA_R 1 10 1 3250 130n
-preplace netloc reg4_gen_0_out_reserved 1 9 1 N 230
-levelinfo -pg 1 -100 110 480 780 1080 1430 1770 2100 2430 2750 3070 3400 3560
-pagesize -pg 1 -db -bbox -sgen -210 -370 3690 590
+preplace port DDR -pg 1 -lvl 12 -x 3700 -y 870 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 12 -x 3700 -y 1070 -defaultsOSRD
+preplace port btns_5bits -pg 1 -lvl 12 -x 3700 -y 770 -defaultsOSRD
+preplace port sws_8bits -pg 1 -lvl 12 -x 3700 -y 630 -defaultsOSRD
+preplace port sys_clock -pg 1 -lvl 0 -x -40 -y 300 -defaultsOSRD
+preplace port hsync -pg 1 -lvl 12 -x 3700 -y 400 -defaultsOSRD
+preplace port vsync -pg 1 -lvl 12 -x 3700 -y 430 -defaultsOSRD
+preplace portBus VGA_R -pg 1 -lvl 12 -x 3700 -y 460 -defaultsOSRD
+preplace portBus VGA_G -pg 1 -lvl 12 -x 3700 -y 490 -defaultsOSRD
+preplace portBus VGA_B -pg 1 -lvl 12 -x 3700 -y 520 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 70 -y 300 -defaultsOSRD
+preplace inst vga_timing_0 -pg 1 -lvl 3 -x 650 -y 410 -defaultsOSRD
+preplace inst Sync -pg 1 -lvl 11 -x 3520 -y 460 -defaultsOSRD
+preplace inst Transformer -pg 1 -lvl 4 -x 950 -y 490 -defaultsOSRD
+preplace inst frame_composition_0 -pg 1 -lvl 4 -x 950 -y 280 -defaultsOSRD
+preplace inst reg0_gen_0 -pg 1 -lvl 5 -x 1290 -y 230 -defaultsOSRD
+preplace inst reg2_gen_0 -pg 1 -lvl 7 -x 1950 -y 190 -defaultsOSRD
+preplace inst reg1_gen_0 -pg 1 -lvl 6 -x 1620 -y 210 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 9 -x 2670 -y 1130 -defaultsOSRD
+preplace inst switch -pg 1 -lvl 11 -x 3520 -y 640 -defaultsOSRD
+preplace inst btns -pg 1 -lvl 11 -x 3520 -y 780 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 10 -x 3130 -y 700 -defaultsOSRD
+preplace inst rst_ps7_0_100M -pg 1 -lvl 9 -x 2670 -y 710 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 8 -x 2290 -y 890 -defaultsOSRD
+preplace inst data_processing_0 -pg 1 -lvl 11 -x 3520 -y 240 -defaultsOSRD
+preplace inst reg4_gen_0 -pg 1 -lvl 9 -x 2670 -y 160 -defaultsOSRD
+preplace inst reg3_gen_0 -pg 1 -lvl 8 -x 2290 -y 170 -defaultsOSRD
+preplace inst reg5_gen_0 -pg 1 -lvl 10 -x 3130 -y 160 -defaultsOSRD
+preplace netloc clk_wiz_0_clk_out1 1 1 10 N 290 380 290 800 160 1090 90 1460 70 1790 50 2110 10 2460 10 2880 0 3370J
+preplace netloc vga_timing_0_pixel_x 1 3 1 760 280n
+preplace netloc vga_timing_0_pixel_y 1 3 1 770 300n
+preplace netloc vga_timing_0_ven 1 3 1 780 320n
+preplace netloc optimus_0_module_x 1 4 1 1110 180n
+preplace netloc optimus_0_module_y 1 4 1 1120 200n
+preplace netloc optimus_0_region 1 4 1 1130 240n
+preplace netloc frame_composition_0_VGA_R 1 4 1 N 260
+preplace netloc frame_composition_0_VGA_G 1 4 1 N 280
+preplace netloc frame_composition_0_VGA_B 1 4 1 N 300
+preplace netloc vga_timing_0_hsync 1 3 8 790J 380 NJ 380 NJ 380 NJ 380 NJ 380 NJ 380 NJ 380 3310
+preplace netloc vga_timing_0_vsync 1 3 8 NJ 390 NJ 390 NJ 390 NJ 390 NJ 390 NJ 390 NJ 390 3280
+preplace netloc prime_0_out_hsync 1 11 1 3670J 400n
+preplace netloc prime_0_out_vsync 1 11 1 3670J 430n
+preplace netloc Sync_out_VGA_R 1 11 1 NJ 460
+preplace netloc Sync_out_VGA_G 1 11 1 3670J 480n
+preplace netloc Sync_out_VGA_B 1 11 1 3670J 500n
+preplace netloc reg0_gen_0_reserved 1 5 1 N 290
+preplace netloc reg0_gen_0_out_VGA_B 1 5 1 N 270
+preplace netloc reg0_gen_0_out_VGA_G 1 5 1 N 250
+preplace netloc reg0_gen_0_out_VGA_R 1 5 1 N 230
+preplace netloc reg0_gen_0_out_n 1 5 1 N 210
+preplace netloc reg0_gen_0_out_module_y 1 5 1 N 190
+preplace netloc reg0_gen_0_out_module_x 1 5 1 N 170
+preplace netloc reg1_gen_0_out_module_x 1 6 1 N 150
+preplace netloc reg1_gen_0_out_module_y 1 6 1 N 170
+preplace netloc reg1_gen_0_out_n 1 6 1 N 190
+preplace netloc reg1_gen_0_out_VGA_R 1 6 1 N 210
+preplace netloc reg1_gen_0_out_VGA_G 1 6 1 N 230
+preplace netloc reg1_gen_0_out_VGA_B 1 6 1 N 250
+preplace netloc reg1_gen_0_out_reserved 1 6 1 N 270
+preplace netloc reg2_gen_0_out_module_x 1 7 1 2110 120n
+preplace netloc reg2_gen_0_out_module_y 1 7 1 2120 140n
+preplace netloc reg2_gen_0_out_n 1 7 1 2110 160n
+preplace netloc reg2_gen_0_out_VGA_R 1 7 1 2120 180n
+preplace netloc reg2_gen_0_out_VGA_G 1 7 1 2110 200n
+preplace netloc reg2_gen_0_out_VGA_B 1 7 1 2120 220n
+preplace netloc reg2_gen_0_out_reserved 1 7 1 2110 240n
+preplace netloc reg3_gen_0_out_reserved 1 8 1 N 230
+preplace netloc reg3_gen_0_out_VGA_B 1 8 1 N 210
+preplace netloc reg3_gen_0_out_VGA_G 1 8 1 N 190
+preplace netloc reg3_gen_0_out_VGA_R 1 8 1 N 170
+preplace netloc reg3_gen_0_out_n 1 8 1 N 150
+preplace netloc reg3_gen_0_out_module_y 1 8 1 N 130
+preplace netloc reg3_gen_0_out_module_x 1 8 1 N 110
+preplace netloc reg4_gen_0_out_VGA_B 1 9 1 N 200
+preplace netloc reg4_gen_0_out_VGA_G 1 9 1 N 180
+preplace netloc reg4_gen_0_out_VGA_R 1 9 1 N 160
+preplace netloc reg4_gen_0_out_n 1 9 1 N 140
+preplace netloc reg4_gen_0_out_module_y 1 9 1 N 120
+preplace netloc reg4_gen_0_out_module_x 1 9 1 N 100
+preplace netloc reg5_gen_0_out_VGA_B 1 10 1 3290 160n
+preplace netloc reg5_gen_0_out_VGA_G 1 10 1 3320 140n
+preplace netloc reg5_gen_0_out_VGA_R 1 10 1 3350 120n
+preplace netloc reg4_gen_0_out_reserved 1 9 1 N 220
+preplace netloc processing_system7_0_FCLK_CLK0 1 8 3 2460 610 2890 890 3330
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 8 2 2470 830 2870
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 9 2 2920 870 3340
+preplace netloc switch_ip2intc_irpt 1 7 5 2130 820 NJ 820 2900J 860 NJ 860 3680
+preplace netloc btns_ip2intc_irpt 1 7 5 2110 810 NJ 810 2880J 880 NJ 880 3660
+preplace netloc xlconcat_0_dout 1 8 1 2450 890n
+preplace netloc sys_clock_1 1 0 1 NJ 300
+preplace netloc data_processing_0_mask 1 7 5 2130 0 2450 -30 NJ -30 NJ -30 3680
+preplace netloc data_processing_0_data 1 9 3 2910 -40 NJ -40 3670
+preplace netloc data_processing_0_ready 1 9 3 2920 -20 NJ -20 3660
+preplace netloc reg5_gen_0_addrx 1 10 1 3360 180n
+preplace netloc reg5_gen_0_addry 1 10 1 3280 200n
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 1 10 N 310 370 310 810 180 1100 100 1450 60 1780 40 2120 20 2470 0 2870 -10 3380
+preplace netloc ps7_0_axi_periph_M00_AXI 1 10 1 3310 620n
+preplace netloc processing_system7_0_FIXED_IO 1 9 3 NJ 1070 NJ 1070 NJ
+preplace netloc processing_system7_0_DDR 1 9 3 2920J 900 3380J 870 NJ
+preplace netloc ps7_0_axi_periph_M02_AXI 1 10 1 3300 200n
+preplace netloc processing_system7_0_M_AXI_GP0 1 9 1 2910 600n
+preplace netloc ps7_0_axi_periph_M01_AXI 1 10 1 3280 700n
+preplace netloc btns_GPIO 1 11 1 NJ 770
+preplace netloc switch_GPIO 1 11 1 NJ 630
+levelinfo -pg 1 -40 70 350 650 950 1290 1620 1950 2290 2670 3130 3520 3700
+pagesize -pg 1 -db -bbox -sgen -150 -60 3830 1270
 "
 }
 {
-   "da_board_cnt":"1",
-   "da_clkrst_cnt":"3"
+   "da_axi4_cnt":"3",
+   "da_board_cnt":"4",
+   "da_clkrst_cnt":"3",
+   "da_ps7_cnt":"1"
 }
