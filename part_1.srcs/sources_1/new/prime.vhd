@@ -33,7 +33,7 @@ use IEEE.STD_LOGIC_1164.ALL;
 
 entity prime is
     generic (
-        delay : integer := 2
+        delay : integer := 6
     );
     Port ( clk : in STD_LOGIC;
            rst_n : in STD_LOGIC;

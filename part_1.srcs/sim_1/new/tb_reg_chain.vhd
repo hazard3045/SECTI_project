@@ -10,8 +10,7 @@ entity tb_reg_chain is
         --   2 -> reg0 -> ... -> reg2       (latence 3 cycles)
         --   3 -> reg0 -> ... -> reg3       (latence 4 cycles)
         --   4 -> reg0 -> ... -> reg4       (latence 5 cycles)
-        --   5 -> reg0 -> ... -> reg5       (latence 6 cycles avec reg5_gen corrigé à 1 cycle)
-        G_LAST_REG      : integer range 1 to 5 := 5;
+        G_LAST_REG      : integer range 1 to 4 := 4;
 
         -- true  : vérifie toutes les régions de 0 à G_LAST_REG
         -- false : vérifie uniquement la région G_LAST_REG
@@ -131,26 +130,6 @@ architecture Behavioral of tb_reg_chain is
         );
     end component;
 
-    component reg5_gen is
-        Port (
-            clk       : in  STD_LOGIC;
-            rst_n     : in  STD_LOGIC;
-            module_x  : in  STD_LOGIC_VECTOR (4 downto 0);
-            module_y  : in  STD_LOGIC_VECTOR (4 downto 0);
-            n         : in  STD_LOGIC_VECTOR (2 downto 0);
-            VGA_R     : in  STD_LOGIC_VECTOR (3 downto 0);
-            VGA_G     : in  STD_LOGIC_VECTOR (3 downto 0);
-            VGA_B     : in  STD_LOGIC_VECTOR (3 downto 0);
-            reserved  : in  STD_LOGIC;
-            data      : in  STD_LOGIC;
-            ready     : in  STD_LOGIC;
-            out_VGA_R : out STD_LOGIC_VECTOR (3 downto 0);
-            out_VGA_G : out STD_LOGIC_VECTOR (3 downto 0);
-            out_VGA_B : out STD_LOGIC_VECTOR (3 downto 0);
-            addrx     : out STD_LOGIC_VECTOR (4 downto 0);
-            addry     : out STD_LOGIC_VECTOR (4 downto 0)
-        );
-    end component;
 
     constant CLK_PERIOD       : time    := 40 ns; -- 25 MHz
     constant IMG_SIZE         : integer := 200;   -- 25 modules * 8 pixels
@@ -335,27 +314,6 @@ begin
             );
     end generate;
 
-    gen_reg5 : if G_LAST_REG >= 5 generate
-        u_reg5 : reg5_gen
-            port map (
-                clk       => clk,
-                rst_n     => rst_n,
-                module_x  => s_mod_x(4),
-                module_y  => s_mod_y(4),
-                n         => s_n(4),
-                VGA_R     => s_VGA_R(4),
-                VGA_G     => s_VGA_G(4),
-                VGA_B     => s_VGA_B(4),
-                reserved  => s_reserved(4),
-                data      => s_data,
-                ready     => s_ready,
-                out_VGA_R => s_VGA_R(5),
-                out_VGA_G => s_VGA_G(5),
-                out_VGA_B => s_VGA_B(5),
-                addrx     => s_addrx,
-                addry     => s_addry
-            );
-    end generate;
 
     -- Sélection automatique de la sortie finale
     out_module_x <= s_mod_x(G_LAST_REG);

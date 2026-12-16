@@ -1,7 +1,7 @@
 {
    "ActiveEmotionalView":"Default View",
    "Default View_ScaleFactor":"0.404853",
-   "Default View_TopLeft":"-111,-168",
+   "Default View_TopLeft":"869,-168",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
 #  -string -flagsOSRD
@@ -17,7 +17,6 @@ preplace portBus VGA_G -pg 1 -lvl 11 -x 3330 -y 460 -defaultsOSRD
 preplace portBus VGA_B -pg 1 -lvl 11 -x 3330 -y 490 -defaultsOSRD
 preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 110 -y 290 -defaultsOSRD
 preplace inst vga_timing_0 -pg 1 -lvl 2 -x 320 -y 390 -defaultsOSRD
-preplace inst Sync -pg 1 -lvl 10 -x 3150 -y 430 -defaultsOSRD
 preplace inst Transformer -pg 1 -lvl 3 -x 620 -y 470 -defaultsOSRD
 preplace inst reg0_gen_0 -pg 1 -lvl 4 -x 980 -y 230 -defaultsOSRD
 preplace inst reg2_gen_0 -pg 1 -lvl 6 -x 1640 -y 190 -defaultsOSRD
@@ -31,6 +30,7 @@ preplace inst reg3_gen_0 -pg 1 -lvl 7 -x 1980 -y 180 -defaultsOSRD
 preplace inst reg5_gen_0 -pg 1 -lvl 9 -x 2750 -y 170 -defaultsOSRD
 preplace inst reg4_gen_0 -pg 1 -lvl 8 -x 2360 -y 170 -defaultsOSRD
 preplace inst frame_composition_0 -pg 1 -lvl 3 -x 620 -y 260 -defaultsOSRD
+preplace inst Sync -pg 1 -lvl 10 -x 3150 -y 430 -defaultsOSRD
 preplace netloc clk_wiz_0_clk_out1 1 1 9 200 280 450 150 810 90 1140 60 1470 40 1810 30 2160 20 2570 370 NJ
 preplace netloc vga_timing_0_pixel_x 1 2 1 430 260n
 preplace netloc vga_timing_0_pixel_y 1 2 1 460 280n
