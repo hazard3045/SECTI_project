@@ -23,3 +23,5 @@ platform generate
 platform active {part_1_wrapper}
 platform config -updatehw {/users/local/SECTI/part_1_student_2026/part_1_wrapper.xsa}
 platform generate -domains 
+platform config -updatehw {/users/local/SECTI/part_1_student_2026/part_1_wrapper.xsa}
+platform generate -domains 

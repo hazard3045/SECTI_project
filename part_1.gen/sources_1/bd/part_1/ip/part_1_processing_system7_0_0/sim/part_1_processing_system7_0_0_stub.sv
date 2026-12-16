@@ -112,7 +112,7 @@ module part_1_processing_system7_0_0 (
   input bit [1 : 0] M_AXI_GP0_BRESP,
   input bit [1 : 0] M_AXI_GP0_RRESP,
   input bit [31 : 0] M_AXI_GP0_RDATA,
-  input bit [1 : 0] IRQ_F2P,
+  input bit [0 : 0] IRQ_F2P,
   output bit_as_bool FCLK_CLK0,
   output bit_as_bool FCLK_RESET0_N,
   output bit [53 : 0] MIO,
@@ -190,7 +190,7 @@ module part_1_processing_system7_0_0 (TTC0_WAVE0_OUT,TTC0_WAVE1_OUT,TTC0_WAVE2_O
   input bit [1 : 0] M_AXI_GP0_BRESP;
   input bit [1 : 0] M_AXI_GP0_RRESP;
   input bit [31 : 0] M_AXI_GP0_RDATA;
-  input bit [1 : 0] IRQ_F2P;
+  input bit [0 : 0] IRQ_F2P;
   output wire FCLK_CLK0;
   output wire FCLK_RESET0_N;
   inout wire [53 : 0] MIO;
@@ -265,7 +265,7 @@ module part_1_processing_system7_0_0 (TTC0_WAVE0_OUT,TTC0_WAVE1_OUT,TTC0_WAVE2_O
   input bit [1 : 0] M_AXI_GP0_BRESP;
   input bit [1 : 0] M_AXI_GP0_RRESP;
   input bit [31 : 0] M_AXI_GP0_RDATA;
-  input bit [1 : 0] IRQ_F2P;
+  input bit [0 : 0] IRQ_F2P;
   output wire FCLK_CLK0;
   output wire FCLK_RESET0_N;
   inout wire [53 : 0] MIO;

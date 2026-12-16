@@ -1,7 +1,7 @@
 --Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------
 --Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
---Date        : Wed Dec 16 09:30:26 2026
+--Date        : Wed Dec 16 10:12:29 2026
 --Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 --Command     : generate_target part_1_wrapper.bd
 --Design      : part_1_wrapper
@@ -37,8 +37,8 @@ entity part_1_wrapper is
     VGA_B : out STD_LOGIC_VECTOR ( 3 downto 0 );
     VGA_G : out STD_LOGIC_VECTOR ( 3 downto 0 );
     VGA_R : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    btns_5bits_tri_i : in STD_LOGIC_VECTOR ( 4 downto 0 );
     hsync : out STD_LOGIC;
+    reset_rtl : in STD_LOGIC;
     sws_8bits_tri_i : in STD_LOGIC_VECTOR ( 7 downto 0 );
     sys_clock : in STD_LOGIC;
     vsync : out STD_LOGIC
@@ -60,7 +60,6 @@ architecture STRUCTURE of part_1_wrapper is
     FIXED_IO_ps_srstb : inout STD_LOGIC;
     FIXED_IO_ps_clk : inout STD_LOGIC;
     FIXED_IO_ps_porb : inout STD_LOGIC;
-    btns_5bits_tri_i : in STD_LOGIC_VECTOR ( 4 downto 0 );
     sws_8bits_tri_i : in STD_LOGIC_VECTOR ( 7 downto 0 );
     DDR_cas_n : inout STD_LOGIC;
     DDR_cke : inout STD_LOGIC;
@@ -76,7 +75,8 @@ architecture STRUCTURE of part_1_wrapper is
     DDR_dm : inout STD_LOGIC_VECTOR ( 3 downto 0 );
     DDR_dq : inout STD_LOGIC_VECTOR ( 31 downto 0 );
     DDR_dqs_n : inout STD_LOGIC_VECTOR ( 3 downto 0 );
-    DDR_dqs_p : inout STD_LOGIC_VECTOR ( 3 downto 0 )
+    DDR_dqs_p : inout STD_LOGIC_VECTOR ( 3 downto 0 );
+    reset_rtl : in STD_LOGIC
   );
   end component part_1;
 begin
@@ -106,8 +106,8 @@ part_1_i: component part_1
       VGA_B(3 downto 0) => VGA_B(3 downto 0),
       VGA_G(3 downto 0) => VGA_G(3 downto 0),
       VGA_R(3 downto 0) => VGA_R(3 downto 0),
-      btns_5bits_tri_i(4 downto 0) => btns_5bits_tri_i(4 downto 0),
       hsync => hsync,
+      reset_rtl => reset_rtl,
       sws_8bits_tri_i(7 downto 0) => sws_8bits_tri_i(7 downto 0),
       sys_clock => sys_clock,
       vsync => vsync

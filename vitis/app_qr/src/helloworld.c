@@ -60,7 +60,7 @@ int SetupInterruptSystem(XScuGic *IntcInstancePtr, XGpio *GpioInstancePtr);
 #define CHANNEL       1             /* an AXI GPIO has 2 channels; we use channel 1 */
 #define ALL_INPUTS    0xFF          /* TRI register: 1 = input  */
 #define ALL_OUTPUTS   0x00          /* TRI register: 0 = output */
-#define INTC_SWITCH_INTERRUPT_ID	XPAR_FABRIC_GPIO_1_VEC_ID
+#define INTC_SWITCH_INTERRUPT_ID	XPAR_FABRIC_GPIO_0_VEC_ID
 #define INTC_DEVICE_ID	XPAR_PS7_SCUGIC_0_DEVICE_ID
 #define BASE_ADDR_REGS XPAR_DATA_PROCESSING_0_S00_AXI_BASEADDR
 #define SWITCH_INTERRUPT XGPIO_IR_CH1_MASK

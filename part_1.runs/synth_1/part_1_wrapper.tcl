@@ -70,6 +70,7 @@ proc create_report { reportName command } {
   }
 }
 OPTRACE "synth_1" START { ROLLUP_AUTO }
+set_param chipscope.maxJobs 3
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7z020clg484-1
 
@@ -98,9 +99,6 @@ set_property used_in_implementation false [get_files -all /users/local/SECTI/par
 set_property used_in_implementation false [get_files -all /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0_board.xdc]
 set_property used_in_implementation false [get_files -all /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0_ooc.xdc]
 set_property used_in_implementation false [get_files -all /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0.xdc]
-set_property used_in_implementation false [get_files -all /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0_board.xdc]
-set_property used_in_implementation false [get_files -all /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0.xdc]
 set_property used_in_implementation false [get_files -all /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_xbar_0/part_1_xbar_0_ooc.xdc]
 set_property used_in_implementation false [get_files -all /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0_board.xdc]
 set_property used_in_implementation false [get_files -all /users/local/SECTI/part_1_student_2026/part_1.gen/sources_1/bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0.xdc]

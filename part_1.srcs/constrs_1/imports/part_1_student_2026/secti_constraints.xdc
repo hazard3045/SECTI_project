@@ -2,6 +2,12 @@
 ## The system clock (100 MHz, Y9) is constrained by the board file.
 
 ## ----------------------------------------------------------------------------
+## Reset PL : centre push button BTNC (actif haut) - Bank 34
+## ----------------------------------------------------------------------------
+set_property PACKAGE_PIN P16  [get_ports reset_rtl]
+set_property IOSTANDARD LVCMOS18 [get_ports reset_rtl]
+
+## ----------------------------------------------------------------------------
 ## VGA connector J9 - Bank 33 (3.3 V)
 ## ----------------------------------------------------------------------------
 ## Red
@@ -27,17 +33,6 @@ set_property PACKAGE_PIN AA19 [get_ports hsync]
 set_property PACKAGE_PIN Y19  [get_ports vsync]
 
 set_property IOSTANDARD LVCMOS33 [get_ports {VGA_R[*] VGA_G[*] VGA_B[*] hsync vsync}]
-
-## ----------------------------------------------------------------------------
-## User Push Buttons - Bank 34 (VADJ = 1.8 V par défaut sur jumper J18)
-## ----------------------------------------------------------------------------
-set_property PACKAGE_PIN P16  [get_ports {btns_5bits_tri_i[0]}] ;# BTNC (Centre)
-set_property PACKAGE_PIN R16  [get_ports {btns_5bits_tri_i[1]}] ;# BTND (Bas)
-set_property PACKAGE_PIN N15  [get_ports {btns_5bits_tri_i[2]}] ;# BTNL (Gauche)
-set_property PACKAGE_PIN R18  [get_ports {btns_5bits_tri_i[3]}] ;# BTNR (Droite)
-set_property PACKAGE_PIN T18  [get_ports {btns_5bits_tri_i[4]}] ;# BTNU (Haut)
-
-set_property IOSTANDARD LVCMOS18 [get_ports {btns_5bits_tri_i[*]}]
 
 ## ----------------------------------------------------------------------------
 ## User DIP Switches - Bank 35 (VADJ = 1.8 V par défaut sur jumper J18)

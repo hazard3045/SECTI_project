@@ -1,33 +1,10 @@
-09:48:59 **** Incremental Build of configuration Debug for project app_qr ****
+10:36:15 **** Incremental Build of configuration Debug for project app_qr ****
 make all 
 make --no-print-directory pre-build
 a9-linaro-pre-build-step
  
 make --no-print-directory main-build
-Building file: ../src/helloworld.c
-Invoking: ARM v7 gcc compiler
-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I/users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/export/part_1_wrapper/sw/part_1_wrapper/standalone_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
-../src/helloworld.c: In function 'main':
-../src/helloworld.c:96:7: warning: unused variable 'ok' [-Wunused-variable]
-   96 |  bool ok = qrcodegen_encodeText(text, tempBuffer, qrcode, errCorLvl,
-      |       ^~
-../src/helloworld.c: In function 'swtchIsr':
-../src/helloworld.c:155:9: warning: unused variable 'switch_changed' [-Wunused-variable]
-  155 |     int switch_changed = 1;
-      |         ^~~~~~~~~~~~~~
-Finished building: ../src/helloworld.c
- 
-Building target: app_qr.elf
-Invoking: ARM v7 gcc linker
-arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L/users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/export/part_1_wrapper/sw/part_1_wrapper/standalone_ps7_cortexa9_0/bsplib/lib -o "app_qr.elf" ./src/helloworld.o ./src/qrcodegen.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
-Finished building target: app_qr.elf
- 
-Invoking: ARM v7 Print Size
-arm-none-eabi-size app_qr.elf  |tee "app_qr.elf.size"
-   text	   data	    bss	    dec	    hex	filename
-  62948	   3356	  22656	  88960	  15b80	app_qr.elf
-Finished building: app_qr.elf.size
- 
+make[1]: Nothing to be done for 'main-build'.
 
-09:49:00 Build Finished (took 574ms)
+10:36:15 Build Finished (took 145ms)
 

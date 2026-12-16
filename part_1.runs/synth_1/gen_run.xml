@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7z020clg484-1" LaunchTime="1797409839">
+<GenRun Id="synth_1" LaunchPart="xc7z020clg484-1" LaunchTime="1797412384">
   <File Type="VDS-TIMING-PB" Name="part_1_wrapper_timing_summary_synth.pb"/>
   <File Type="VDS-TIMINGSUMMARY" Name="part_1_wrapper_timing_summary_synth.rpt"/>
   <File Type="RDS-DCP" Name="part_1_wrapper.dcp"/>
@@ -127,6 +127,7 @@
     <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
     <Step Id="synth_design"/>
   </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="part_1_frame_composition_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_reg4_gen_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_reg5_gen_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_reg3_gen_0_0"/>
@@ -135,9 +136,7 @@
   <BlockFileSet Type="BlockSrcs" Name="part_1_rst_ps7_0_100M_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_reg1_gen_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_reg0_gen_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="part_1_frame_composition_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_data_processing_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="part_1_axi_gpio_1_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_optimus_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_axi_gpio_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_prime_0_0"/>

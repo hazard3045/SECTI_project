@@ -3119,3 +3119,980 @@ TRACE::2026-12-16.09:39:55::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/par
 /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
 
 TRACE::2026-12-16.09:39:55::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:28::SCWPlatform::Clearing the existing platform
+TRACE::2026-12-16.10:26:28::SCWSystem::Clearing the existing sysconfig
+TRACE::2026-12-16.10:26:28::SCWBDomain::clearing the fsbl build
+TRACE::2026-12-16.10:26:28::SCWMssOS::Removing the swdes entry for  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:28::SCWMssOS::Removing the swdes entry for  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:28::SCWSystem::Clearing the domains completed.
+TRACE::2026-12-16.10:26:28::SCWPlatform::Clearing the opened hw db.
+TRACE::2026-12-16.10:26:28::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:28::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:28::SCWPlatform:: Platform location is /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:29::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:29::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:29::SCWPlatform::Removing the HwDB with name /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:29::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:29::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:29::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:29::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:29::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:29::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:29::SCWPlatform::Do not have an existing db opened. 
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened new HwDB with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWReader::Active system found as  part_1_wrapper
+TRACE::2026-12-16.10:26:31::SCWReader::Handling sysconfig part_1_wrapper
+TRACE::2026-12-16.10:26:31::SCWDomain::checking for install qemu data   : 
+TRACE::2026-12-16.10:26:31::SCWDomain:: Using the QEMU Data from install at  : /usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2/data/emulation/platforms/zynq/sw/a9_standalone/qemu/
+TRACE::2026-12-16.10:26:31::SCWDomain:: Using the QEMU args  from install at  : /usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2/data/emulation/platforms/zynq/sw/a9_standalone/qemu/qemu_args.txt
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:31::SCWReader::Boot application domain added for zynq_fsbl
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:31::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::DEBUG:  swdes dump  
+TRACE::2026-12-16.10:26:31::SCWMssOS::No sw design opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::mss exists loading the mss file  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::Opened the sw design from mss  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::Adding the swdes entry /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss with des name system
+TRACE::2026-12-16.10:26:31::SCWMssOS::updating the scw layer about changes
+TRACE::2026-12-16.10:26:31::SCWMssOS::Opened the sw design.  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:31::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:31::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS:: library already available in sw design:  xilffs:4.4
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:31::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:31::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS:: library already available in sw design:  xilrsa:1.6
+TRACE::2026-12-16.10:26:31::SCWMssOS::Saving the mss changes /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-12-16.10:26:31::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-12-16.10:26:31::SCWMssOS::Commit changes completed.
+TRACE::2026-12-16.10:26:31::SCWReader::Adding prebuilt librarypaths as   
+TRACE::2026-12-16.10:26:31::SCWReader::Adding prebuilt incpaths  as   
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:31::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:31::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWReader::No isolation master present  
+TRACE::2026-12-16.10:26:31::SCWDomain::checking for install qemu data   : 
+TRACE::2026-12-16.10:26:31::SCWDomain:: Using the QEMU Data from install at  : /usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2/data/emulation/platforms/zynq/sw/a9_standalone/qemu/
+TRACE::2026-12-16.10:26:31::SCWDomain:: Using the QEMU args  from install at  : /usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2/data/emulation/platforms/zynq/sw/a9_standalone/qemu/qemu_args.txt
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:31::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:31::SCWMssOS::No sw design opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::mss exists loading the mss file  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::Opened the sw design from mss  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::Adding the swdes entry /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss with des name system_0
+TRACE::2026-12-16.10:26:31::SCWMssOS::updating the scw layer about changes
+TRACE::2026-12-16.10:26:31::SCWMssOS::Opened the sw design.  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::Saving the mss changes /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-12-16.10:26:31::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-12-16.10:26:31::SCWMssOS::Commit changes completed.
+TRACE::2026-12-16.10:26:31::SCWReader::Adding prebuilt librarypaths as   
+TRACE::2026-12-16.10:26:31::SCWReader::Adding prebuilt incpaths  as   
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:31::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:31::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:31::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:31::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss|system_0||
+/users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:31::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:31::SCWReader::No isolation master present  
+TRACE::2026-12-16.10:26:34::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:34::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:34::SCWPlatform:: Platform location is /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa
+TRACE::2026-12-16.10:26:34::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:34::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:35::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:35::SCWMssOS::Doing hw sync for the mss in domain: zynq_fsbl
+TRACE::2026-12-16.10:26:35::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:35::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:35::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:35::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:35::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:35::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:35::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:35::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:35::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:35::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss|system_0||
+/users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:35::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:35::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:35::SCWPlatform::update - Opened existing hwdb part_1_wrapper_8
+TRACE::2026-12-16.10:26:35::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:35::SCWMssOS::Doing hw sync for the mss in domain: standalone_ps7_cortexa9_0
+TRACE::2026-12-16.10:26:35::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:35::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:35::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:35::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:35::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:35::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_7
+TRACE::2026-12-16.10:26:35::SCWPlatform::Opened existing hwdb part_1_wrapper_7
+TRACE::2026-12-16.10:26:35::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:35::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:35::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss|system_0||
+/users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:35::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:35::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/tempdsa/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:35::SCWPlatform::update - Opened existing hwdb part_1_wrapper_8
+TRACE::2026-12-16.10:26:35::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:35::SCWMssOS::Saving the mss changes /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:35::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-12-16.10:26:35::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-12-16.10:26:35::SCWMssOS::Commit changes completed.
+TRACE::2026-12-16.10:26:35::SCWMssOS::Completed hw sync for the mss in domain: zynq_fsbl
+TRACE::2026-12-16.10:26:35::SCWMssOS::Removing the swdes entry for  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:35::SCWMssOS::Saving the mss changes /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:35::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-12-16.10:26:35::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-12-16.10:26:35::SCWMssOS::Commit changes completed.
+TRACE::2026-12-16.10:26:35::SCWMssOS::Completed hw sync for the mss in domain: standalone_ps7_cortexa9_0
+TRACE::2026-12-16.10:26:35::SCWMssOS::Removing the swdes entry for  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:35::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:35::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:35::SCWPlatform::Do not have an existing db opened. 
+TRACE::2026-12-16.10:26:36::SCWPlatform::Opened new HwDB with name part_1_wrapper_9
+TRACE::2026-12-16.10:26:36::SCWMssOS::Saving the mss changes /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:36::SCWMssOS::Adding the swdes entry, mss present, able to open swdb /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss with des name system
+TRACE::2026-12-16.10:26:36::SCWMssOS::Writing the mss file completed /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:36::SCWMssOS::Commit changes completed.
+TRACE::2026-12-16.10:26:36::SCWMssOS::Saving the mss changes /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:36::SCWMssOS::Adding the swdes entry, mss present, able to open swdb /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss with des name system_0
+TRACE::2026-12-16.10:26:36::SCWMssOS::Writing the mss file completed /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:36::SCWMssOS::Commit changes completed.
+TRACE::2026-12-16.10:26:36::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:36::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:36::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:36::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:36::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:36::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:36::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_9
+TRACE::2026-12-16.10:26:36::SCWPlatform::Opened existing hwdb part_1_wrapper_9
+TRACE::2026-12-16.10:26:36::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:36::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:36::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss|system_0||
+/users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:36::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:36::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:36::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:36::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:36::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:36::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:36::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:36::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_9
+TRACE::2026-12-16.10:26:36::SCWPlatform::Opened existing hwdb part_1_wrapper_9
+TRACE::2026-12-16.10:26:36::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:36::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:36::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss|system_0||
+/users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:36::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:36::SCWWriter::formatted JSON is {
+	"platformName":	"part_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"part_1_wrapper",
+	"platHandOff":	"/users/local/SECTI/part_1_student_2026/part_1_wrapper.xsa",
+	"platIntHandOff":	"<platformDir>/hw/part_1_wrapper.xsa",
+	"deviceType":	"zynq",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"fsblExtraCompilerFlags":	"-MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard ",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"part_1_wrapper",
+	"systems":	[{
+			"systemName":	"part_1_wrapper",
+			"systemDesc":	"part_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"part_1_wrapper",
+			"sysActiveDom":	"standalone_ps7_cortexa9_0",
+			"sysDefaultDom":	"standalone_ps7_cortexa9_0",
+			"domains":	[{
+					"domainName":	"zynq_fsbl",
+					"domainDispName":	"zynq_fsbl",
+					"domainDesc":	"FSBL Application BSP - Auto Generated.",
+					"processors":	"ps7_cortexa9_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.3",
+					"mssFile":	"",
+					"md5Digest":	"3a5be77f7fcbbf20b9efb01442bf10bc",
+					"compatibleApp":	"zynq_fsbl",
+					"domType":	"bootDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	["xilffs:4.4", "xilrsa:1.6"],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}, {
+					"domainName":	"standalone_ps7_cortexa9_0",
+					"domainDispName":	"standalone_ps7_cortexa9_0",
+					"domainDesc":	"standalone_ps7_cortexa9_0",
+					"processors":	"ps7_cortexa9_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"qemuArgs":	"/usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2/data/emulation/platforms/zynq/sw/a9_standalone/qemu/qemu_args.txt",
+					"qemuData":	"/usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2/data/emulation/platforms/zynq/sw/a9_standalone/qemu/",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.3",
+					"mssFile":	"",
+					"md5Digest":	"f165fff27c966105c4fee6155891b76b",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+LOG::2026-12-16.10:26:44::SCWPlatform::Started generating the artifacts platform part_1_wrapper
+TRACE::2026-12-16.10:26:44::SCWPlatform::Sanity checking of platform is completed
+LOG::2026-12-16.10:26:44::SCWPlatform::Started generating the artifacts for system configuration part_1_wrapper
+LOG::2026-12-16.10:26:44::SCWSystem::Checking the domain zynq_fsbl
+LOG::2026-12-16.10:26:44::SCWSystem::Doing application build for :  zynq_fsbl
+TRACE::2026-12-16.10:26:44::SCWBDomain::Not a forced makefile updation, No changes are present. 
+TRACE::2026-12-16.10:26:44::SCWDomain::Skipping the build for domain :  zynq_fsbl
+LOG::2026-12-16.10:26:44::SCWSystem::Checking the domain standalone_ps7_cortexa9_0
+LOG::2026-12-16.10:26:44::SCWSystem::Not a boot domain 
+LOG::2026-12-16.10:26:44::SCWSystem::Started Processing the domain standalone_ps7_cortexa9_0
+TRACE::2026-12-16.10:26:44::SCWDomain::Generating domain artifcats
+TRACE::2026-12-16.10:26:44::SCWMssOS::Generating standalone artifcats
+TRACE::2026-12-16.10:26:44::SCWMssOS::Copying the qemu file from  /usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2/data/emulation/platforms/zynq/sw/a9_standalone/qemu/qemu_args.txt To /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/export/part_1_wrapper/sw/part_1_wrapper/qemu/
+TRACE::2026-12-16.10:26:44::SCWMssOS::Copying the qemu file from  /usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2/data/emulation/platforms/zynq/sw/a9_standalone/qemu/qemu_args.txt To /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/export/part_1_wrapper/sw/part_1_wrapper/standalone_ps7_cortexa9_0/qemu/
+TRACE::2026-12-16.10:26:44::SCWMssOS:: Copying the user libraries. 
+TRACE::2026-12-16.10:26:44::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:44::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:44::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:44::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:44::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:44::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:44::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_9
+TRACE::2026-12-16.10:26:44::SCWPlatform::Opened existing hwdb part_1_wrapper_9
+TRACE::2026-12-16.10:26:44::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:44::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:44::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss|system_0||
+/users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:44::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:44::SCWMssOS::Completed writing the mss file at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp
+TRACE::2026-12-16.10:26:44::SCWMssOS::Mss edits present, copying mssfile into export location /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:44::SCWMssOS::bsp generated is stale removing and regenerating. 
+TRACE::2026-12-16.10:26:48::SCWMssOS::doing bsp build ... 
+TRACE::2026-12-16.10:26:48::SCWMssOS::System Command Ran  cd  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp ; bash -c "make  " 
+TRACE::2026-12-16.10:26:48::SCWMssOS::make --no-print-directory seq_libs
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-
+TRACE::2026-12-16.10:26:48::SCWMssOS::none-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-a
+TRACE::2026-12-16.10:26:48::SCWMssOS::bi=hard -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_10/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_10/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-no
+TRACE::2026-12-16.10:26:48::SCWMssOS::ne-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi
+TRACE::2026-12-16.10:26:48::SCWMssOS::=hard -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/data_processing_v1_0/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/data_processing_v1_0/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-
+TRACE::2026-12-16.10:26:48::SCWMssOS::none-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-a
+TRACE::2026-12-16.10:26:48::SCWMssOS::bi=hard -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_2/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/ddrps_v1_2/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+TRACE::2026-12-16.10:26:48::SCWMssOS::as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+TRACE::2026-12-16.10:26:48::SCWMssOS::ostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_7/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/devcfg_v3_7/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:48::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:48::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_7/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/dmaps_v2_7/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+TRACE::2026-12-16.10:26:48::SCWMssOS::as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+TRACE::2026-12-16.10:26:48::SCWMssOS::ostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_12/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/emacps_v3_12/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eab
+TRACE::2026-12-16.10:26:48::SCWMssOS::i-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard 
+TRACE::2026-12-16.10:26:48::SCWMssOS::-nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/gpiops_v3_8/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/gpiops_v3_8/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:48::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:48::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_7/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/gpio_v4_7/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+TRACE::2026-12-16.10:26:48::SCWMssOS::s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+TRACE::2026-12-16.10:26:48::SCWMssOS::startfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/qspips_v3_8/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/qspips_v3_8/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:48::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:48::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_3/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/scugic_v4_3/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:48::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:48::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_3/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/scutimer_v2_3/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+TRACE::2026-12-16.10:26:48::SCWMssOS::bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+TRACE::2026-12-16.10:26:48::SCWMssOS:: -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_3/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/scuwdt_v2_3/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:48::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:48::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_10/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/sdps_v3_10/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+TRACE::2026-12-16.10:26:48::SCWMssOS::as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+TRACE::2026-12-16.10:26:48::SCWMssOS::ostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_3/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/standalone_v7_3/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-
+TRACE::2026-12-16.10:26:48::SCWMssOS::eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=ha
+TRACE::2026-12-16.10:26:48::SCWMssOS::rd -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/ttcps_v3_12/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/ttcps_v3_12/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:48::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:48::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_10/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/uartps_v3_10/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eab
+TRACE::2026-12-16.10:26:48::SCWMssOS::i-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard 
+TRACE::2026-12-16.10:26:48::SCWMssOS::-nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_6/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/usbps_v2_6/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+TRACE::2026-12-16.10:26:48::SCWMssOS::as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+TRACE::2026-12-16.10:26:48::SCWMssOS::ostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_5/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/xadcps_v2_5/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:48::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:48::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/data_processing_v1_0/src
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::make -C ps7_cortexa9_0/libsrc/data_processing_v1_0/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-non
+TRACE::2026-12-16.10:26:48::SCWMssOS::e-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=
+TRACE::2026-12-16.10:26:48::SCWMssOS::hard -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:48::SCWMssOS::Compiling data_processing...
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Finished building libraries sequentially.
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -j --no-print-directory par_libs
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-
+TRACE::2026-12-16.10:26:49::SCWMssOS::none-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-a
+TRACE::2026-12-16.10:26:49::SCWMssOS::bi=hard -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_10/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_10/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-no
+TRACE::2026-12-16.10:26:49::SCWMssOS::ne-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi
+TRACE::2026-12-16.10:26:49::SCWMssOS::=hard -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/data_processing_v1_0/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/data_processing_v1_0/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-
+TRACE::2026-12-16.10:26:49::SCWMssOS::none-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-a
+TRACE::2026-12-16.10:26:49::SCWMssOS::bi=hard -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_2/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/ddrps_v1_2/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+TRACE::2026-12-16.10:26:49::SCWMssOS::as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+TRACE::2026-12-16.10:26:49::SCWMssOS::ostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_7/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/devcfg_v3_7/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:49::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:49::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_7/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/dmaps_v2_7/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+TRACE::2026-12-16.10:26:49::SCWMssOS::as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+TRACE::2026-12-16.10:26:49::SCWMssOS::ostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_12/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/gpiops_v3_8/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/emacps_v3_12/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eab
+TRACE::2026-12-16.10:26:49::SCWMssOS::i-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard 
+TRACE::2026-12-16.10:26:49::SCWMssOS::-nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/gpiops_v3_8/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:49::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:49::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_7/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/gpio_v4_7/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+TRACE::2026-12-16.10:26:49::SCWMssOS::s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+TRACE::2026-12-16.10:26:49::SCWMssOS::startfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/qspips_v3_8/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/qspips_v3_8/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:49::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:49::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_3/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_3/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/scugic_v4_3/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:49::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:49::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/scutimer_v2_3/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+TRACE::2026-12-16.10:26:49::SCWMssOS::bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+TRACE::2026-12-16.10:26:49::SCWMssOS:: -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_3/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_10/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/scuwdt_v2_3/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:49::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:49::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/sdps_v3_10/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+TRACE::2026-12-16.10:26:49::SCWMssOS::as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+TRACE::2026-12-16.10:26:49::SCWMssOS::ostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_3/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/standalone_v7_3/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-
+TRACE::2026-12-16.10:26:49::SCWMssOS::eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=ha
+TRACE::2026-12-16.10:26:49::SCWMssOS::rd -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/ttcps_v3_12/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_10/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/ttcps_v3_12/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:49::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:49::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/uartps_v3_10/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eab
+TRACE::2026-12-16.10:26:49::SCWMssOS::i-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard 
+TRACE::2026-12-16.10:26:49::SCWMssOS::-nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_6/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/usbps_v2_6/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+TRACE::2026-12-16.10:26:49::SCWMssOS::as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+TRACE::2026-12-16.10:26:49::SCWMssOS::ostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_5/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/xadcps_v2_5/src -s include  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+TRACE::2026-12-16.10:26:49::SCWMssOS::-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+TRACE::2026-12-16.10:26:49::SCWMssOS::nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_10/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-non
+TRACE::2026-12-16.10:26:49::SCWMssOS::e-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=
+TRACE::2026-12-16.10:26:49::SCWMssOS::hard -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/ddrps_v1_2/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_10/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-
+TRACE::2026-12-16.10:26:49::SCWMssOS::eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=ha
+TRACE::2026-12-16.10:26:49::SCWMssOS::rd -nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/devcfg_v3_7/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/ddrps_v1_2/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+TRACE::2026-12-16.10:26:49::SCWMssOS:: "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+TRACE::2026-12-16.10:26:49::SCWMssOS::artfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/dmaps_v2_7/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/devcfg_v3_7/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+TRACE::2026-12-16.10:26:49::SCWMssOS::" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+TRACE::2026-12-16.10:26:49::SCWMssOS::tartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/dmaps_v2_7/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+TRACE::2026-12-16.10:26:49::SCWMssOS:: "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+TRACE::2026-12-16.10:26:49::SCWMssOS::artfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/emacps_v3_12/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/gpiops_v3_8/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/gpio_v4_7/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/qspips_v3_8/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/emacps_v3_12/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+TRACE::2026-12-16.10:26:49::SCWMssOS::s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+TRACE::2026-12-16.10:26:49::SCWMssOS::startfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/gpiops_v3_8/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+TRACE::2026-12-16.10:26:49::SCWMssOS::" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+TRACE::2026-12-16.10:26:49::SCWMssOS::tartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/gpio_v4_7/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+TRACE::2026-12-16.10:26:49::SCWMssOS::"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+TRACE::2026-12-16.10:26:49::SCWMssOS::rtfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/qspips_v3_8/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+TRACE::2026-12-16.10:26:49::SCWMssOS::" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+TRACE::2026-12-16.10:26:49::SCWMssOS::tartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/scugic_v4_3/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/scutimer_v2_3/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/scugic_v4_3/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+TRACE::2026-12-16.10:26:49::SCWMssOS::" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+TRACE::2026-12-16.10:26:49::SCWMssOS::tartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/scuwdt_v2_3/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/scutimer_v2_3/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+TRACE::2026-12-16.10:26:49::SCWMssOS::as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+TRACE::2026-12-16.10:26:49::SCWMssOS::ostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/sdps_v3_10/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/standalone_v7_3/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/scuwdt_v2_3/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+TRACE::2026-12-16.10:26:49::SCWMssOS::" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+TRACE::2026-12-16.10:26:49::SCWMssOS::tartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/sdps_v3_10/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+TRACE::2026-12-16.10:26:49::SCWMssOS:: "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+TRACE::2026-12-16.10:26:49::SCWMssOS::artfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/standalone_v7_3/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eab
+TRACE::2026-12-16.10:26:49::SCWMssOS::i-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard 
+TRACE::2026-12-16.10:26:49::SCWMssOS::-nostartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/ttcps_v3_12/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/uartps_v3_10/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/usbps_v2_6/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/ttcps_v3_12/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+TRACE::2026-12-16.10:26:49::SCWMssOS::" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+TRACE::2026-12-16.10:26:49::SCWMssOS::tartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/uartps_v3_10/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+TRACE::2026-12-16.10:26:49::SCWMssOS::s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+TRACE::2026-12-16.10:26:49::SCWMssOS::startfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/usbps_v2_6/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+TRACE::2026-12-16.10:26:49::SCWMssOS:: "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+TRACE::2026-12-16.10:26:49::SCWMssOS::artfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::Running Make libs in ps7_cortexa9_0/libsrc/xadcps_v2_5/src
+
+TRACE::2026-12-16.10:26:49::SCWMssOS::make -C ps7_cortexa9_0/libsrc/xadcps_v2_5/src -s libs  "SHELL=/bin/sh" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+TRACE::2026-12-16.10:26:49::SCWMssOS::" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+TRACE::2026-12-16.10:26:49::SCWMssOS::tartfiles -g -Wall -Wextra"
+
+TRACE::2026-12-16.10:26:55::SCWMssOS::Finished building libraries parallelly.
+
+TRACE::2026-12-16.10:26:55::SCWMssOS::make --no-print-directory archive
+
+TRACE::2026-12-16.10:26:55::SCWMssOS::arm-none-eabi-ar -r  ps7_cortexa9_0/lib/libxil.a ps7_cortexa9_0/lib/abort.o ps7_cortexa9_0/lib/asm_vectors.o ps7_cortexa9_0/lib
+TRACE::2026-12-16.10:26:55::SCWMssOS::/boot.o ps7_cortexa9_0/lib/close.o ps7_cortexa9_0/lib/cpputest_time.o ps7_cortexa9_0/lib/cpu_init.o ps7_cortexa9_0/lib/errno.o 
+TRACE::2026-12-16.10:26:55::SCWMssOS::ps7_cortexa9_0/lib/_exit.o ps7_cortexa9_0/lib/fcntl.o ps7_cortexa9_0/lib/fstat.o ps7_cortexa9_0/lib/getpid.o ps7_cortexa9_0/lib
+TRACE::2026-12-16.10:26:55::SCWMssOS::/inbyte.o ps7_cortexa9_0/lib/isatty.o ps7_cortexa9_0/lib/kill.o ps7_cortexa9_0/lib/lseek.o ps7_cortexa9_0/lib/_open.o ps7_corte
+TRACE::2026-12-16.10:26:55::SCWMssOS::xa9_0/lib/open.o ps7_cortexa9_0/lib/outbyte.o ps7_cortexa9_0/lib/print.o ps7_cortexa9_0/lib/putnum.o ps7_cortexa9_0/lib/read.o 
+TRACE::2026-12-16.10:26:55::SCWMssOS::ps7_cortexa9_0/lib/_sbrk.o ps7_cortexa9_0/lib/sbrk.o ps7_cortexa9_0/lib/sleep.o ps7_cortexa9_0/lib/translation_table.o ps7_cort
+TRACE::2026-12-16.10:26:55::SCWMssOS::exa9_0/lib/unlink.o ps7_cortexa9_0/lib/usleep.o ps7_cortexa9_0/lib/vectors.o ps7_cortexa9_0/lib/write.o ps7_cortexa9_0/lib/xadc
+TRACE::2026-12-16.10:26:55::SCWMssOS::ps_g.o ps7_cortexa9_0/lib/xadcps_intr.o ps7_cortexa9_0/lib/xadcps.o ps7_cortexa9_0/lib/xadcps_selftest.o ps7_cortexa9_0/lib/xad
+TRACE::2026-12-16.10:26:55::SCWMssOS::cps_sinit.o ps7_cortexa9_0/lib/xcoresightpsdcc.o ps7_cortexa9_0/lib/xdevcfg_g.o ps7_cortexa9_0/lib/xdevcfg_hw.o ps7_cortexa9_0/
+TRACE::2026-12-16.10:26:55::SCWMssOS::lib/xdevcfg_intr.o ps7_cortexa9_0/lib/xdevcfg.o ps7_cortexa9_0/lib/xdevcfg_selftest.o ps7_cortexa9_0/lib/xdevcfg_sinit.o ps7_co
+TRACE::2026-12-16.10:26:55::SCWMssOS::rtexa9_0/lib/xdmaps_g.o ps7_cortexa9_0/lib/xdmaps_hw.o ps7_cortexa9_0/lib/xdmaps.o ps7_cortexa9_0/lib/xdmaps_selftest.o ps7_cor
+TRACE::2026-12-16.10:26:55::SCWMssOS::texa9_0/lib/xdmaps_sinit.o ps7_cortexa9_0/lib/xemacps_bdring.o ps7_cortexa9_0/lib/xemacps_control.o ps7_cortexa9_0/lib/xemacps_
+TRACE::2026-12-16.10:26:55::SCWMssOS::g.o ps7_cortexa9_0/lib/xemacps_hw.o ps7_cortexa9_0/lib/xemacps_intr.o ps7_cortexa9_0/lib/xemacps.o ps7_cortexa9_0/lib/xemacps_s
+TRACE::2026-12-16.10:26:55::SCWMssOS::init.o ps7_cortexa9_0/lib/xgpio_extra.o ps7_cortexa9_0/lib/xgpio_g.o ps7_cortexa9_0/lib/xgpio_intr.o ps7_cortexa9_0/lib/xgpio.o
+TRACE::2026-12-16.10:26:55::SCWMssOS:: ps7_cortexa9_0/lib/xgpiops_g.o ps7_cortexa9_0/lib/xgpiops_hw.o ps7_cortexa9_0/lib/xgpiops_intr.o ps7_cortexa9_0/lib/xgpiops.o 
+TRACE::2026-12-16.10:26:55::SCWMssOS::ps7_cortexa9_0/lib/xgpiops_selftest.o ps7_cortexa9_0/lib/xgpiops_sinit.o ps7_cortexa9_0/lib/xgpio_selftest.o ps7_cortexa9_0/lib
+TRACE::2026-12-16.10:26:55::SCWMssOS::/xgpio_sinit.o ps7_cortexa9_0/lib/xil_assert.o ps7_cortexa9_0/lib/xil_cache.o ps7_cortexa9_0/lib/xil_clocking.o ps7_cortexa9_0/
+TRACE::2026-12-16.10:26:55::SCWMssOS::lib/xil-crt0.o ps7_cortexa9_0/lib/xil_exception.o ps7_cortexa9_0/lib/xil_mem.o ps7_cortexa9_0/lib/xil_misc_psreset_api.o ps7_co
+TRACE::2026-12-16.10:26:55::SCWMssOS::rtexa9_0/lib/xil_mmu.o ps7_cortexa9_0/lib/xil_printf.o ps7_cortexa9_0/lib/xil_sleepcommon.o ps7_cortexa9_0/lib/xil_sleeptimer.o
+TRACE::2026-12-16.10:26:55::SCWMssOS:: ps7_cortexa9_0/lib/xil_testcache.o ps7_cortexa9_0/lib/xil_testio.o ps7_cortexa9_0/lib/xil_testmem.o ps7_cortexa9_0/lib/xil_uti
+TRACE::2026-12-16.10:26:55::SCWMssOS::l.o ps7_cortexa9_0/lib/xl2cc_counter.o ps7_cortexa9_0/lib/xplatform_info.o ps7_cortexa9_0/lib/xpm_counter.o ps7_cortexa9_0/lib/
+TRACE::2026-12-16.10:26:55::SCWMssOS::xqspips_g.o ps7_cortexa9_0/lib/xqspips_hw.o ps7_cortexa9_0/lib/xqspips.o ps7_cortexa9_0/lib/xqspips_options.o ps7_cortexa9_0/li
+TRACE::2026-12-16.10:26:55::SCWMssOS::b/xqspips_selftest.o ps7_cortexa9_0/lib/xqspips_sinit.o ps7_cortexa9_0/lib/xscugic_g.o ps7_cortexa9_0/lib/xscugic_hw.o ps7_cort
+TRACE::2026-12-16.10:26:55::SCWMssOS::exa9_0/lib/xscugic_intr.o ps7_cortexa9_0/lib/xscugic.o ps7_cortexa9_0/lib/xscugic_selftest.o ps7_cortexa9_0/lib/xscugic_sinit.o
+TRACE::2026-12-16.10:26:55::SCWMssOS:: ps7_cortexa9_0/lib/xscutimer_g.o ps7_cortexa9_0/lib/xscutimer.o ps7_cortexa9_0/lib/xscutimer_selftest.o ps7_cortexa9_0/lib/xsc
+TRACE::2026-12-16.10:26:55::SCWMssOS::utimer_sinit.o ps7_cortexa9_0/lib/xscuwdt_g.o ps7_cortexa9_0/lib/xscuwdt.o ps7_cortexa9_0/lib/xscuwdt_selftest.o ps7_cortexa9_0
+TRACE::2026-12-16.10:26:55::SCWMssOS::/lib/xscuwdt_sinit.o ps7_cortexa9_0/lib/xsdps_card.o ps7_cortexa9_0/lib/xsdps_g.o ps7_cortexa9_0/lib/xsdps_host.o ps7_cortexa9_
+TRACE::2026-12-16.10:26:55::SCWMssOS::0/lib/xsdps.o ps7_cortexa9_0/lib/xsdps_options.o ps7_cortexa9_0/lib/xsdps_sinit.o ps7_cortexa9_0/lib/xtime_l.o ps7_cortexa9_0/l
+TRACE::2026-12-16.10:26:55::SCWMssOS::ib/xttcps_g.o ps7_cortexa9_0/lib/xttcps.o ps7_cortexa9_0/lib/xttcps_options.o ps7_cortexa9_0/lib/xttcps_selftest.o ps7_cortexa9
+TRACE::2026-12-16.10:26:55::SCWMssOS::_0/lib/xttcps_sinit.o ps7_cortexa9_0/lib/xuartps_g.o ps7_cortexa9_0/lib/xuartps_hw.o ps7_cortexa9_0/lib/xuartps_intr.o ps7_cort
+TRACE::2026-12-16.10:26:55::SCWMssOS::exa9_0/lib/xuartps.o ps7_cortexa9_0/lib/xuartps_options.o ps7_cortexa9_0/lib/xuartps_selftest.o ps7_cortexa9_0/lib/xuartps_sini
+TRACE::2026-12-16.10:26:55::SCWMssOS::t.o ps7_cortexa9_0/lib/xusbps_endpoint.o ps7_cortexa9_0/lib/xusbps_g.o ps7_cortexa9_0/lib/xusbps_hw.o ps7_cortexa9_0/lib/xusbps
+TRACE::2026-12-16.10:26:55::SCWMssOS::_intr.o ps7_cortexa9_0/lib/xusbps.o ps7_cortexa9_0/lib/xusbps_sinit.o
+
+TRACE::2026-12-16.10:26:55::SCWMssOS::Finished building libraries
+
+TRACE::2026-12-16.10:26:55::SCWMssOS:: Checking if to create the Supporting Applications
+TRACE::2026-12-16.10:26:55::SCWMssOS:: No Linux domain exists, trying to generate FSBL 
+LOG::2026-12-16.10:26:55::SCWSystem::Completed Processing the domain standalone_ps7_cortexa9_0
+LOG::2026-12-16.10:26:55::SCWSystem::Completed Processing the sysconfig part_1_wrapper
+LOG::2026-12-16.10:26:55::SCWPlatform::Completed generating the artifacts for system configuration part_1_wrapper
+TRACE::2026-12-16.10:26:55::SCWPlatform::Started preparing the platform 
+TRACE::2026-12-16.10:26:55::SCWSystem::Writing the bif file for system config part_1_wrapper
+TRACE::2026-12-16.10:26:55::SCWSystem::dir created 
+TRACE::2026-12-16.10:26:55::SCWSystem::Writing the bif 
+TRACE::2026-12-16.10:26:55::SCWPlatform::Started writing the spfm file 
+TRACE::2026-12-16.10:26:55::SCWPlatform::Started writing the xpfm file 
+TRACE::2026-12-16.10:26:55::SCWPlatform::Completed generating the platform
+TRACE::2026-12-16.10:26:55::SCWMssOS::Saving the mss changes /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:55::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-12-16.10:26:55::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-12-16.10:26:55::SCWMssOS::Commit changes completed.
+TRACE::2026-12-16.10:26:55::SCWMssOS::Saving the mss changes /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:55::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-12-16.10:26:55::SCWMssOS::Running validate of swdbs.
+KEYINFO::2026-12-16.10:26:55::SCWMssOS::Could not open the swdb for system_0
+KEYINFO::2026-12-16.10:26:55::SCWMssOS::Could not open the sw design at  system_0
+ERROR: [Hsi 55-1558] Software Design system_0 is not found
+
+TRACE::2026-12-16.10:26:55::SCWMssOS::Cleared the swdb table entry
+TRACE::2026-12-16.10:26:55::SCWMssOS::Adding the swdes entry, mss present, able to open swdb /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss with des name system_0
+TRACE::2026-12-16.10:26:55::SCWMssOS::Writing the mss file completed /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:55::SCWMssOS::Commit changes completed.
+TRACE::2026-12-16.10:26:55::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:55::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:55::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_9
+TRACE::2026-12-16.10:26:55::SCWPlatform::Opened existing hwdb part_1_wrapper_9
+TRACE::2026-12-16.10:26:55::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:55::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:55::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss|system_0||
+/users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:55::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2026-12-16.10:26:55::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:55::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:55::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_9
+TRACE::2026-12-16.10:26:55::SCWPlatform::Opened existing hwdb part_1_wrapper_9
+TRACE::2026-12-16.10:26:55::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:55::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:55::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss|system_0||
+/users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:55::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:55::SCWWriter::formatted JSON is {
+	"platformName":	"part_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"part_1_wrapper",
+	"platHandOff":	"/users/local/SECTI/part_1_student_2026/part_1_wrapper.xsa",
+	"platIntHandOff":	"<platformDir>/hw/part_1_wrapper.xsa",
+	"deviceType":	"zynq",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"fsblExtraCompilerFlags":	"-MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard ",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"part_1_wrapper",
+	"systems":	[{
+			"systemName":	"part_1_wrapper",
+			"systemDesc":	"part_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"part_1_wrapper",
+			"sysActiveDom":	"standalone_ps7_cortexa9_0",
+			"sysDefaultDom":	"standalone_ps7_cortexa9_0",
+			"domains":	[{
+					"domainName":	"zynq_fsbl",
+					"domainDispName":	"zynq_fsbl",
+					"domainDesc":	"FSBL Application BSP - Auto Generated.",
+					"processors":	"ps7_cortexa9_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.3",
+					"mssFile":	"",
+					"md5Digest":	"3a5be77f7fcbbf20b9efb01442bf10bc",
+					"compatibleApp":	"zynq_fsbl",
+					"domType":	"bootDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	["xilffs:4.4", "xilrsa:1.6"],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}, {
+					"domainName":	"standalone_ps7_cortexa9_0",
+					"domainDispName":	"standalone_ps7_cortexa9_0",
+					"domainDesc":	"standalone_ps7_cortexa9_0",
+					"processors":	"ps7_cortexa9_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"qemuArgs":	"/usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2/data/emulation/platforms/zynq/sw/a9_standalone/qemu/qemu_args.txt",
+					"qemuData":	"/usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2/data/emulation/platforms/zynq/sw/a9_standalone/qemu/",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.3",
+					"mssFile":	"",
+					"md5Digest":	"bf234a24208d973093cca5b5eb8f610d",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+KEYINFO::2026-12-16.10:26:55::SCWPlatform::updated the xpfm file.
+TRACE::2026-12-16.10:26:55::SCWPlatform::Trying to open the hw design at /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform::DSA given /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform::DSA absoulate path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform::DSA directory /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw
+TRACE::2026-12-16.10:26:55::SCWPlatform:: Platform Path /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/hw/part_1_wrapper.xsa
+TRACE::2026-12-16.10:26:55::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2026-12-16.10:26:55::SCWPlatform::Trying to set the existing hwdb with name part_1_wrapper_9
+TRACE::2026-12-16.10:26:55::SCWPlatform::Opened existing hwdb part_1_wrapper_9
+TRACE::2026-12-16.10:26:55::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-16.10:26:55::SCWMssOS::Checking the sw design at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss
+TRACE::2026-12-16.10:26:55::SCWMssOS::DEBUG:  swdes dump  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss|system_0||
+/users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2026-12-16.10:26:55::SCWMssOS::Sw design exists and opened at  /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/system.mss

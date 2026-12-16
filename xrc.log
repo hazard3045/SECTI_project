@@ -1,8 +1,8 @@
-Wed Dec 16 09:00:26 2026: Server was asked to start on port: '32839'
-Wed Dec 16 09:00:26 2026: Server is using token UUID: 'e2a8d98a-0959-4760-a418-ca4d2d4b651a'
-Wed Dec 16 09:00:26 2026: Attempting to start server on port '32839'
-Wed Dec 16 09:00:26 2026: XRC main fifo: created main fifo '/tmp/xrcmaine2a8d98a-0959-4760-a418-ca4d2d4b651a', fd read = 11
-Wed Dec 16 09:00:26 2026: Running Rule Check Server
-Wed Dec 16 09:00:26 2026: Version 1.6.1
-Wed Dec 16 09:00:26 2026: Rule Check Server: Accepted socket connection from client
-Wed Dec 16 09:00:26 2026: EXCHANGE_TOKEN received, server token: e2a8d98a-0959-4760-a418-ca4d2d4b651a, passed token: e2a8d98a-0959-4760-a418-ca4d2d4b651a
+Wed Dec 16 10:31:09 2026: Server was asked to start on port: '39539'
+Wed Dec 16 10:31:09 2026: Server is using token UUID: '4893d73d-85bc-48db-b2cb-ee7f2ed358d8'
+Wed Dec 16 10:31:09 2026: Attempting to start server on port '39539'
+Wed Dec 16 10:31:09 2026: XRC main fifo: created main fifo '/tmp/xrcmain4893d73d-85bc-48db-b2cb-ee7f2ed358d8', fd read = 11
+Wed Dec 16 10:31:09 2026: Running Rule Check Server
+Wed Dec 16 10:31:09 2026: Version 1.6.1
+Wed Dec 16 10:31:09 2026: Rule Check Server: Accepted socket connection from client
+Wed Dec 16 10:31:09 2026: EXCHANGE_TOKEN received, server token: 4893d73d-85bc-48db-b2cb-ee7f2ed358d8, passed token: 4893d73d-85bc-48db-b2cb-ee7f2ed358d8

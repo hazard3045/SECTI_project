@@ -43,3 +43,39 @@ update_module_reference part_1_frame_composition_0_0
 launch_simulation
 source tb_full_chain.tcl
 run all
+close_sim
+startgroup
+delete_bd_objs [get_bd_intf_nets ps7_0_axi_periph_M01_AXI] [get_bd_intf_nets btns_GPIO] [get_bd_nets btns_ip2intc_irpt] [get_bd_cells btns]
+delete_bd_objs [get_bd_intf_ports btns_5bits]
+endgroup
+delete_bd_objs [get_bd_intf_nets ps7_0_axi_periph_M02_AXI]
+connect_bd_intf_net -boundary_type upper [get_bd_intf_pins ps7_0_axi_periph/M01_AXI] [get_bd_intf_pins data_processing_0/S00_AXI]
+startgroup
+set_property -dict [list CONFIG.NUM_MI {2}] [get_bd_cells ps7_0_axi_periph]
+endgroup
+delete_bd_objs [get_bd_nets xlconcat_0_dout] [get_bd_nets switch_ip2intc_irpt] [get_bd_cells xlconcat_0]
+connect_bd_net [get_bd_pins processing_system7_0/IRQ_F2P] [get_bd_pins switch/ip2intc_irpt]
+create_bd_port -dir I -type rst reset_rtl
+set_property CONFIG.POLARITY ACTIVE_HIGH [get_bd_ports reset_rtl]
+set_property location {-86 629} [get_bd_ports reset_rtl]
+startgroup
+set_property -dict [list CONFIG.USE_RESET {true}] [get_bd_cells clk_wiz_0]
+endgroup
+connect_bd_net [get_bd_ports reset_rtl] [get_bd_pins clk_wiz_0/reset]
+regenerate_bd_layout
+validate_bd_design
+save_bd_design
+reset_run synth_1
+reset_run part_1_clk_wiz_0_0_synth_1
+reset_run part_1_processing_system7_0_0_synth_1
+reset_run part_1_xbar_0_synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+open_run synth_1 -name synth_1
+write_hw_platform -fixed -include_bit -force -file /users/local/SECTI/part_1_student_2026/part_1_wrapper.xsa
+close_design
+open_run synth_1 -name synth_1
+close_design
+launch_simulation
+source tb_full_chain.tcl
+run all

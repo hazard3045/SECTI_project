@@ -36,9 +36,6 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_proc
 # IP: bd/part_1/ip/part_1_axi_gpio_0_0/part_1_axi_gpio_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_axi_gpio_0_0 || ORIG_REF_NAME==part_1_axi_gpio_0_0} -quiet] -quiet
 
-# IP: bd/part_1/ip/part_1_axi_gpio_1_0/part_1_axi_gpio_1_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_axi_gpio_1_0 || ORIG_REF_NAME==part_1_axi_gpio_1_0} -quiet] -quiet
-
 # IP: bd/part_1/ip/part_1_xbar_0/part_1_xbar_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_xbar_0 || ORIG_REF_NAME==part_1_xbar_0} -quiet] -quiet
 
@@ -47,9 +44,6 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_ps7_
 
 # IP: bd/part_1/ip/part_1_rst_ps7_0_100M_0/part_1_rst_ps7_0_100M_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_rst_ps7_0_100M_0 || ORIG_REF_NAME==part_1_rst_ps7_0_100M_0} -quiet] -quiet
-
-# IP: bd/part_1/ip/part_1_xlconcat_0_0/part_1_xlconcat_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_xlconcat_0_0 || ORIG_REF_NAME==part_1_xlconcat_0_0} -quiet] -quiet
 
 # IP: bd/part_1/ip/part_1_data_processing_0_0/part_1_data_processing_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_data_processing_0_0 || ORIG_REF_NAME==part_1_data_processing_0_0} -quiet] -quiet
