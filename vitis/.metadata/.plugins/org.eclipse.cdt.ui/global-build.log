@@ -1,16 +1,9 @@
 Nothing to build in platform 'part_1_wrapper'
 
-10:36:15 **** Incremental Build of configuration Debug for project app_qr ****
+14:52:13 **** Incremental Build of configuration Debug for project app_qr ****
 make all 
 make --no-print-directory pre-build
 a9-linaro-pre-build-step
  
 make --no-print-directory main-build
 make[1]: Nothing to be done for 'main-build'.
-10:36:16 **** Incremental Build of configuration Debug for project app_qr_system ****
-make all 
-Generating bif file for the system project
-Executing command '::scw::generate_bif -xpfm /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/export/part_1_wrapper/part_1_wrapper.xpfm -domains standalone_ps7_cortexa9_0 -bifpath /users/local/SECTI/part_1_student_2026/vitis/app_qr_system/Debug/system.bif' on XSCT
-sdcard_gen --xpfm /users/local/SECTI/part_1_student_2026/vitis/part_1_wrapper/export/part_1_wrapper/part_1_wrapper.xpfm --sys_config part_1_wrapper --bif /users/local/SECTI/part_1_student_2026/vitis/app_qr_system/Debug/system.bif --bitstream /users/local/SECTI/part_1_student_2026/vitis/app_qr/_ide/bitstream/part_1_wrapper.bit --elf /users/local/SECTI/part_1_student_2026/vitis/app_qr/Debug/app_qr.elf,ps7_cortexa9_0
-creating BOOT.BIN using /users/local/SECTI/part_1_student_2026/vitis/app_qr/_ide/bitstream/part_1_wrapper.bit
-Running /usr/home/enstb1/Xilinx/Vitis2020.2/Vitis/2020.2/bin/bootgen  -image /users/local/SECTI/part_1_student_2026/vitis/app_qr_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN

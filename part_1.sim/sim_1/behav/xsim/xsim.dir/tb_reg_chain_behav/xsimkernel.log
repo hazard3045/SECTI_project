@@ -2,3 +2,6 @@ Running: xsim.dir/tb_reg_chain_behav/xsimk -simmode gui -wdb tb_reg_chain_behav.
 Design successfully loaded
 Design Loading Memory Usage: 33872 KB (Peak: 34308 KB)
 Design Loading CPU Usage: 40 ms
+Simulation completed
+Simulation Memory Usage: 123808 KB (Peak: 173140 KB)
+Simulation CPU Usage: 550 ms

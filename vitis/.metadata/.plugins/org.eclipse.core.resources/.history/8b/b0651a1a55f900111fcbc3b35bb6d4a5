@@ -1,0 +1,18 @@
+/*
+ * qrcode_new_func.c
+ *
+ *  Created on: Dec 16, 2026
+ *      Author: t24bruye
+ */
+#include "qrcode_new_func.h"
+#include "qrcodegen.h"
+#include <stdbool.h>
+#include <stddef.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <assert.h>
+
+#define LENGTH_OVERFLOW -1
+
+

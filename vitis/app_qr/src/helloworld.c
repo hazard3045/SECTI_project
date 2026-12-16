@@ -93,19 +93,37 @@ int main(void)
 	// Make and print the QR Code symbol
 	uint8_t qrcode[qrcodegen_BUFFER_LEN_MAX];
 	uint8_t tempBuffer[qrcodegen_BUFFER_LEN_MAX];
-	bool ok = qrcodegen_encodeText(text, tempBuffer, qrcode, errCorLvl,
-		2, 2, 0, true);
+//	bool ok = qrcodegen_encodeText(text, tempBuffer, qrcode, errCorLvl,
+//		2, 2, 0, true);
+
+	bool ok = qrcode_generate_data(text, tempBuffer, qrcode, errCorLvl,
+			2, 2, 0, true);
 
     xil_printf("\r\n   move the slide switches and watch the LEDs \r\n\r\n");
 
     int size = qrcodegen_getSize(qrcode);
 	int border = 0;
 
+//	for (int y = -border; y < size + border; y++) {
+//        word = 0U;
+//		for (int x = -border; x < size + border; x++) {
+//			if (!isFunctionOrReservedModule(x, y, size)) {
+//				bool val = qrcodegen_getModule(qrcode, x, y) ^ ((x+y)%2==0);
+//                if (val) {
+//                    word |= (1U << (24-x) );
+//                }
+//			}
+//		}
+//
+//		Xil_Out32(BASE_ADDR_REGS + OFFSET_DATA, word);
+//	}
+
+
 	for (int y = -border; y < size + border; y++) {
         word = 0U;
 		for (int x = -border; x < size + border; x++) {
 			if (!isFunctionOrReservedModule(x, y, size)) {
-				bool val = qrcodegen_getModule(qrcode, x, y) ^ ((x+y)%2==0);
+				bool val = qrcodegen_getModule(qrcode, x, y);
                 if (val) {
                     word |= (1U << (24-x) );
                 }

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;app_qr/src/qrcode_new_func&apos; to &apos;qrcode_new_func.h&apos;" description="Rename resource &apos;qrcode_new_func&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/qrcode_new_func" name="qrcode_new_func.h" stamp="1797426914363" updateReferences="true"/>
+</session>

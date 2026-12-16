@@ -232,39 +232,24 @@
 /******************************************************************/
 
 /* Definitions for driver GPIO */
-#define XPAR_XGPIO_NUM_INSTANCES 2
-
-/* Definitions for peripheral BTNS */
-#define XPAR_BTNS_BASEADDR 0x41210000
-#define XPAR_BTNS_HIGHADDR 0x4121FFFF
-#define XPAR_BTNS_DEVICE_ID 0
-#define XPAR_BTNS_INTERRUPT_PRESENT 1
-#define XPAR_BTNS_IS_DUAL 0
-
+#define XPAR_XGPIO_NUM_INSTANCES 1
 
 /* Definitions for peripheral SWITCH */
 #define XPAR_SWITCH_BASEADDR 0x41200000
 #define XPAR_SWITCH_HIGHADDR 0x4120FFFF
-#define XPAR_SWITCH_DEVICE_ID 1
+#define XPAR_SWITCH_DEVICE_ID 0
 #define XPAR_SWITCH_INTERRUPT_PRESENT 1
 #define XPAR_SWITCH_IS_DUAL 0
 
 
 /******************************************************************/
 
-/* Canonical definitions for peripheral BTNS */
-#define XPAR_GPIO_0_BASEADDR 0x41210000
-#define XPAR_GPIO_0_HIGHADDR 0x4121FFFF
-#define XPAR_GPIO_0_DEVICE_ID XPAR_BTNS_DEVICE_ID
+/* Canonical definitions for peripheral SWITCH */
+#define XPAR_GPIO_0_BASEADDR 0x41200000
+#define XPAR_GPIO_0_HIGHADDR 0x4120FFFF
+#define XPAR_GPIO_0_DEVICE_ID XPAR_SWITCH_DEVICE_ID
 #define XPAR_GPIO_0_INTERRUPT_PRESENT 1
 #define XPAR_GPIO_0_IS_DUAL 0
-
-/* Canonical definitions for peripheral SWITCH */
-#define XPAR_GPIO_1_BASEADDR 0x41200000
-#define XPAR_GPIO_1_HIGHADDR 0x4120FFFF
-#define XPAR_GPIO_1_DEVICE_ID XPAR_SWITCH_DEVICE_ID
-#define XPAR_GPIO_1_INTERRUPT_PRESENT 1
-#define XPAR_GPIO_1_IS_DUAL 0
 
 
 /******************************************************************/
@@ -315,13 +300,11 @@
 
 /* Definitions for Fabric interrupts connected to ps7_scugic_0 */
 #define XPAR_FABRIC_SWITCH_IP2INTC_IRPT_INTR 61U
-#define XPAR_FABRIC_BTNS_IP2INTC_IRPT_INTR 62U
 
 /******************************************************************/
 
 /* Canonical definitions for Fabric interrupts connected to ps7_scugic_0 */
-#define XPAR_FABRIC_GPIO_1_VEC_ID XPAR_FABRIC_SWITCH_IP2INTC_IRPT_INTR
-#define XPAR_FABRIC_GPIO_0_VEC_ID XPAR_FABRIC_BTNS_IP2INTC_IRPT_INTR
+#define XPAR_FABRIC_GPIO_0_VEC_ID XPAR_FABRIC_SWITCH_IP2INTC_IRPT_INTR
 
 /******************************************************************/
 

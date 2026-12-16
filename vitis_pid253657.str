@@ -82,3 +82,7 @@ activateView("Assistant", "SDXAssistantView", "CTabItem.ASSISTANT");
 selectToolBarButton("Run Debug for project app_qr_system", "Assistant", "SDXAssistantView", "ToolItem.RUN_DEBUG_FOR_PROJECT");
 selectMenuItem("SystemDebugger_app_qr_system", "Assistant", "WorkbenchWindow", "MenuItem.SYSTEMDEBUGGER_APP_QR_SYSTEM");
 activateView("Console", "ConsoleView", "CTabItem.CONSOLE");
+selectButton("Exit", "Confirm Exit", "MessageDialogWithToggle", "Button.EXIT");
+// Exiting Xilinx Vitis with a status code '0' at 12/16/26, 11:45:04 AM CET
+// Elapsed time: 01:13:56
+
