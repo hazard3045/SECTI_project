@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-| Date             : Tue Dec 15 17:22:09 2026
+| Date             : Wed Dec 16 09:34:46 2026
 | Host             : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 | Command          : report_power -file part_1_wrapper_power_routed.rpt -pb part_1_wrapper_power_summary_routed.pb -rpx part_1_wrapper_power_routed.rpx
 | Design           : part_1_wrapper
@@ -30,7 +30,7 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 1.817        |
+| Total On-Chip Power (W)  | 1.818        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
 | Dynamic (W)              | 1.667        |
@@ -60,13 +60,13 @@ Table of Contents
 |   LUT as Shift Register |    <0.001 |       64 |     17400 |            0.37 |
 |   Others                |     0.000 |      233 |       --- |             --- |
 |   F7/F8 Muxes           |     0.000 |       93 |     53200 |            0.17 |
-| Signals                 |     0.003 |     2964 |       --- |             --- |
+| Signals                 |     0.003 |     2966 |       --- |             --- |
 | Block RAM               |     0.011 |       24 |       140 |           17.14 |
 | MMCM                    |     0.116 |        1 |         4 |           25.00 |
 | I/O                     |    <0.001 |       28 |       200 |           14.00 |
 | PS7                     |     1.529 |        1 |       --- |             --- |
 | Static Power            |     0.150 |          |           |                 |
-| Total                   |     1.817 |          |           |                 |
+| Total                   |     1.818 |          |           |                 |
 +-------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -76,7 +76,7 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.038 |       0.021 |      0.017 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.038 |       0.022 |      0.017 |       NA    | Unspecified | NA         |
 | Vccaux    |       1.800 |     0.080 |       0.064 |      0.016 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.001 |       0.000 |      0.001 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -166,7 +166,7 @@ Table of Contents
 |     processing_system7_0 |     1.530 |
 |       inst               |     1.530 |
 |     ps7_0_axi_periph     |     0.004 |
-|       s00_couplers       |     0.003 |
+|       s00_couplers       |     0.004 |
 +--------------------------+-----------+
 
 

@@ -27,9 +27,6 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg0
 # IP: bd/part_1/ip/part_1_reg2_gen_0_0/part_1_reg2_gen_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg2_gen_0_0 || ORIG_REF_NAME==part_1_reg2_gen_0_0} -quiet] -quiet
 
-# IP: bd/part_1/ip/part_1_reg3_gen_0_0/part_1_reg3_gen_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg3_gen_0_0 || ORIG_REF_NAME==part_1_reg3_gen_0_0} -quiet] -quiet
-
 # IP: bd/part_1/ip/part_1_reg1_gen_0_0/part_1_reg1_gen_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg1_gen_0_0 || ORIG_REF_NAME==part_1_reg1_gen_0_0} -quiet] -quiet
 
@@ -54,11 +51,14 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_rst_
 # IP: bd/part_1/ip/part_1_xlconcat_0_0/part_1_xlconcat_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_xlconcat_0_0 || ORIG_REF_NAME==part_1_xlconcat_0_0} -quiet] -quiet
 
+# IP: bd/part_1/ip/part_1_data_processing_0_0/part_1_data_processing_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_data_processing_0_0 || ORIG_REF_NAME==part_1_data_processing_0_0} -quiet] -quiet
+
 # IP: bd/part_1/ip/part_1_reg4_gen_0_0/part_1_reg4_gen_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg4_gen_0_0 || ORIG_REF_NAME==part_1_reg4_gen_0_0} -quiet] -quiet
 
-# IP: bd/part_1/ip/part_1_data_processing_0_0/part_1_data_processing_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_data_processing_0_0 || ORIG_REF_NAME==part_1_data_processing_0_0} -quiet] -quiet
+# IP: bd/part_1/ip/part_1_reg3_gen_0_0/part_1_reg3_gen_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg3_gen_0_0 || ORIG_REF_NAME==part_1_reg3_gen_0_0} -quiet] -quiet
 
 # IP: bd/part_1/ip/part_1_reg5_gen_0_0/part_1_reg5_gen_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==part_1_reg5_gen_0_0 || ORIG_REF_NAME==part_1_reg5_gen_0_0} -quiet] -quiet

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7z020clg484-1" LaunchTime="1797351516">
+<GenRun Id="synth_1" LaunchPart="xc7z020clg484-1" LaunchTime="1797409839">
   <File Type="VDS-TIMING-PB" Name="part_1_wrapper_timing_summary_synth.pb"/>
   <File Type="VDS-TIMINGSUMMARY" Name="part_1_wrapper_timing_summary_synth.rpt"/>
   <File Type="RDS-DCP" Name="part_1_wrapper.dcp"/>
@@ -59,12 +59,6 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PSRCDIR/sources_1/new/reg3_gen.vhd">
-      <FileInfo>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
     <File Path="$PSRCDIR/sources_1/new/reg1_gen.vhd">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
@@ -72,6 +66,12 @@
       </FileInfo>
     </File>
     <File Path="$PSRCDIR/sources_1/new/reg4_gen.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/reg3_gen.vhd">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="simulation"/>
@@ -127,9 +127,9 @@
     <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
     <Step Id="synth_design"/>
   </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="part_1_reg4_gen_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_reg5_gen_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_reg3_gen_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="part_1_reg4_gen_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_xbar_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_processing_system7_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="part_1_rst_ps7_0_100M_0"/>

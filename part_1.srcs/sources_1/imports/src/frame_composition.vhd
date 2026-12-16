@@ -50,13 +50,13 @@ architecture Behavioral of frame_composition is
     
     -- temp signal to detect changes in pixel displayed
     signal pixel_temp : std_logic_vector(9 downto 0);
-    constant size_header : integer := nb_lines * 60; -- 640 * 60 = 38400
+    constant size_header : integer := nb_lines * 60; 
     signal addr_count    : unsigned(15 downto 0) := (others => '0');
 
     -- Header memory interface
     signal header_en   : std_logic := '1';
     signal header_addr : std_logic_vector(15 downto 0) := "0000000000000000";
-    signal header_dout : std_logic_vector(23 downto 0);  -- 24-bit RGB, red in the most significant byte
+    signal header_dout : std_logic_vector(23 downto 0); 
 
 begin
 

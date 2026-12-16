@@ -95,7 +95,7 @@ architecture Behavioral of reg4_gen is
                                         out_VGA_B <= "1111" ; 
                                     end if;
                                 when 1 =>
-                                    if x mod 2 = 0 then
+                                    if y mod 2 = 0 then
                                         out_VGA_R <= "0000" ;
                                         out_VGA_G <= "0000" ;
                                         out_VGA_B <= "0000" ; 
@@ -105,7 +105,7 @@ architecture Behavioral of reg4_gen is
                                         out_VGA_B <= "1111" ; 
                                     end if;
                                 when 2 =>
-                                    if y mod 3 = 0 then
+                                    if x mod 3 = 0 then
                                         out_VGA_R <= "0000" ;
                                         out_VGA_G <= "0000" ;
                                         out_VGA_B <= "0000" ; 
@@ -125,7 +125,7 @@ architecture Behavioral of reg4_gen is
                                         out_VGA_B <= "1111" ; 
                                     end if;
                                 when 4 =>
-                                    if (x/2 + y/3) mod 2 = 0 then
+                                    if (y/2 + x/3) mod 2 = 0 then
                                         out_VGA_R <= "0000" ;
                                         out_VGA_G <= "0000" ;
                                         out_VGA_B <= "0000" ; 

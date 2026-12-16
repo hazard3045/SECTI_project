@@ -1,7 +1,7 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
--- Date        : Tue Dec 15 16:31:55 2026
+-- Date        : Wed Dec 16 09:31:44 2026
 -- Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 -- Command     : write_vhdl -force -mode funcsim -rename_top decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix -prefix
 --               decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_ part_1_reg4_gen_0_0_sim_netlist.vhdl
@@ -400,15 +400,15 @@ begin
     );
 \out_VGA_R4__0_carry__0_i_5\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"E37F70805000F000"
+      INIT => X"E37F50007080F000"
     )
         port map (
       I0 => module_y(0),
       I1 => module_x(2),
       I2 => module_x(4),
       I3 => module_y(1),
-      I4 => module_x(3),
-      I5 => module_y(2),
+      I4 => module_y(2),
+      I5 => module_x(3),
       O => \out_VGA_R4__0_carry__0_i_5_n_0\
     );
 \out_VGA_R4__0_carry__0_i_6\: unisim.vcomponents.LUT6
@@ -891,12 +891,12 @@ begin
       INIT => X"C71C71C738E38E38"
     )
         port map (
-      I0 => module_y(0),
-      I1 => module_y(1),
-      I2 => module_y(2),
-      I3 => module_y(3),
-      I4 => module_y(4),
-      I5 => module_x(1),
+      I0 => module_x(0),
+      I1 => module_x(1),
+      I2 => module_x(2),
+      I3 => module_x(3),
+      I4 => module_x(4),
+      I5 => module_y(1),
       O => \out_VGA_R[3]_i_21_n_0\
     );
 \out_VGA_R[3]_i_22\: unisim.vcomponents.LUT6
@@ -943,17 +943,17 @@ begin
       INIT => X"8C48C48C48C48C48"
     )
         port map (
-      I0 => module_y(0),
+      I0 => module_x(0),
       I1 => \out_VGA_R[3]_i_7_n_0\,
-      I2 => module_y(1),
-      I3 => module_y(4),
-      I4 => module_y(3),
-      I5 => module_y(2),
+      I2 => module_x(1),
+      I3 => module_x(4),
+      I4 => module_x(3),
+      I5 => module_x(2),
       O => \out_VGA_R[3]_i_3_n_0\
     );
 \out_VGA_R[3]_i_4\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"9F680A0A00000606"
+      INIT => X"9F680C0C00000606"
     )
         port map (
       I0 => module_x(0),

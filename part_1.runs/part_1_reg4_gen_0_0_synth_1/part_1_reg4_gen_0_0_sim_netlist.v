@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
-// Date        : Tue Dec 15 16:31:55 2026
+// Date        : Wed Dec 16 09:31:43 2026
 // Host        : fl-tp-br-521 running 64-bit Ubuntu 26.04.1 LTS
 // Command     : write_verilog -force -mode funcsim -rename_top decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix -prefix
 //               decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_ part_1_reg4_gen_0_0_sim_netlist.v
@@ -410,14 +410,14 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg4_gen
         .I3(module_x[4]),
         .O(out_VGA_R4__0_carry__0_i_4_n_0));
   LUT6 #(
-    .INIT(64'hE37F70805000F000)) 
+    .INIT(64'hE37F50007080F000)) 
     out_VGA_R4__0_carry__0_i_5
        (.I0(module_y[0]),
         .I1(module_x[2]),
         .I2(module_x[4]),
         .I3(module_y[1]),
-        .I4(module_x[3]),
-        .I5(module_y[2]),
+        .I4(module_y[2]),
+        .I5(module_x[3]),
         .O(out_VGA_R4__0_carry__0_i_5_n_0));
   LUT6 #(
     .INIT(64'h956A6A956A956A95)) 
@@ -767,12 +767,12 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg4_gen
   LUT6 #(
     .INIT(64'hC71C71C738E38E38)) 
     \out_VGA_R[3]_i_21 
-       (.I0(module_y[0]),
-        .I1(module_y[1]),
-        .I2(module_y[2]),
-        .I3(module_y[3]),
-        .I4(module_y[4]),
-        .I5(module_x[1]),
+       (.I0(module_x[0]),
+        .I1(module_x[1]),
+        .I2(module_x[2]),
+        .I3(module_x[3]),
+        .I4(module_x[4]),
+        .I5(module_y[1]),
         .O(\out_VGA_R[3]_i_21_n_0 ));
   LUT6 #(
     .INIT(64'hFFFFEA80EA800000)) 
@@ -807,15 +807,15 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_reg4_gen
   LUT6 #(
     .INIT(64'h8C48C48C48C48C48)) 
     \out_VGA_R[3]_i_3 
-       (.I0(module_y[0]),
+       (.I0(module_x[0]),
         .I1(\out_VGA_R[3]_i_7_n_0 ),
-        .I2(module_y[1]),
-        .I3(module_y[4]),
-        .I4(module_y[3]),
-        .I5(module_y[2]),
+        .I2(module_x[1]),
+        .I3(module_x[4]),
+        .I4(module_x[3]),
+        .I5(module_x[2]),
         .O(\out_VGA_R[3]_i_3_n_0 ));
   LUT6 #(
-    .INIT(64'h9F680A0A00000606)) 
+    .INIT(64'h9F680C0C00000606)) 
     \out_VGA_R[3]_i_4 
        (.I0(module_x[0]),
         .I1(module_y[0]),
