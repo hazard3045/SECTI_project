@@ -105,6 +105,24 @@ static bool sauvegarder_texte(const char *chemin, const uint8_t dst[DST_SIZE][DS
     return true;
 }
 
+static bool sauvegarder_texte25(const char *chemin, const uint8_t dst[SRC_SIZE][SRC_SIZE]) {
+    FILE *f = fopen(chemin, "w");
+    if (f == NULL) {
+        perror("Erreur ouverture fichier texte");
+        return false;
+    }
+
+    for (int y = 0; y < SRC_SIZE; y++) {
+        for (int x = 0; x < SRC_SIZE; x++) {
+            fputc(dst[y][x] ? '1' : '0', f);
+        }
+        fputc('\n', f);
+    }
+
+    fclose(f);
+    return true;
+}
+
 static void printQr(const uint8_t qrcode[]) {
     int size = qrcodegen_getSize(qrcode);
     int border = 0;
@@ -143,5 +161,6 @@ static void printQr(const uint8_t qrcode[]) {
     }
 
     // 3. Sauvegarde dans un fichier
+	sauvegarder_texte25("qr_data25.txt", grille25);
     sauvegarder_texte("qr_data.txt", grille200);
 }
